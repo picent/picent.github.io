@@ -47,6 +47,15 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/notes/git-rerere/index.html</loc>
+    
+    <lastmod>2026-12-06</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/2022/11/18/my-first-post/</loc>
     
     <lastmod>2026-12-06</lastmod>
@@ -119,15 +128,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
-    
-    <lastmod>2026-12-06</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
     
     <lastmod>2026-12-06</lastmod>
@@ -192,6 +192,15 @@
   
   <url>
     <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
+    
+    <lastmod>2026-12-06</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
