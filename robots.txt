@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://picent.github.io/sitemap.xml
