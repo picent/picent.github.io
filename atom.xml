@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, FL002</rights>
   <subtitle>Stay Hungry Stay Foolish</subtitle>
   <title>36号储藏室</title>
-  <updated>2026-12-06T14:47:30.492Z</updated>
+  <updated>2026-12-06T14:54:08.416Z</updated>
   <entry>
     <author>
       <name>FL002</name>
@@ -20,12 +20,30 @@
     </content>
     <id>https://picent.github.io/2022/11/16/hello-world/</id>
     <link href="https://picent.github.io/2022/11/16/hello-world/"/>
-    <published>2026-12-06T14:47:30.492Z</published>
+    <published>2026-12-06T14:54:08.416Z</published>
     <summary>
       <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for]]>
     </summary>
     <title>Hello World</title>
-    <updated>2026-12-06T14:47:30.492Z</updated>
+    <updated>2026-12-06T14:54:08.416Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>FL002</name>
+    </author>
+    <category term="Git" scheme="https://picent.github.io/tags/Git/"/>
+    <category term="冷知识" scheme="https://picent.github.io/tags/%E5%86%B7%E7%9F%A5%E8%AF%86/"/>
+    <content>
+      <![CDATA[<h1 id="Git-rerere：让重复的冲突解决一次就够了"><a href="#Git-rerere：让重复的冲突解决一次就够了" class="headerlink" title="Git rerere：让重复的冲突解决一次就够了"></a>Git rerere：让重复的冲突解决一次就够了</h1><p>如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。</p><p>Git 其实自带一个专门对付这种情况的功能：<strong>rerere</strong>，全称 <strong>re</strong>use <strong>re</strong>corded <strong>r</strong>esolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git 都不知道。</p><h2 id="它解决什么问题"><a href="#它解决什么问题" class="headerlink" title="它解决什么问题"></a>它解决什么问题</h2><p><code>rerere</code> 不会帮你避免冲突，它只做一件事：</p><blockquote><p>把「某种冲突长什么样」和「你最后怎么解决的」配对记下来。下次同样的冲突再出现，自动把你的解法套回去。</p></blockquote><p>这在以下场景特别省事：</p><ul><li>feature 分支反复 rebase 到最新的 main；</li><li>同一个修复要 cherry-pick 到多个维护分支；</li><li>多个分支合并时总在同样几行打架。</li></ul><h2 id="打开方式"><a href="#打开方式" class="headerlink" title="打开方式"></a>打开方式</h2><p>全局开启一次即可：</p><pre><code class="bash">git config --global rerere.enabled true</code></pre><p>如果只想在当前仓库开启：</p><pre><code class="bash">git config --local rerere.enabled true</code></pre><p>建议先<strong>不要</strong>打开自动暂存：</p><pre><code class="bash">git config --global rerere.autoupdate false</code></pre><p>原因后面说。</p><h2 id="实际工作流"><a href="#实际工作流" class="headerlink" title="实际工作流"></a>实际工作流</h2><p>第一次遇到冲突时，正常手动解决，然后：</p><pre><code class="bash">git add path/to/file</code></pre><p>Git 会把冲突的“样子”和你的解法记到 <code>.git/rr-cache</code> 里。</p><p>下次同样的冲突再次出现，你解决完别的文件后会发现那个文件已经被自动改成了上次的解法，但<strong>默认不会自动暂存</strong>，所以你仍然有机会看一眼：</p><pre><code class="bash">git diff          # 确认自动套用的结果没问题git add path/to/filegit rebase --continue</code></pre><p>如果你很信任记录，想连 <code>git add</code> 都省掉：</p><pre><code class="bash">git config --global rerere.autoupdate true</code></pre><p>但这意味着冲突解决结果会直接进暂存区，没给你复核的机会，所以建议只在稳定流程里开。</p><h2 id="几个常用命令"><a href="#几个常用命令" class="headerlink" title="几个常用命令"></a>几个常用命令</h2><pre><code class="bash">git rerere status      # 当前有哪些冲突已被记录git rerere remaining   # 还有哪些冲突没解决git rerere diff        # 查看记录的冲突与解法git rerere forget &lt;路径&gt; # 忘掉某个文件的记录git rerere clear       # 清空所有记录git rerere gc          # 清理过期记录</code></pre><p>如果某次自动套用的解法是错的，用 <code>git rerere forget &lt;路径&gt;</code> 清掉它，然后重新解决一遍。</p><h2 id="两个要注意的点"><a href="#两个要注意的点" class="headerlink" title="两个要注意的点"></a>两个要注意的点</h2><ol><li><strong>记录是本地的</strong>。<code>.git/rr-cache</code> 不会随 commit 推送，同事 clone 下来并不会继承你的解法。</li><li><strong>别把 rerere 当测试</strong>。它只是机械复用文本解法，语义是否正确仍要你自己判断；尤其是自动套用后没有暂存的那一步，就是留给你复核的窗口。</li></ol><h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>开启 <code>rerere</code> 的成本只有一行配置，收益却很实在：那些“又来了”的冲突，从此只需要认真解决一次。它不像花哨的新工具，但属于那种用过之后就再也回不去的小开关。</p>]]>
+    </content>
+    <id>https://picent.github.io/2026/12/06/git-rerere/</id>
+    <link href="https://picent.github.io/2026/12/06/git-rerere/"/>
+    <published>2026-12-06T14:50:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Git-rerere：让重复的冲突解决一次就够了"><a href="#Git-rerere：让重复的冲突解决一次就够了" class="headerlink" title="Git rerere：让重复的冲突解决一次就够了"></a>Git rerere：让重复]]>
+    </summary>
+    <title>Git rerere：让重复的冲突解决一次就够了</title>
+    <updated>2026-12-06T14:54:08.416Z</updated>
   </entry>
   <entry>
     <author>
@@ -42,7 +60,7 @@
       <![CDATA[<h1 id="第九期：续航优化"><a href="#第九期：续航优化" class="headerlink" title="第九期：续航优化"></a>第九期：续航优化</h1><h1 id="文章速览"><a href="#文章速览" class="headerlink" title="文章速览"></a>文章速览</h1><p><strong>苹果 × 谷歌官宣！Siri 换上 Gemini 大脑</strong><br>苹果与谷歌达成多年合作，Gemini 成为新版 Siri 底层 AI，推动谷歌市值首破 4 万亿美元。<br><strong>CES 2026 美容黑科技爆发</strong><br>LED 面膜、无针导入、AI 皮肤传感成主流，精准护肤与家用医美成为新趋势。<br><strong>2026 顶级设计系统合集</strong><br>收录 Airbnb、Shopify、IBM 等大厂规范，组件、色彩、资源一站式参考。<br><strong>多元兴趣，是你的核心优势</strong><br>未来 2–3 年是跨界探索黄金期，整合多领域技能，打造不可替代的个人竞争力。<br><strong>苹果新专利：设备传感器自动排水</strong><br>脉冲加热技术主动清除积水 &#x2F; 杂质，大幅提升手表、手机在潮湿环境下的精度与可靠性。<br><strong>Pixel 续航大升级：AI 根治耗电</strong><br>谷歌系统级电源优化，智能管控后台与唤醒，待机与日常使用更省电。<br><strong>15 万英镑越野怪兽登场</strong><br>门式桥改装硬派越野车，专为消防、救援等专业场景打造，回归硬核工具属性。</p>]]>
     </summary>
     <title>第九期：续航优化</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -60,7 +78,7 @@
 <p><strong>概要：</strong>在本教程中，您将学习如何使用 Google Labs 的免费 AI 工具为您的企业创建营销内容。虽然有很多工具可能被忽略，但它们可以帮助您应对各种使用场景，我们精选了其中三个我们最喜欢的工具供您尝试。</p>]]>
     </summary>
     <title>第八期：眼识革新</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -81,7 +99,7 @@
 <p><strong>概要：</strong> 从万亿美元的基础设施投资到撼动市场的效率突破，2025年人工智能领域新闻不断。以下是我们对过去一年中影响最大的几则新闻的回顾。</p>]]>
     </summary>
     <title>第七期：Siri 焕新</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -101,7 +119,7 @@
 <p><strong>概要：</strong> Star@Day1Global Podcast整理多位行业专家与机构观点，发布2026年科技行业100条预测，涵盖基础设施、AI模型、生物科技、机器人与自动驾驶等11大领域，揭示技术突破、商业化落地及社会影响的核心方向，为行业发展提供全面展望。</p>]]>
     </summary>
     <title>第六期：彩盒秘闻</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -122,7 +140,7 @@
 <p><strong>简讯：</strong>视频编辑公司 Kapwing 刚刚<a href="https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=youtube-s-ai-slop-takeover"><strong>发布了</strong></a>一项关于 AI 生成的 YouTube 内容的研究，发现向新用户展示的视频中有超过 20% 是“AI 垃圾”——而顶级频道却获得了数十亿次的观看量和数百万美元的广告收入。</p>]]>
     </summary>
     <title>第五期：智构新生</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -142,7 +160,7 @@
 <p><strong>概要：</strong> 谷歌2025年科研突破博客（由首席科学家Jeff Dean等人撰写）的合作板块，聚焦谷歌与全球学界、开发者社区、业界伙伴的跨领域联动，通过联合攻关、开源共享、生态共建，在AI基础科研、医疗AI、量子计算、AI安全等领域实现突破，同时降低创新门槛，推动技术落地与行业规范建立。</p>]]>
     </summary>
     <title>第四期：固态骑迹</title>
-    <updated>2026-12-06T14:47:30.448Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -162,7 +180,7 @@
 <p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>]]>
     </summary>
     <title>第三期：大雪纷飞</title>
-    <updated>2026-12-06T14:47:30.448Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -182,7 +200,7 @@
 <p><strong>概要：</strong> 2025年12月19日，Technically对Replit、v0、Lovable、Bolt四款热门“氛围编码工具”进行实测对比，以构建薯片进出口业务管理应用为测试场景，从功能、定价、部署、bug修复等维度评估，结果显示Replit功能最全面、v0最适配开发者，Lovable与Bolt表现相对逊色，工具核心差异集中在定价模式与集成能力。</p>]]>
     </summary>
     <title>第二期：新年展望</title>
-    <updated>2026-12-06T14:47:30.448Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -214,7 +232,7 @@
 </blockquote>]]>
     </summary>
     <title>第一期：年末碎语</title>
-    <updated>2026-12-06T14:47:30.448Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -231,7 +249,7 @@
       <![CDATA[<p>北京时间11月26日14:30，华为Mate品牌盛典，我们不见不散。<br>据悉，本次发布会华为将推出史上最强Mate—Mate 70系列，目前Mate 70、Mate 70 Pro、Mate 70 Pro+已在各大平台上架接受预约。<br>另外，鸿蒙智行尊界S800、 鸿蒙智行智界新S7、华为Mate X6折叠屏、华为凌霄子母路由Q7网线版、华为FreeBuds Pro 4、华为全屋智能、华为WATCH D2等新品都将在华为Mate品牌盛典上与公众见面，敬请关注。<br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8D%8E%E4%B8%BAMate%E5%93%81%E7%89%8C%E7%9B%9B%E5%85%B8/s_1cf385ba19534becbb35acb4774144a9.3yehf9pf4z.webp" alt="图片标题"></p>]]>
     </summary>
     <title>华为 Mate 品牌盛典</title>
-    <updated>2026-12-06T14:47:30.450Z</updated>
+    <updated>2026-12-06T14:54:08.374Z</updated>
   </entry>
   <entry>
     <author>
@@ -248,7 +266,7 @@
       <![CDATA[<p>最近电鼓的踩镲有点难踩，主要的问题是随着时间的推移，硅胶件出现老化现象，明显发硬，很难踩，表现为踩镲需要很大力踩住才有闭合镲音色，在网上搜了一圈，发现了对应的配件，便买回来进行修复，新的硅胶件弹性更好，耐候性更加。</p>]]>
     </summary>
     <title>罗兰FD-8踩镲修复</title>
-    <updated>2026-12-06T14:47:30.451Z</updated>
+    <updated>2026-12-06T14:54:08.376Z</updated>
   </entry>
   <entry>
     <author>
@@ -267,7 +285,7 @@
 <p>更有温度的星云AIOS、业界独家1.5K真全面无孔屏、行业独家35mm人眼仿生动态镜头、独具辨识度的引力中心设计与骁龙8至尊版旗舰芯片，成就2024最个性的Ultra旗舰。</p>]]>
     </summary>
     <title>努比亚Z70 Ultra新品发布会</title>
-    <updated>2026-12-06T14:47:30.450Z</updated>
+    <updated>2026-12-06T14:54:08.376Z</updated>
   </entry>
   <entry>
     <author>
@@ -296,7 +314,7 @@
 </ul>]]>
     </summary>
     <title>基于凝视和头部运动控制多个显示器</title>
-    <updated>2026-12-06T14:47:30.492Z</updated>
+    <updated>2026-12-06T14:54:08.416Z</updated>
   </entry>
   <entry>
     <author>
@@ -315,7 +333,7 @@
 <li>今天在v2ex上面看了创意板块，发现了很多很好的点子，同时自己也做了一些积累，个人属于发散性思维，做一件事情不停]]>
     </summary>
     <title>思考01</title>
-    <updated>2026-12-06T14:47:30.495Z</updated>
+    <updated>2026-12-06T14:54:08.418Z</updated>
   </entry>
   <entry>
     <author>
@@ -331,7 +349,7 @@
       <![CDATA[<p>这是谷歌的原生功能</p>]]>
     </summary>
     <title>聊一聊Circle to Search</title>
-    <updated>2026-12-06T14:47:30.497Z</updated>
+    <updated>2026-12-06T14:54:08.421Z</updated>
   </entry>
   <entry>
     <author>
@@ -350,7 +368,7 @@
       <![CDATA[<p>浅谈摇一摇广告乱象<br>所谓“摇一摇”，指的是在用户打开App后，进入开屏广告界面，即便不点屏幕晃动手机也会自动进入购物网站页面。今年1月份，中国消费者协会等机构发布《2023年四季度消费维权舆情热点报告》，点名了多个消费者反映比较强烈的消费侵权问题，其中，“摇一摇”跳转广告泛滥就赫然在列。</p>]]>
     </summary>
     <title>浅谈摇一摇广告乱象</title>
-    <updated>2026-12-06T14:47:30.496Z</updated>
+    <updated>2026-12-06T14:54:08.419Z</updated>
   </entry>
   <entry>
     <author>
@@ -369,7 +387,7 @@
 </blockquote>]]>
     </summary>
     <title>Study</title>
-    <updated>2026-12-06T14:47:30.449Z</updated>
+    <updated>2026-12-06T14:54:08.373Z</updated>
   </entry>
   <entry>
     <author>
@@ -385,22 +403,6 @@
       <![CDATA[<h1 id="纸模的工作流程"><a href="#纸模的工作流程" class="headerlink" title="纸模的工作流程"></a>纸模的工作流程</h1><p>• 从哪里下载纸模型？<br>• 有哪些纸模型工具？<br>• 如何制作？<br>这不是手办</p>]]>
     </summary>
     <title>纸模笔记</title>
-    <updated>2026-12-06T14:47:30.497Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>FL002</name>
-    </author>
-    <content>
-      <![CDATA[<h1 id="这是我的第一篇博客"><a href="#这是我的第一篇博客" class="headerlink" title="这是我的第一篇博客"></a>这是我的第一篇博客</h1><h2 id="local"><a href="#local" class="headerlink" title="local"></a>local</h2><p>hexo new post article<br>hexo clean<br>hexo g<br>hexo s</p><h2 id="remote"><a href="#remote" class="headerlink" title="remote"></a>remote</h2><p>hexo clean<br>hexo g<br>hexo d</p><p><a href="https://www.bilibili.com/video/BV1Ve4y1s7Qs/?spm_id_from=333.337.search-card.all.click&vd_source=5d40b99ae56525160bc03edf7ad9e50c">也许是B站最好的 Markdown 科普教程 | 15 款顶级笔记软件测评推荐</a><br><a href="https://www.bilibili.com/video/BV18a411r7mt/?spm_id_from=333.788.recommend_more_video.1&vd_source=5d40b99ae56525160bc03edf7ad9e50c">也许是B站最好的Obsidian新手教程！爆肝30天，一站式入门双向链接笔记软件</a><br><a href="https://www.bilibili.com/video/BV18a411r7mt/?spm_id_from=333.788.recommend_more_video.1&vd_source=5d40b99ae56525160bc03edf7ad9e50c">也许是B站最好的Obsidian新手教程！爆肝30天，一站式入门双向链接笔记软件</a><br><a href="https://leon21.notion.site/02f5e85d06674d988ae5072f49f29863">notion</a><br><a href="https://mp.weixin.qq.com/s/MEPva7Os_nOyl1vgTBZTwQ">Obsidian 8 个进阶用法 | 全网最细图文详解</a></p><h3 id="如何在oneNote中使用MarkDown"><a href="#如何在oneNote中使用MarkDown" class="headerlink" title="如何在oneNote中使用MarkDown"></a>如何在oneNote中使用MarkDown</h3><p><a href="https://eryi.love/">https://eryi.love/</a></p><h4 id="MarkDown官方教程"><a href="#MarkDown官方教程" class="headerlink" title="MarkDown官方教程"></a>MarkDown官方教程</h4><p><a href="https://markdown.com.cn/basic-syntax/htmls.html">Markdown 官方教程</a></p><h4 id="hexo官方网站"><a href="#hexo官方网站" class="headerlink" title="hexo官方网站"></a>hexo官方网站</h4><p><a href="https://hexo.io/zh-cn/">https://hexo.io/zh-cn/</a></p><h4 id="NexT主题配置"><a href="#NexT主题配置" class="headerlink" title="NexT主题配置"></a>NexT主题配置</h4><p><a href="https://blog.csdn.net/xq151750111/article/details/131101229">https://blog.csdn.net/xq151750111/article/details/131101229</a></p>]]>
-    </content>
-    <id>https://picent.github.io/2022/11/18/my-first-post/</id>
-    <link href="https://picent.github.io/2022/11/18/my-first-post/"/>
-    <published>2022-11-18T15:09:29.000Z</published>
-    <summary>
-      <![CDATA[<h1 id="这是我的第一篇博客"><a href="#这是我的第一篇博客" class="headerlink" title="这是我的第一篇博客"></a>这是我的第一篇博客</h1><h2 id="local"><a href="#local" class="header]]>
-    </summary>
-    <title>我的第一篇博客</title>
-    <updated>2026-12-06T14:47:30.496Z</updated>
+    <updated>2026-12-06T14:54:08.421Z</updated>
   </entry>
 </feed>
