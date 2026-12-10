@@ -1207,6 +1207,40 @@ body {
 .project-list .project-item p {
   display: inline;
 }
+.post-home {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 110;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid #ccd3dd;
+  border-radius: 999px;
+  background: rgba(247,248,250,0.92);
+  color: #17395c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+}
+.post-home:hover,
+.post-home:focus-visible {
+  background: #17395c;
+  border-color: #17395c;
+  color: #fff;
+  text-decoration: none;
+}
+.post-home i {
+  font-size: 0.8rem;
+}
+@media screen and (max-width: 480px) {
+  .post-home {
+    top: 0.75rem;
+    left: 0.75rem;
+  }
+}
 article header .posttitle {
   margin-top: 0;
   margin-bottom: 0;
