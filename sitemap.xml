@@ -2,7 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://picent.github.io/2024/05/11/circle-to-search/</loc>
+    <loc>https://picent.github.io/search/index.html</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/tags/index.html</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -12,6 +21,15 @@
   
   <url>
     <loc>https://picent.github.io/2022/11/22/papercraft-notes/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/05/11/circle-to-search/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -38,16 +56,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/search/index.html</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/tags/index.html</loc>
+    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -74,15 +83,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/12/06/git-rerere/</loc>
     
     <lastmod>2026-12-10</lastmod>
@@ -101,34 +101,16 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/2024/11/23/diy-notes-01/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/2022/11/29/apple-design-resources/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/02/08/weekly-07/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -147,33 +129,6 @@
   
   <url>
     <loc>https://picent.github.io/2024/11/22/nubia-z70-ultra/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2024/11/23/diy-notes-01/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -209,7 +164,52 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/02/08/weekly-07/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/2026/01/02/weekly-01/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
     
     <lastmod>2026-12-10</lastmod>
     

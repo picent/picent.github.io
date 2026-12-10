@@ -321,7 +321,7 @@ body .h1 {
   display: block;
   margin-top: 3rem;
   margin-bottom: 1rem;
-  color: #2c5f8a;
+  color: #17395c;
   letter-spacing: 0.01em;
   font-weight: 700;
   font-style: normal;
@@ -572,7 +572,7 @@ body {
   }
 }
 .max-width {
-  max-width: 56rem;
+  max-width: 88rem;
 }
 @media (max-width: 480px) {
   .px3 {
@@ -624,11 +624,11 @@ body {
   -webkit-filter: grayscale(100%);
 }
 #header #nav {
-  color: #2c5f8a;
+  color: #17395c;
   letter-spacing: 0.01em;
-  font-weight: 400;
+  font-weight: 600;
   font-style: normal;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
 }
 #header #nav ul {
   margin: 0;
@@ -638,10 +638,10 @@ body {
 }
 #header #nav ul a {
   margin-right: 15px;
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header #nav ul a:hover {
-  background-image: linear-gradient(transparent, transparent 5px, #2c5f8a 5px, #2c5f8a);
+  background-image: linear-gradient(transparent, transparent 5px, #17395c 5px, #17395c);
   background-position: bottom;
   background-size: 100% 6px;
   background-repeat: repeat-x;
@@ -650,7 +650,7 @@ body {
   display: inline-block;
   margin-right: 15px;
   border-right: 1px dotted;
-  border-color: #2c5f8a;
+  border-color: #17395c;
   vertical-align: middle;
 }
 #header #nav ul .icon {
@@ -747,7 +747,7 @@ body {
   margin-left: 15px;
 }
 #header-post #menu-icon:hover {
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header-post #menu-icon-tablet {
   float: right;
@@ -755,7 +755,7 @@ body {
   margin-left: 15px;
 }
 #header-post #menu-icon-tablet:hover {
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header-post #top-icon-tablet {
   position: fixed;
@@ -765,37 +765,37 @@ body {
   margin-left: 15px;
 }
 #header-post #top-icon-tablet:hover {
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header-post .active {
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header-post #menu {
   display: none;
   margin-right: 2rem;
 }
 #header-post #nav {
-  color: #2c5f8a;
+  color: #17395c;
   letter-spacing: 0.01em;
-  font-weight: 200;
+  font-weight: 600;
   font-style: normal;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 #header-post #nav ul {
   line-height: 15px;
 }
 #header-post #nav ul a {
   margin-right: 15px;
-  color: #2c5f8a;
+  color: #17395c;
 }
 #header-post #nav ul a:hover {
-  background-image: linear-gradient(transparent, transparent 5px, #2c5f8a 5px, #2c5f8a);
+  background-image: linear-gradient(transparent, transparent 5px, #17395c 5px, #17395c);
   background-position: bottom;
   background-size: 100% 6px;
   background-repeat: repeat-x;
 }
 #header-post #nav ul li {
-  border-right: 1px dotted #2c5f8a;
+  border-right: 1px dotted #17395c;
 }
 #header-post #nav ul li:last-child {
   margin-right: 0;
@@ -849,7 +849,7 @@ body {
   font-size: 0.8rem;
 }
 #header-post #toc .toc-level-2:before {
-  color: #2c5f8a;
+  color: #17395c;
   content: "#";
 }
 #header-post #toc .toc-level-3 {
@@ -947,11 +947,11 @@ body {
   text-align: center;
 }
 #footer-post #nav-footer a {
-  color: #2c5f8a;
+  color: #17395c;
   font-size: 1em;
 }
 #footer-post #nav-footer a:hover {
-  background-image: linear-gradient(transparent, transparent 5px, #2c5f8a 5px, #2c5f8a);
+  background-image: linear-gradient(transparent, transparent 5px, #17395c 5px, #17395c);
   background-position: bottom;
   background-size: 100% 6px;
   background-repeat: repeat-x;
@@ -982,7 +982,7 @@ body {
 #footer-post #actions-footer a {
   display: inline-block;
   padding-left: 1rem;
-  color: #2c5f8a;
+  color: #17395c;
 }
 #footer-post #share-footer {
   padding-right: 1rem;
@@ -1029,7 +1029,7 @@ body {
   font-size: 0.8rem;
 }
 #footer-post #toc-footer .toc-level-2:before {
-  color: #2c5f8a;
+  color: #17395c;
   content: "#";
 }
 #footer-post #toc-footer .toc-level-3 {
@@ -1115,7 +1115,7 @@ article .content h2:before {
   position: absolute;
   top: -4px;
   left: -1rem;
-  color: #2c5f8a;
+  color: #17395c;
   content: "#";
   font-weight: bold;
   font-size: 1.2rem;
@@ -1359,7 +1359,7 @@ article .content .caption {
   -moz-border-radius: 5px;
 }
 .search-input:focus {
-  border: solid 1px #2c5f8a;
+  border: solid 1px #17395c;
 }
 #search-result ul.search-result-list {
   padding: 0;
@@ -1658,7 +1658,7 @@ code {
   transition: opacity 0.2s ease-in;
 }
 .highlight .btn-copy:hover {
-  color: #2c5f8a;
+  color: #17395c;
 }
 .highlight pre {
   margin: 0;
