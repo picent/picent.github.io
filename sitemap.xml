@@ -2,24 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://picent.github.io/search/index.html</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/tags/index.html</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2022/11/22/papercraft-notes/</loc>
     
     <lastmod>2026-12-10</lastmod>
@@ -38,15 +20,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/about/index.html</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/categories/index.html</loc>
     
     <lastmod>2026-12-10</lastmod>
@@ -56,7 +29,34 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/about/index.html</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/games/index.html</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/search/index.html</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/tags/index.html</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -92,15 +92,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/12/06/git-rerere/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/12/09/robotics-open-source-stack/</loc>
     
     <lastmod>2026-12-10</lastmod>
@@ -111,6 +102,15 @@
   
   <url>
     <loc>https://picent.github.io/2024/11/22/gaze-head-control-displays/</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/12/06/git-rerere/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -155,7 +155,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
+    <loc>https://picent.github.io/2026/01/19/weekly-03/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -164,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/01/19/weekly-03/</loc>
+    <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
