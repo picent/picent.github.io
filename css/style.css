@@ -1264,14 +1264,9 @@ article header .author {
 article header .postdate {
   display: inline;
 }
-article .content h2:before {
-  position: absolute;
-  top: -4px;
-  left: -1rem;
-  color: #17395c;
-  content: "#";
-  font-weight: bold;
-  font-size: 1.2rem;
+article .content h2 {
+  padding-left: 0.6rem;
+  border-left: 3px solid #17395c;
 }
 article .content img,
 article .content video {

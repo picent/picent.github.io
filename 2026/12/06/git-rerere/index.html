@@ -6,15 +6,15 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="HandheldFriendly" content="True">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="Git rerere：让重复的冲突解决一次就够了如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git">
+    <meta name="description" content="如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git 都不知道。 它解决什么问题rerere 不会帮你">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Git rerere：让重复的冲突解决一次就够了">
 <meta property="og:url" content="https://picent.github.io/2026/12/06/git-rerere/index.html">
 <meta property="og:site_name" content="36号储藏室">
-<meta property="og:description" content="Git rerere：让重复的冲突解决一次就够了如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git">
+<meta property="og:description" content="如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git 都不知道。 它解决什么问题rerere 不会帮你">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-06T14:50:00.000Z">
-<meta property="article:modified_time" content="2026-12-10T14:13:56.930Z">
+<meta property="article:modified_time" content="2026-12-10T14:30:15.703Z">
 <meta property="article:author" content="FL002">
 <meta property="article:tag" content="Git">
 <meta property="article:tag" content="冷知识">
@@ -47,7 +47,7 @@
 
 
     <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css?v=20261210c">
+    <link rel="stylesheet" href="/css/style.css?v=20261210d">
     <!-- persian styles -->
     
     <!-- rss -->
@@ -127,7 +127,7 @@
     
     
       <div id="toc">
-        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Git-rerere%EF%BC%9A%E8%AE%A9%E9%87%8D%E5%A4%8D%E7%9A%84%E5%86%B2%E7%AA%81%E8%A7%A3%E5%86%B3%E4%B8%80%E6%AC%A1%E5%B0%B1%E5%A4%9F%E4%BA%86"><span class="toc-number">1.</span> <span class="toc-text">Git rerere：让重复的冲突解决一次就够了</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98"><span class="toc-number">1.1.</span> <span class="toc-text">它解决什么问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"><span class="toc-number">1.2.</span> <span class="toc-text">打开方式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%99%85%E5%B7%A5%E4%BD%9C%E6%B5%81"><span class="toc-number">1.3.</span> <span class="toc-text">实际工作流</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E4%B8%AA%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">1.4.</span> <span class="toc-text">几个常用命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E8%A6%81%E6%B3%A8%E6%84%8F%E7%9A%84%E7%82%B9"><span class="toc-number">1.5.</span> <span class="toc-text">两个要注意的点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">1.6.</span> <span class="toc-text">小结</span></a></li></ol></li></ol>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98"><span class="toc-number">1.</span> <span class="toc-text">它解决什么问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"><span class="toc-number">2.</span> <span class="toc-text">打开方式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%99%85%E5%B7%A5%E4%BD%9C%E6%B5%81"><span class="toc-number">3.</span> <span class="toc-text">实际工作流</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E4%B8%AA%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">几个常用命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E8%A6%81%E6%B3%A8%E6%84%8F%E7%9A%84%E7%82%B9"><span class="toc-number">5.</span> <span class="toc-text">两个要注意的点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">6.</span> <span class="toc-text">小结</span></a></li></ol>
       </div>
     
   </span>
@@ -154,7 +154,7 @@
       
         <time datetime="2026-12-06T14:50:00.000Z" class="dt-published" itemprop="datePublished">2026-12-06</time>
         
-        (Updated: <time datetime="2026-12-10T14:13:56.930Z" class="dt-updated" itemprop="dateModified">2026-12-10</time>)
+        (Updated: <time datetime="2026-12-10T14:30:15.703Z" class="dt-updated" itemprop="dateModified">2026-12-10</time>)
         
       
     </div>
@@ -179,7 +179,7 @@
   
 
   <div class="content e-content" itemprop="articleBody">
-    <h1 id="Git-rerere：让重复的冲突解决一次就够了"><a href="#Git-rerere：让重复的冲突解决一次就够了" class="headerlink" title="Git rerere：让重复的冲突解决一次就够了"></a>Git rerere：让重复的冲突解决一次就够了</h1><p>如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。</p>
+    <p>如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。</p>
 <p>Git 其实自带一个专门对付这种情况的功能：<strong>rerere</strong>，全称 <strong>re</strong>use <strong>re</strong>corded <strong>r</strong>esolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git 都不知道。</p>
 <h2 id="它解决什么问题"><a href="#它解决什么问题" class="headerlink" title="它解决什么问题"></a>它解决什么问题</h2><p><code>rerere</code> 不会帮你避免冲突，它只做一件事：</p>
 <blockquote>
@@ -257,7 +257,7 @@
     
     
       <div id="toc-footer" style="display: none">
-        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Git-rerere%EF%BC%9A%E8%AE%A9%E9%87%8D%E5%A4%8D%E7%9A%84%E5%86%B2%E7%AA%81%E8%A7%A3%E5%86%B3%E4%B8%80%E6%AC%A1%E5%B0%B1%E5%A4%9F%E4%BA%86"><span class="toc-number">1.</span> <span class="toc-text">Git rerere：让重复的冲突解决一次就够了</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98"><span class="toc-number">1.1.</span> <span class="toc-text">它解决什么问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"><span class="toc-number">1.2.</span> <span class="toc-text">打开方式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%99%85%E5%B7%A5%E4%BD%9C%E6%B5%81"><span class="toc-number">1.3.</span> <span class="toc-text">实际工作流</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E4%B8%AA%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">1.4.</span> <span class="toc-text">几个常用命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E8%A6%81%E6%B3%A8%E6%84%8F%E7%9A%84%E7%82%B9"><span class="toc-number">1.5.</span> <span class="toc-text">两个要注意的点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">1.6.</span> <span class="toc-text">小结</span></a></li></ol></li></ol>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98"><span class="toc-number">1.</span> <span class="toc-text">它解决什么问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"><span class="toc-number">2.</span> <span class="toc-text">打开方式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%99%85%E5%B7%A5%E4%BD%9C%E6%B5%81"><span class="toc-number">3.</span> <span class="toc-text">实际工作流</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E4%B8%AA%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">几个常用命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E8%A6%81%E6%B3%A8%E6%84%8F%E7%9A%84%E7%82%B9"><span class="toc-number">5.</span> <span class="toc-text">两个要注意的点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">6.</span> <span class="toc-text">小结</span></a></li></ol>
       </div>
     
 
