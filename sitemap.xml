@@ -38,6 +38,15 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/categories/index.html</loc>
+    
+    <lastmod>2026-12-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/about/index.html</loc>
     
     <lastmod>2026-12-10</lastmod>
@@ -47,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/categories/index.html</loc>
+    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -74,25 +83,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/12/06/git-rerere/</loc>
-    
-    <lastmod>2026-12-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2022/11/16/hello-world/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -110,7 +101,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/22/nubia-z70-ultra/</loc>
+    <loc>https://picent.github.io/2024/11/23/diy-notes-01/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -119,7 +110,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/23/diy-notes-01/</loc>
+    <loc>https://picent.github.io/2024/11/22/nubia-z70-ultra/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -146,7 +137,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/01/19/weekly-03/</loc>
+    <loc>https://picent.github.io/2026/01/26/weekly-04/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -155,7 +146,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/01/26/weekly-04/</loc>
+    <loc>https://picent.github.io/2026/01/19/weekly-03/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -191,7 +182,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
+    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
     
     <lastmod>2026-12-10</lastmod>
     
@@ -200,7 +191,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
+    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
     
     <lastmod>2026-12-10</lastmod>
     

@@ -88,24 +88,6 @@ git rerere gc          # 清理过期记录
       </tags>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>//2022/11/16/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><pre><code class="bash">$ hexo new &quot;My New Post&quot;
-</code></pre>
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><pre><code class="bash">$ hexo server
-</code></pre>
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><pre><code class="bash">$ hexo generate
-</code></pre>
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><pre><code class="bash">$ hexo deploy
-</code></pre>
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-  </entry>
-  <entry>
     <title>思考01</title>
     <url>//2024/11/22/thinking-01/</url>
     <content><![CDATA[<h2 id="一些想法"><a href="#一些想法" class="headerlink" title="一些想法"></a>一些想法</h2><ul>
@@ -451,190 +433,6 @@ git rerere gc          # 清理过期记录
       </tags>
   </entry>
   <entry>
-    <title>第三期：大雪纷飞</title>
-    <url>//2026/01/19/weekly-03/</url>
-    <content><![CDATA[<h1 id="第三期：大雪纷飞"><a href="#第三期：大雪纷飞" class="headerlink" title="第三期：大雪纷飞"></a>第三期：大雪纷飞</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h1 id="【谷歌（Google）】"><a href="#【谷歌（Google）】" class="headerlink" title="【谷歌（Google）】"></a>【谷歌（Google）】</h1><p>📱<a href="https://blog.google/products/android/android-auto-gemini-tips/">Gemini is here for Android Auto: 5 things to try</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image.b9eedn8jz.webp" alt="image.png"></p>
-<p><em>图片来源：Google Blog</em></p>
-<p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>
-<span id="more"></span>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心功能：<ol>
-<li>智能导航与沿途探索：深度整合Google Maps，支持自然语言查询沿途兴趣点（如“找路线上现在营业的烧烤店”），可基于用户需求提供店铺热门菜品、宠物友好度、评价等细节，辅助精准决策；</li>
-<li>便捷消息交互：自动总结多轮消息，支持语音编辑回复（如补充ETA、添加表情符号），并实时翻译至40+语言，避免驾驶中手动操作；</li>
-<li>跨应用 productivity 协同：可访问Gmail提取关键信息（如酒店地址）、总结未读邮件，同步支持Google Calendar&#x2F;Tasks&#x2F;Keep及三星日历&#x2F;备忘录等第三方应用，实现通勤时段高效事务处理；</li>
-<li>个性化娱乐生成：联动YouTube Music、Spotify等平台，按场景（如“3小时适合亲子的 upbeat 公路旅行歌单”）或天气（如“雨天驾驶专属歌曲”）生成播放列表，无需指定具体曲目；</li>
-<li>实时对话与辅助：通过“Hey Google, let’s talk live”唤醒Gemini Live（测试版），支持多轮连续交互，如了解目的地趣闻、 brainstorm 礼物方案、排练重要发言等，适配驾驶中的碎片化需求。</li>
-</ol>
-</li>
-<li>技术与生态亮点：<ol>
-<li>无缝平台整合：Gemini不仅覆盖Android Auto，还同步适配Wear OS（智能手表）、Google TV、Android Automotive及未来XR设备，具备跨场景记忆能力（如手表端记录储物柜信息，车载端可查询），成为Android生态统一智能中枢；</li>
-<li>低门槛适配与过渡：用户仅需手机安装Gemini应用，车载端将通过提示启用；2026年3月前支持Google Assistant与Gemini自由切换，原Assistant功能（如驾驶模式）已逐步迁移至Gemini，保障体验连贯；</li>
-<li>硬件与交互优化：依托Android Auto 14.4稳定版奠定的代码基础，Gemini采用 overlay 面板交互（非全屏占用），支持屏幕投射（手机画面同步至车载屏）与反向控制（车载按键操控手机），兼顾实时性（30帧&#x2F;秒HD分辨率）与驾驶安全；</li>
-<li>安全与场景适配：通过Gemini Nano本地模型实现实时诈骗通话预警，同时优化语音交互逻辑，减少驾驶中视线偏离与手部操作，符合车载场景安全规范。</li>
-</ol>
-</li>
-</ul>
-<p><strong>重要性：</strong> Gemini对Android Auto的整合，不仅是语音助手的迭代，更是车载交互范式的革新——从“单任务指令”升级为“多轮对话协作”，大幅降低驾驶中功能调用门槛；其跨平台能力与系统级定位，进一步强化了Android生态的统一性，为后续车载AI与智能家居、移动设备的联动奠定基础；同时，2026年停用Google Assistant的规划，标志着谷歌AI战略从“功能补充”全面转向“核心驱动”，将深刻影响车载智能交互的行业标准与用户习惯。</p>
-<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.ithome.com/0/910/085.htm"><strong>荣耀 Power2 手机行业首发天玑 8500 Elite 芯片，1 月 5 日发布</strong></a></p>
-<p>📱<a href="https://www.ithome.com/0/910/864.htm">荣耀Power2发布售价2699元起：四大技术革新引领户外轻旗舰体验越级</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-1.5fl33nn5rs.webp" alt="image.png"></p>
-<p><em>图片来源：IT之家</em></p>
-<p><strong>概要：</strong> 2026年1月5日荣耀发布户外轻旗舰荣耀Power2，12GB+256GB版售价2699元、12GB+512GB版2999元，国补后低至2294.15元起，1月9日正式开售。该机以万级续航、旗舰通信、越级性能、满级品质四大核心技术为卖点，精准适配户外工作者与轻户外爱好者，打破中端机型体验妥协的行业现状。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、-核心技术革新"><a href="#一、-核心技术革新" class="headerlink" title="一、 核心技术革新"></a>一、 核心技术革新</h3><ol>
-<li><strong>续航能力</strong>：内置10080mAh第四代青海湖电池（硅含量15%，能量密度926Wh&#x2F;L），支持普通用户两天一充、重度户外全天续航；配备80W超级快充（30分钟充至45%）、27W反向快充及AI短时极速充电（提速40%）。</li>
-<li><strong>通信表现</strong>：搭载Magic8系列同款鸿燕六翼天线+自研射频增强芯片C1，首创平行双轨天线设计，弱网信号提升200%；通过SRTC电梯强信号与精准导航双五星认证，京沪高铁语音零掉线，支持GPS双频+北斗三频定位，车库路线规划准确率提升25%。</li>
-<li><strong>性能配置</strong>：首发天玑8500芯片（全大核8核CPU，GPU性能提升25%），《王者荣耀》高清120fps满帧运行；搭配冰封液冷散热系统（散热面积超40000mm²），芯片温度降低1℃。</li>
-<li><strong>耐用品质</strong>：中框采用四角榫卯卸力设计，通过SGS金标五星抗跌耐摔+抗挤压认证；支持IP68+IP69+IP69K防水体系，可承受100℃高温喷溅和30天1米深水浸泡。</li>
-</ol>
-<h3 id="二、-其他关键配置"><a href="#二、-其他关键配置" class="headerlink" title="二、 其他关键配置"></a>二、 其他关键配置</h3><ol>
-<li><strong>屏幕</strong>：6.79英寸1.5K荣耀绿洲护眼屏，8000nits峰值亮度，支持晕动舒缓功能。</li>
-<li><strong>音频</strong>：上下对称式超线性扬声器，AI骑行风噪抑制可降低93%环境风噪。</li>
-<li><strong>系统功能</strong>：搭载MagicOS 10，支持跨品牌互传、AI反诈、AI户外模式（异常天气预警+应用加速保活），配备全场景NFC、红外遥控。</li>
-<li><strong>外观形态</strong>：幻夜黑、雪原白、旭日橙三款配色，机身厚7.98mm、重216g，平衡大电池与轻薄手感。</li>
-</ol>
-<h3 id="三、-市场定位"><a href="#三、-市场定位" class="headerlink" title="三、 市场定位"></a>三、 市场定位</h3><ul>
-<li><strong>目标人群</strong>：外卖员、快递员等户外工作者，轻户外爱好者，续航焦虑用户。</li>
-<li><strong>行业价值</strong>：以旗舰技术下放中端市场，避免参数内卷，重塑2000-3500元价位段价值标准。</li>
-</ul>
-<p><strong>重要性</strong>：荣耀Power2以“续航+通信+耐用”三大核心痛点为切入点，通过技术普惠打破中端机型的体验短板，为户外场景手机树立了新标杆，同时也为行业提供了“精准需求导向”而非“堆砌参数”的产品设计思路。</p>
-<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><h1 id="【Smashing-Magazine】"><a href="#【Smashing-Magazine】" class="headerlink" title="【Smashing Magazine】"></a>【Smashing Magazine】</h1><p>📱<a href="https://www.smashingmagazine.com/2025/12/how-measure-impact-features-tars/?utm_source=tldrdesign">How To Measure The Impact Of Features</a></p>
-<p>如何衡量功能的影响？</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-2.4cldsrrbwd.webp" alt="image.png"></p>
-<p><em>图片来源：Smashing Magazine</em></p>
-<p><strong>概要：</strong> 2025年12月19日，Smashing Magazine发布文章，介绍专为产品功能性能追踪设计的UX度量框架TARS（Target Audience、Adoption、Retention、Satisfaction Score），该框架源于Adrian H. Raudschl的研究，通过四维度量化评估功能价值，同时指出转化率并非有效UX指标，强调需结合用户体验与业务目标综合判断，并推荐配套课程《Measure UX &amp; Design Impact》（使用优惠码“IMPACT”可享8折优惠）。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>TARS框架核心维度（四步量化功能影响）：<ol>
-<li>目标受众（Target Audience，%）：统计产品用户中存在该功能所解决问题的比例，需注意“功能使用率≠目标受众占比”——部分用户可能因未发现功能而未使用，核心问题为“多少用户存在该功能需解决的特定问题”；</li>
-<li>采用率（Adoption，%）：特定时间段内，目标用户中成功且有意义使用该功能的比例（如完成导出文件、使用筛选设置等有效操作，而非仅点击），按表现分为低（&lt;20%）、中、高（&gt;60%）三级；低采用率可能源于用户习惯依赖替代方案、功能UI隐藏或标签混淆，若问题仅影响10%用户，50%-75%的采用率即可视为成功；</li>
-<li>留存率（Retention，%）：已采用功能的用户中，后续持续使用的比例，反映功能长期价值——平均留存&gt;50%对应高战略重要性，25%-35%为中等，10%-20%为低，核心问题为“有多少采用功能的用户会再次使用”；</li>
-<li>满意度评分（Satisfaction Score，基于CES客户努力度评分）：仅针对留存用户，询问其使用功能解决问题的难易程度（选项从“比预期难得多”到“比预期容易得多”），用于挖掘留存率未体现的潜在问题（如用户虽持续使用但操作繁琐）。</li>
-</ol>
-</li>
-<li>TARS框架的战略应用：<ul>
-<li>计算S÷T得分（满意用户占比÷目标用户占比），并将所有功能纳入2×2象限矩阵分类：“表现超预期功能”（低留存但高满意度，如低频但高效的应急功能）、“负担功能”（高留存但低满意度，需优先优化）、“核心功能”（高留存高满意度）、“项目功能”（低留存低满意度），为产品团队提供优先级决策依据；</li>
-<li>强调该框架连接用户使用行为、体验与产品指标，可根据项目需求补充UX聚焦指标（如任务完成率、错误率等）。</li>
-</ul>
-</li>
-<li>关键认知纠正（转化率≠UX指标）：<ul>
-<li>转化率受多因素干扰（销售、营销、季节性、网页性能等），难以直接关联具体UX设计动作；</li>
-<li>高转化率可能伴随差UX（如强品牌吸引力、低价策略、用户无替代选择），低转化率也可能存在优UX（如offer与受众不匹配、品牌信任度低、外部竞争）；</li>
-<li>UX的核心价值体现在提升任务完成率、缩短任务时间、减少错误、避免决策瘫痪，而非直接驱动转化。</li>
-</ul>
-</li>
-</ul>
-<p><strong>重要性：</strong> TARS框架填补了“功能影响评估缺乏简单可复用UX metric”的空白，相比传统零散指标，其通过四维度闭环量化功能从“解决用户问题”到“实现长期价值”的全链路表现，帮助产品、设计、开发团队客观判断功能成败；同时纠正“唯转化率论”的认知偏差，引导行业更关注用户体验本质，为功能迭代优先级划分与资源分配提供数据支撑，尤其适合中小团队快速落地功能效果评估。</p>
-<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="http://zettelkasten.de/"><strong>zettelkasten.de</strong></a></p>
-<p>📚 <a href="https://zettelkasten.de/overview/">zettelkasten 笔记法全指南：从原理到实践，构建个人知识网络</a><br><em>图片来源：<a href="http://zettelkasten.de/">zettelkasten.de</a></em></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-3.2yyuoqg9vk.webp" alt="image.png"></p>
-<p><strong>概要：</strong> <a href="http://zettelkasten.de/">zettelkasten.de</a> 网站系统介绍了zettelkasten（卡片盒）笔记法，涵盖其核心原则、知识管理逻辑、读写应用场景、历史背景及专属工具，旨在帮助用户通过原子化笔记、关联链接构建高效知识网络，优化学习与创作 workflow。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心原则：①原子性原则（单条笔记聚焦单一主题并分配ID）；②关联性原则（通过链接而非分类建立笔记关联，辅助长期知识沉淀）。</li>
-<li>知识管理体系：基础模块包括收件箱、笔记档案库、参考文献管理器；核心技巧为用标签替代分类、为笔记添加身份标识、避免“收集者谬误”（需主动处理信息而非单纯收藏）。</li>
-<li>读写应用：①写作：以大纲为基础，将笔记内容整合进草稿，分离创作与编辑流程，迭代发布；②阅读：采用“杠铃阅读法”（深度研读+快速浏览），纸质阅读需提取笔记而非仅做页边批注，线上阅读可借助RSS高效管理。</li>
-<li>笔记库扩容：通过临时“缓冲笔记”收集信息，后续整理为数据描述、解读、综合三层内容；随档案增长构建“内容层-结构笔记层-主结构笔记+特殊标签层”的多层结构。</li>
-<li>工具与资源：推出 macOS 专属管理工具 The Archive，支持标签、链接、脚本扩展等功能；提供第三方宏包、Alfred 工作流等生态工具，同时社区论坛分享多平台工具推荐；含卢曼卡片盒历史研究、原文翻译等理论资源。</li>
-<li>常见问题解答：建议终身使用一个卡片盒；首条笔记无需纠结主题，立即启动即可；笔记链接比全文搜索更重要，需主动建立关联。</li>
-</ul>
-<p><strong>重要性：</strong> zettelkasten 笔记法通过模拟大脑思维逻辑，将孤立信息转化为互联的知识网络，既能提升学习效率与记忆留存，又能为写作、研究等创作类工作提供持续灵感支撑；其强调“主动处理信息”的核心逻辑，有效规避了信息过载时代的收藏式学习陷阱，是个人知识管理的经典且实用的方法论。</p>
-<h1 id="五、专利-amp-论文"><a href="#五、专利-amp-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><h1 id="【苹果（Apple）-amp-普渡大学】"><a href="#【苹果（Apple）-amp-普渡大学】" class="headerlink" title="【苹果（Apple）&amp; 普渡大学】"></a>【苹果（Apple）&amp; 普渡大学】</h1><p>📱<a href="https://9to5mac.com/2025/12/19/apple-study-shows-how-an-ai-powered-isp-could-dramatically-improve-low-light-iphone-photos/">Apple study shows how an AI-powered ISP could dramatically improve low-light iPhone photos</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-4.83aje0g744.webp" alt="image.png"></p>
-<p><em>图片来源：9to5mac</em></p>
-<p><strong>概要：</strong> 苹果联合普渡大学于2025年12月19日发布研究成果，推出名为DarkDiff的AI模型，通过将生成式扩散模型深度集成到相机图像信号处理（ISP）流程，而非传统后期处理，解决极暗环境下照片噪点多、细节丢失且易出现“油画感”的问题，处理效果可媲美长曝光参考图，但目前存在算力、速度及非英文文本识别局限。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心痛点与技术突破：极暗环境下相机传感器进光不足，传统ISP算法或后期AI为降噪常过度平滑图像，导致细节模糊、“油画感”明显；DarkDiff创新将预训练的生成式扩散模型（基于Stable Diffusion）融入ISP早期流程，在ISP完成白平衡、去马赛克生成线性RGB图像后，直接介入降噪与细节生成，从源头提升画质。</li>
-<li>关键技术设计：<ol>
-<li>局部图像块注意力机制：聚焦图像局部结构，避免AI“幻觉”（无中生有篡改内容），确保细节忠实于原始场景；</li>
-<li>无分类器引导技术：可调节引导强度，平衡图像平滑度与锐利度（低引导更平滑，高引导显细节，需避免伪影）。</li>
-</ol>
-</li>
-<li>测试效果：使用索尼A7SII在极暗环境拍摄（曝光时间最短0.033秒，需300倍数字增益），DarkDiff处理后的图像在色彩还原、细节清晰度上优于ExposureDiffusion等主流模型，且可媲美三脚架300倍长曝光的参考图，在三项低光RAW图像基准测试中感知质量达行业领先。</li>
-<li>当前局限：处理速度远慢于传统算法，算力需求高，若手机本地运行易耗尽电量，未来或需依赖云端；对低光场景下的非英文文本识别能力较弱；目前仅为研究成果，未明确何时应用于iPhone。</li>
-</ul>
-<p><strong>重要性：</strong> DarkDiff突破了传统低光摄影依赖后期修图的技术路径，为移动设备计算摄影提供新方向，体现苹果在AI与影像融合领域的技术深耕；虽暂未商用，但为未来iPhone夜拍能力升级奠定基础，也为行业解决“低光画质与细节保真”矛盾提供参考，推动移动摄影向更复杂光线场景拓展。</p>
-<blockquote>
-<p><a href="https://arxiv.org/abs/2505.23743"><strong>DarkDiff: Advancing Low-Light Raw Enhancement by Retasking Diffusion Models for Camera ISP</strong></a></p>
-</blockquote>
-<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【Mudita】"><a href="#【Mudita】" class="headerlink" title="【Mudita】"></a>【Mudita】</h1><p>📱<a href="https://mudita.com/products/phones/mudita-kompakt/">Mudita Kompakt: More offline. More life.</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-5.4ubfhcsphi.webp" alt="image.png"></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-6.4jolo7dhc7.webp" alt="image.png"></p>
-<p><em>图片来源：Mudita</em></p>
-<p><strong>概要：</strong> Mudita推出的Mudita Kompakt是一款主打“减少屏幕干扰、聚焦隐私与护眼”的极简主义E Ink电子墨水屏手机，凭借定制化系统、硬件级隐私保护、长续航等核心优势，获2025年红点设计奖与iF设计奖，同时被TechAeris评为“2025年度精选产品”，旨在帮助用户平衡数字生活与现实生活，目前提供全球版与北美版两种区域适配版本。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心产品亮点：<ol>
-<li>干扰控制与极简体验：搭载定制化操作系统，仅保留通话、短信等核心功能，无多余应用与广告，界面简洁无杂乱，帮助用户减少屏幕依赖，专注现实生活；支持作为主力机使用，适配注重“简洁与专注”的日常场景。</li>
-<li>硬件级隐私保护：配备专属物理按键，按下可从硬件层面切断麦克风与GSM调制解调器连接，同时从软件层面禁用相机、WiFi与蓝牙；全程无数据追踪，确保用户数据仅归个人所有，无第三方数据共享风险。</li>
-<li>护眼E Ink屏幕：采用4.3英寸E Ink电子墨水屏，呈现纸质般阅读体验，无蓝光伤害，可减少眼部疲劳；屏幕在强光下仍清晰可读，兼顾护眼与户外使用需求。</li>
-<li>长续航与实用功能：单次充电最长支持6天续航，解决频繁充电困扰；内置离线地图（支持无网络导航）、3.5mm耳机接口（稳定音频输出）、相机（用于文档数字化或记录回忆），同时机身采用人体工学设计，耐用性强。</li>
-</ol>
-</li>
-<li>版本与适配：<ul>
-<li>全球版：通过FCC与PTCRB认证，在欧洲、美国、澳大利亚、新西兰等地区网络适配性强，同时支持北美、亚洲、南美洲等地区的出行使用；</li>
-<li>北美版：专为美国、加拿大市场优化（同样FCC与PTCRB认证），适配当地独特移动网络需求，在其他地区使用时稳定性略低于北美本土。</li>
-</ul>
-</li>
-<li>购买与售后保障：<ul>
-<li>提供免费配送服务、14天满意保障（未损坏情况下可全额退款，含配套配件）；</li>
-<li>机身享有2年保修，同时提供5年软件与安全更新支持；</li>
-<li>支持通过Mudita Center桌面应用侧载第三方Android应用，但非E Ink屏幕优化或依赖谷歌服务的应用可能存在兼容性问题，官方不保证第三方应用适配效果。</li>
-</ul>
-</li>
-<li>设计认可度：凭借“简洁、实用、以用户福祉为核心”的设计理念，获2025年红点设计奖、iF设计奖两大国际设计奖项，同时被TechAeris评为“2025年度精选产品”，认可其在“正念科技”领域的创新价值。</li>
-</ul>
-<p><strong>重要性：</strong> Mudita Kompakt填补了“极简主义功能机”市场的空白，在智能手机功能过剩、用户受屏幕干扰严重的当下，以“去冗余、重隐私、护健康”的定位，为追求数字极简生活的用户提供新选择；其硬件级隐私保护与E Ink护眼技术的结合，既响应了用户对数据安全的关注，也解决了长期使用电子设备的眼部健康问题，同时获国际设计奖项的认可，为“科技产品应服务于人的生活平衡”提供了实践范本。</p>
-<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="【宝马（BMW）-amp-汽车轻量化领域】"><a href="#【宝马（BMW）-amp-汽车轻量化领域】" class="headerlink" title="【宝马（BMW）&amp; 汽车轻量化领域】"></a>【宝马（BMW）&amp; 汽车轻量化领域】</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/answer-making-cars-lighter-youre-sitting-it">The answer to making cars lighter? You’re sitting on it…</a></p>
-<p>让汽车更轻量化的答案是什么？答案可能就藏在你正坐着的东西上……</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-7.2dp72fltl9.webp" alt="image.png"></p>
-<p><em>图片来源：Autocar</em></p>
-<p><strong>概要：</strong> 2025年12月24日，Autocar聚焦汽车轻量化核心突破口——座椅减重，以宝马M Visionary Materials座椅为核心案例，结合行业技术实践，指出座椅作为汽车“隐形重部件”（传统座椅系统总重约50kg），可通过材料创新、结构优化、先进制造工艺实现大幅减重与可持续升级，同时补充汽车轻量化的整体技术路径与行业价值。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、汽车座椅减重：轻量化的“关键隐形领域”"><a href="#一、汽车座椅减重：轻量化的“关键隐形领域”" class="headerlink" title="一、汽车座椅减重：轻量化的“关键隐形领域”"></a>一、汽车座椅减重：轻量化的“关键隐形领域”</h3><ol>
-<li><strong>传统座椅的重量痛点</strong><ul>
-<li>结构复杂：单座包含底座&#x2F;靠背框架、泡沫填充、头枕、调节机构（ lumbar支撑、 recliner等）、加热&#x2F;通风模块及安全组件（如座椅气囊），蒂森克虏伯数据显示，普通前排座椅钢框架单重12.5kg，前后排座椅总重约50kg。</li>
-<li>现有轻量化局限：当前多采用轻量化钢、铝材，仅能实现15%左右减重（如蒂森克虏伯轻量化钢方案），难以满足汽车整体轻量化需求。</li>
-</ul>
-</li>
-<li><strong>行业创新实践</strong><ul>
-<li>宝马M Visionary Materials座椅（核心案例）：<ul>
-<li>技术突破：与Gradel Light Weight合作，采用<strong>机器人 filament缠绕工艺</strong>（树脂混合纤维丝绕关键节点骨架缠绕成型），结构强度与传统材料持平，但重量降低60%；减少零部件数量，同时外观极简且可视化骨架设计。</li>
-<li>可持续性：使用回收材料、植物基原料及生物基皮革替代品，碳足迹较宝马M碳纤维运动座椅降低90%，获2024年Altair Enlighten奖“可持续工艺”类别一等奖，生命周期末端回收便捷性提升。</li>
-</ul>
-</li>
-<li>其他品牌探索：丰田尝试座椅结构3D打印；保时捷2021年推出3D打印全桶形座椅；奥迪与不伦瑞克艺术大学合作“Concept Breathe”座椅（生物可降解塑料骨架+38个活性缓冲垫）。</li>
-<li>材料创新：网易新闻提及“增强尼龙座椅底座”，密度1.1-1.3g&#x2F;cm³（远低于钢7.8g&#x2F;cm³、铝2.7g&#x2F;cm³），单套底座减重30%-50%，且抗疲劳、抗冲击性能达标。</li>
-</ul>
-</li>
-</ol>
-<h3 id="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"><a href="#二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）" class="headerlink" title="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"></a>二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）</h3><ol>
-<li><strong>核心目标</strong><ul>
-<li>平衡性能与减重：在保证车身强度、刚度、耐撞性等前提下降低整备质量，提升操控性、制动安全性（减重100kg，燃油车WLTC油耗降0.3-0.6L&#x2F;100km；电动车续航增6%-9%，电池成本省15%-20%）。</li>
-<li>行业标准：白车身轻量化系数（宝马提出，L&#x3D;M&#x2F;(Ct×A)，系数越小越优）、整车轻量化系数（《节能与新能源汽车技术路线图3.0》提出，纳入动力、能耗等因素），2035年纯电动乘用车轻量化系数需较2020年降35%。</li>
-</ul>
-</li>
-<li><strong>三大技术路线</strong><ul>
-<li>先进材料：铝合金（悬架、车门等，密度仅钢1&#x2F;3）、镁合金（内饰件、座椅骨架，密度1.74g&#x2F;cm³）、钛合金（高比强度但成本高）、碳纤维复合材料（强度为钢7-9倍，当前应用于高端车型）。</li>
-<li>先进设计：拓扑优化（优化材料分布）、尺寸&#x2F;形状优化，结合CAE仿真减少冗余设计；零部件集成（如电池底盘一体化CTC）。</li>
-<li>先进制造：激光焊接、热冲压成型、异种材料连接（胶接+铆接）、一体化压铸（一次性成型多零件，革命性减重）。</li>
-</ul>
-</li>
-</ol>
-<h3 id="三、轻量化的行业价值与意义"><a href="#三、轻量化的行业价值与意义" class="headerlink" title="三、轻量化的行业价值与意义"></a>三、轻量化的行业价值与意义</h3><ul>
-<li>环保与能效：美国能源部数据显示，车辆减重10%可提升燃油经济性6%-8%，若1&#x2F;4美国车队采用轻量化部件，2030年每年可节省超50亿加仑燃油；电动车减重可抵消电池&#x2F;电机重量，延长续航或降低电池成本。</li>
-<li>可持续转型：宝马座椅案例印证“轻量化与可持续性协同”，材料循环利用、低碳制造成为行业趋势，符合全球减排目标。</li>
-</ul>
-<p><strong>重要性：</strong> 座椅减重作为汽车轻量化的“细分关键领域”，宝马M Visionary Materials座椅等创新案例为行业提供“轻量化+可持续+设计感”的整合方案，打破“减重必降性能”“环保必增成本”的误区；同时，汽车轻量化整体技术框架明确了从材料、设计到制造的全链路路径，对燃油车降油耗、电动车提续航、行业实现“双碳”目标具有核心推动作用，也为零部件企业（如材料供应商、设备厂商）指明创新方向。</p>
-]]></content>
-      <tags>
-        <tag>小行周刊</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>第四期：固态骑迹</title>
     <url>//2026/01/26/weekly-04/</url>
     <content><![CDATA[<h1 id="第四期：固态骑迹"><a href="#第四期：固态骑迹" class="headerlink" title="第四期：固态骑迹"></a>第四期：固态骑迹</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h1 id="【谷歌（Google）】"><a href="#【谷歌（Google）】" class="headerlink" title="【谷歌（Google）】"></a>【谷歌（Google）】</h1><p>📱<a href="https://blog.google/technology/ai/2025-research-breakthroughs/#collaborations">2025 Research Breakthroughs: Collaborations</a></p>
@@ -823,6 +621,190 @@ git rerere gc          # 清理过期记录
 </li>
 </ul>
 <p><strong>重要性：</strong> 该混动动力总成打破了“BEV平台只能纯电”的局限，为车企提供低成本、高效率的混动转型路径，尤其适合需兼顾纯电与混动产品线的品牌；其超紧凑设计与多燃料兼容性，既解决了传统混动系统体积大、适配难的问题，又顺应了全球能源多元化趋势，同时助力车企在纯电基础设施不完善的市场（如部分新兴市场）拓展产品覆盖，对推动混动技术普及、缓解纯电续航焦虑具有重要意义。</p>
+]]></content>
+      <tags>
+        <tag>小行周刊</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第三期：大雪纷飞</title>
+    <url>//2026/01/19/weekly-03/</url>
+    <content><![CDATA[<h1 id="第三期：大雪纷飞"><a href="#第三期：大雪纷飞" class="headerlink" title="第三期：大雪纷飞"></a>第三期：大雪纷飞</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h1 id="【谷歌（Google）】"><a href="#【谷歌（Google）】" class="headerlink" title="【谷歌（Google）】"></a>【谷歌（Google）】</h1><p>📱<a href="https://blog.google/products/android/android-auto-gemini-tips/">Gemini is here for Android Auto: 5 things to try</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image.b9eedn8jz.webp" alt="image.png"></p>
+<p><em>图片来源：Google Blog</em></p>
+<p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>
+<span id="more"></span>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心功能：<ol>
+<li>智能导航与沿途探索：深度整合Google Maps，支持自然语言查询沿途兴趣点（如“找路线上现在营业的烧烤店”），可基于用户需求提供店铺热门菜品、宠物友好度、评价等细节，辅助精准决策；</li>
+<li>便捷消息交互：自动总结多轮消息，支持语音编辑回复（如补充ETA、添加表情符号），并实时翻译至40+语言，避免驾驶中手动操作；</li>
+<li>跨应用 productivity 协同：可访问Gmail提取关键信息（如酒店地址）、总结未读邮件，同步支持Google Calendar&#x2F;Tasks&#x2F;Keep及三星日历&#x2F;备忘录等第三方应用，实现通勤时段高效事务处理；</li>
+<li>个性化娱乐生成：联动YouTube Music、Spotify等平台，按场景（如“3小时适合亲子的 upbeat 公路旅行歌单”）或天气（如“雨天驾驶专属歌曲”）生成播放列表，无需指定具体曲目；</li>
+<li>实时对话与辅助：通过“Hey Google, let’s talk live”唤醒Gemini Live（测试版），支持多轮连续交互，如了解目的地趣闻、 brainstorm 礼物方案、排练重要发言等，适配驾驶中的碎片化需求。</li>
+</ol>
+</li>
+<li>技术与生态亮点：<ol>
+<li>无缝平台整合：Gemini不仅覆盖Android Auto，还同步适配Wear OS（智能手表）、Google TV、Android Automotive及未来XR设备，具备跨场景记忆能力（如手表端记录储物柜信息，车载端可查询），成为Android生态统一智能中枢；</li>
+<li>低门槛适配与过渡：用户仅需手机安装Gemini应用，车载端将通过提示启用；2026年3月前支持Google Assistant与Gemini自由切换，原Assistant功能（如驾驶模式）已逐步迁移至Gemini，保障体验连贯；</li>
+<li>硬件与交互优化：依托Android Auto 14.4稳定版奠定的代码基础，Gemini采用 overlay 面板交互（非全屏占用），支持屏幕投射（手机画面同步至车载屏）与反向控制（车载按键操控手机），兼顾实时性（30帧&#x2F;秒HD分辨率）与驾驶安全；</li>
+<li>安全与场景适配：通过Gemini Nano本地模型实现实时诈骗通话预警，同时优化语音交互逻辑，减少驾驶中视线偏离与手部操作，符合车载场景安全规范。</li>
+</ol>
+</li>
+</ul>
+<p><strong>重要性：</strong> Gemini对Android Auto的整合，不仅是语音助手的迭代，更是车载交互范式的革新——从“单任务指令”升级为“多轮对话协作”，大幅降低驾驶中功能调用门槛；其跨平台能力与系统级定位，进一步强化了Android生态的统一性，为后续车载AI与智能家居、移动设备的联动奠定基础；同时，2026年停用Google Assistant的规划，标志着谷歌AI战略从“功能补充”全面转向“核心驱动”，将深刻影响车载智能交互的行业标准与用户习惯。</p>
+<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.ithome.com/0/910/085.htm"><strong>荣耀 Power2 手机行业首发天玑 8500 Elite 芯片，1 月 5 日发布</strong></a></p>
+<p>📱<a href="https://www.ithome.com/0/910/864.htm">荣耀Power2发布售价2699元起：四大技术革新引领户外轻旗舰体验越级</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-1.5fl33nn5rs.webp" alt="image.png"></p>
+<p><em>图片来源：IT之家</em></p>
+<p><strong>概要：</strong> 2026年1月5日荣耀发布户外轻旗舰荣耀Power2，12GB+256GB版售价2699元、12GB+512GB版2999元，国补后低至2294.15元起，1月9日正式开售。该机以万级续航、旗舰通信、越级性能、满级品质四大核心技术为卖点，精准适配户外工作者与轻户外爱好者，打破中端机型体验妥协的行业现状。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、-核心技术革新"><a href="#一、-核心技术革新" class="headerlink" title="一、 核心技术革新"></a>一、 核心技术革新</h3><ol>
+<li><strong>续航能力</strong>：内置10080mAh第四代青海湖电池（硅含量15%，能量密度926Wh&#x2F;L），支持普通用户两天一充、重度户外全天续航；配备80W超级快充（30分钟充至45%）、27W反向快充及AI短时极速充电（提速40%）。</li>
+<li><strong>通信表现</strong>：搭载Magic8系列同款鸿燕六翼天线+自研射频增强芯片C1，首创平行双轨天线设计，弱网信号提升200%；通过SRTC电梯强信号与精准导航双五星认证，京沪高铁语音零掉线，支持GPS双频+北斗三频定位，车库路线规划准确率提升25%。</li>
+<li><strong>性能配置</strong>：首发天玑8500芯片（全大核8核CPU，GPU性能提升25%），《王者荣耀》高清120fps满帧运行；搭配冰封液冷散热系统（散热面积超40000mm²），芯片温度降低1℃。</li>
+<li><strong>耐用品质</strong>：中框采用四角榫卯卸力设计，通过SGS金标五星抗跌耐摔+抗挤压认证；支持IP68+IP69+IP69K防水体系，可承受100℃高温喷溅和30天1米深水浸泡。</li>
+</ol>
+<h3 id="二、-其他关键配置"><a href="#二、-其他关键配置" class="headerlink" title="二、 其他关键配置"></a>二、 其他关键配置</h3><ol>
+<li><strong>屏幕</strong>：6.79英寸1.5K荣耀绿洲护眼屏，8000nits峰值亮度，支持晕动舒缓功能。</li>
+<li><strong>音频</strong>：上下对称式超线性扬声器，AI骑行风噪抑制可降低93%环境风噪。</li>
+<li><strong>系统功能</strong>：搭载MagicOS 10，支持跨品牌互传、AI反诈、AI户外模式（异常天气预警+应用加速保活），配备全场景NFC、红外遥控。</li>
+<li><strong>外观形态</strong>：幻夜黑、雪原白、旭日橙三款配色，机身厚7.98mm、重216g，平衡大电池与轻薄手感。</li>
+</ol>
+<h3 id="三、-市场定位"><a href="#三、-市场定位" class="headerlink" title="三、 市场定位"></a>三、 市场定位</h3><ul>
+<li><strong>目标人群</strong>：外卖员、快递员等户外工作者，轻户外爱好者，续航焦虑用户。</li>
+<li><strong>行业价值</strong>：以旗舰技术下放中端市场，避免参数内卷，重塑2000-3500元价位段价值标准。</li>
+</ul>
+<p><strong>重要性</strong>：荣耀Power2以“续航+通信+耐用”三大核心痛点为切入点，通过技术普惠打破中端机型的体验短板，为户外场景手机树立了新标杆，同时也为行业提供了“精准需求导向”而非“堆砌参数”的产品设计思路。</p>
+<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><h1 id="【Smashing-Magazine】"><a href="#【Smashing-Magazine】" class="headerlink" title="【Smashing Magazine】"></a>【Smashing Magazine】</h1><p>📱<a href="https://www.smashingmagazine.com/2025/12/how-measure-impact-features-tars/?utm_source=tldrdesign">How To Measure The Impact Of Features</a></p>
+<p>如何衡量功能的影响？</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-2.4cldsrrbwd.webp" alt="image.png"></p>
+<p><em>图片来源：Smashing Magazine</em></p>
+<p><strong>概要：</strong> 2025年12月19日，Smashing Magazine发布文章，介绍专为产品功能性能追踪设计的UX度量框架TARS（Target Audience、Adoption、Retention、Satisfaction Score），该框架源于Adrian H. Raudschl的研究，通过四维度量化评估功能价值，同时指出转化率并非有效UX指标，强调需结合用户体验与业务目标综合判断，并推荐配套课程《Measure UX &amp; Design Impact》（使用优惠码“IMPACT”可享8折优惠）。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>TARS框架核心维度（四步量化功能影响）：<ol>
+<li>目标受众（Target Audience，%）：统计产品用户中存在该功能所解决问题的比例，需注意“功能使用率≠目标受众占比”——部分用户可能因未发现功能而未使用，核心问题为“多少用户存在该功能需解决的特定问题”；</li>
+<li>采用率（Adoption，%）：特定时间段内，目标用户中成功且有意义使用该功能的比例（如完成导出文件、使用筛选设置等有效操作，而非仅点击），按表现分为低（&lt;20%）、中、高（&gt;60%）三级；低采用率可能源于用户习惯依赖替代方案、功能UI隐藏或标签混淆，若问题仅影响10%用户，50%-75%的采用率即可视为成功；</li>
+<li>留存率（Retention，%）：已采用功能的用户中，后续持续使用的比例，反映功能长期价值——平均留存&gt;50%对应高战略重要性，25%-35%为中等，10%-20%为低，核心问题为“有多少采用功能的用户会再次使用”；</li>
+<li>满意度评分（Satisfaction Score，基于CES客户努力度评分）：仅针对留存用户，询问其使用功能解决问题的难易程度（选项从“比预期难得多”到“比预期容易得多”），用于挖掘留存率未体现的潜在问题（如用户虽持续使用但操作繁琐）。</li>
+</ol>
+</li>
+<li>TARS框架的战略应用：<ul>
+<li>计算S÷T得分（满意用户占比÷目标用户占比），并将所有功能纳入2×2象限矩阵分类：“表现超预期功能”（低留存但高满意度，如低频但高效的应急功能）、“负担功能”（高留存但低满意度，需优先优化）、“核心功能”（高留存高满意度）、“项目功能”（低留存低满意度），为产品团队提供优先级决策依据；</li>
+<li>强调该框架连接用户使用行为、体验与产品指标，可根据项目需求补充UX聚焦指标（如任务完成率、错误率等）。</li>
+</ul>
+</li>
+<li>关键认知纠正（转化率≠UX指标）：<ul>
+<li>转化率受多因素干扰（销售、营销、季节性、网页性能等），难以直接关联具体UX设计动作；</li>
+<li>高转化率可能伴随差UX（如强品牌吸引力、低价策略、用户无替代选择），低转化率也可能存在优UX（如offer与受众不匹配、品牌信任度低、外部竞争）；</li>
+<li>UX的核心价值体现在提升任务完成率、缩短任务时间、减少错误、避免决策瘫痪，而非直接驱动转化。</li>
+</ul>
+</li>
+</ul>
+<p><strong>重要性：</strong> TARS框架填补了“功能影响评估缺乏简单可复用UX metric”的空白，相比传统零散指标，其通过四维度闭环量化功能从“解决用户问题”到“实现长期价值”的全链路表现，帮助产品、设计、开发团队客观判断功能成败；同时纠正“唯转化率论”的认知偏差，引导行业更关注用户体验本质，为功能迭代优先级划分与资源分配提供数据支撑，尤其适合中小团队快速落地功能效果评估。</p>
+<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="http://zettelkasten.de/"><strong>zettelkasten.de</strong></a></p>
+<p>📚 <a href="https://zettelkasten.de/overview/">zettelkasten 笔记法全指南：从原理到实践，构建个人知识网络</a><br><em>图片来源：<a href="http://zettelkasten.de/">zettelkasten.de</a></em></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-3.2yyuoqg9vk.webp" alt="image.png"></p>
+<p><strong>概要：</strong> <a href="http://zettelkasten.de/">zettelkasten.de</a> 网站系统介绍了zettelkasten（卡片盒）笔记法，涵盖其核心原则、知识管理逻辑、读写应用场景、历史背景及专属工具，旨在帮助用户通过原子化笔记、关联链接构建高效知识网络，优化学习与创作 workflow。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心原则：①原子性原则（单条笔记聚焦单一主题并分配ID）；②关联性原则（通过链接而非分类建立笔记关联，辅助长期知识沉淀）。</li>
+<li>知识管理体系：基础模块包括收件箱、笔记档案库、参考文献管理器；核心技巧为用标签替代分类、为笔记添加身份标识、避免“收集者谬误”（需主动处理信息而非单纯收藏）。</li>
+<li>读写应用：①写作：以大纲为基础，将笔记内容整合进草稿，分离创作与编辑流程，迭代发布；②阅读：采用“杠铃阅读法”（深度研读+快速浏览），纸质阅读需提取笔记而非仅做页边批注，线上阅读可借助RSS高效管理。</li>
+<li>笔记库扩容：通过临时“缓冲笔记”收集信息，后续整理为数据描述、解读、综合三层内容；随档案增长构建“内容层-结构笔记层-主结构笔记+特殊标签层”的多层结构。</li>
+<li>工具与资源：推出 macOS 专属管理工具 The Archive，支持标签、链接、脚本扩展等功能；提供第三方宏包、Alfred 工作流等生态工具，同时社区论坛分享多平台工具推荐；含卢曼卡片盒历史研究、原文翻译等理论资源。</li>
+<li>常见问题解答：建议终身使用一个卡片盒；首条笔记无需纠结主题，立即启动即可；笔记链接比全文搜索更重要，需主动建立关联。</li>
+</ul>
+<p><strong>重要性：</strong> zettelkasten 笔记法通过模拟大脑思维逻辑，将孤立信息转化为互联的知识网络，既能提升学习效率与记忆留存，又能为写作、研究等创作类工作提供持续灵感支撑；其强调“主动处理信息”的核心逻辑，有效规避了信息过载时代的收藏式学习陷阱，是个人知识管理的经典且实用的方法论。</p>
+<h1 id="五、专利-amp-论文"><a href="#五、专利-amp-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><h1 id="【苹果（Apple）-amp-普渡大学】"><a href="#【苹果（Apple）-amp-普渡大学】" class="headerlink" title="【苹果（Apple）&amp; 普渡大学】"></a>【苹果（Apple）&amp; 普渡大学】</h1><p>📱<a href="https://9to5mac.com/2025/12/19/apple-study-shows-how-an-ai-powered-isp-could-dramatically-improve-low-light-iphone-photos/">Apple study shows how an AI-powered ISP could dramatically improve low-light iPhone photos</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-4.83aje0g744.webp" alt="image.png"></p>
+<p><em>图片来源：9to5mac</em></p>
+<p><strong>概要：</strong> 苹果联合普渡大学于2025年12月19日发布研究成果，推出名为DarkDiff的AI模型，通过将生成式扩散模型深度集成到相机图像信号处理（ISP）流程，而非传统后期处理，解决极暗环境下照片噪点多、细节丢失且易出现“油画感”的问题，处理效果可媲美长曝光参考图，但目前存在算力、速度及非英文文本识别局限。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心痛点与技术突破：极暗环境下相机传感器进光不足，传统ISP算法或后期AI为降噪常过度平滑图像，导致细节模糊、“油画感”明显；DarkDiff创新将预训练的生成式扩散模型（基于Stable Diffusion）融入ISP早期流程，在ISP完成白平衡、去马赛克生成线性RGB图像后，直接介入降噪与细节生成，从源头提升画质。</li>
+<li>关键技术设计：<ol>
+<li>局部图像块注意力机制：聚焦图像局部结构，避免AI“幻觉”（无中生有篡改内容），确保细节忠实于原始场景；</li>
+<li>无分类器引导技术：可调节引导强度，平衡图像平滑度与锐利度（低引导更平滑，高引导显细节，需避免伪影）。</li>
+</ol>
+</li>
+<li>测试效果：使用索尼A7SII在极暗环境拍摄（曝光时间最短0.033秒，需300倍数字增益），DarkDiff处理后的图像在色彩还原、细节清晰度上优于ExposureDiffusion等主流模型，且可媲美三脚架300倍长曝光的参考图，在三项低光RAW图像基准测试中感知质量达行业领先。</li>
+<li>当前局限：处理速度远慢于传统算法，算力需求高，若手机本地运行易耗尽电量，未来或需依赖云端；对低光场景下的非英文文本识别能力较弱；目前仅为研究成果，未明确何时应用于iPhone。</li>
+</ul>
+<p><strong>重要性：</strong> DarkDiff突破了传统低光摄影依赖后期修图的技术路径，为移动设备计算摄影提供新方向，体现苹果在AI与影像融合领域的技术深耕；虽暂未商用，但为未来iPhone夜拍能力升级奠定基础，也为行业解决“低光画质与细节保真”矛盾提供参考，推动移动摄影向更复杂光线场景拓展。</p>
+<blockquote>
+<p><a href="https://arxiv.org/abs/2505.23743"><strong>DarkDiff: Advancing Low-Light Raw Enhancement by Retasking Diffusion Models for Camera ISP</strong></a></p>
+</blockquote>
+<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【Mudita】"><a href="#【Mudita】" class="headerlink" title="【Mudita】"></a>【Mudita】</h1><p>📱<a href="https://mudita.com/products/phones/mudita-kompakt/">Mudita Kompakt: More offline. More life.</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-5.4ubfhcsphi.webp" alt="image.png"></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-6.4jolo7dhc7.webp" alt="image.png"></p>
+<p><em>图片来源：Mudita</em></p>
+<p><strong>概要：</strong> Mudita推出的Mudita Kompakt是一款主打“减少屏幕干扰、聚焦隐私与护眼”的极简主义E Ink电子墨水屏手机，凭借定制化系统、硬件级隐私保护、长续航等核心优势，获2025年红点设计奖与iF设计奖，同时被TechAeris评为“2025年度精选产品”，旨在帮助用户平衡数字生活与现实生活，目前提供全球版与北美版两种区域适配版本。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心产品亮点：<ol>
+<li>干扰控制与极简体验：搭载定制化操作系统，仅保留通话、短信等核心功能，无多余应用与广告，界面简洁无杂乱，帮助用户减少屏幕依赖，专注现实生活；支持作为主力机使用，适配注重“简洁与专注”的日常场景。</li>
+<li>硬件级隐私保护：配备专属物理按键，按下可从硬件层面切断麦克风与GSM调制解调器连接，同时从软件层面禁用相机、WiFi与蓝牙；全程无数据追踪，确保用户数据仅归个人所有，无第三方数据共享风险。</li>
+<li>护眼E Ink屏幕：采用4.3英寸E Ink电子墨水屏，呈现纸质般阅读体验，无蓝光伤害，可减少眼部疲劳；屏幕在强光下仍清晰可读，兼顾护眼与户外使用需求。</li>
+<li>长续航与实用功能：单次充电最长支持6天续航，解决频繁充电困扰；内置离线地图（支持无网络导航）、3.5mm耳机接口（稳定音频输出）、相机（用于文档数字化或记录回忆），同时机身采用人体工学设计，耐用性强。</li>
+</ol>
+</li>
+<li>版本与适配：<ul>
+<li>全球版：通过FCC与PTCRB认证，在欧洲、美国、澳大利亚、新西兰等地区网络适配性强，同时支持北美、亚洲、南美洲等地区的出行使用；</li>
+<li>北美版：专为美国、加拿大市场优化（同样FCC与PTCRB认证），适配当地独特移动网络需求，在其他地区使用时稳定性略低于北美本土。</li>
+</ul>
+</li>
+<li>购买与售后保障：<ul>
+<li>提供免费配送服务、14天满意保障（未损坏情况下可全额退款，含配套配件）；</li>
+<li>机身享有2年保修，同时提供5年软件与安全更新支持；</li>
+<li>支持通过Mudita Center桌面应用侧载第三方Android应用，但非E Ink屏幕优化或依赖谷歌服务的应用可能存在兼容性问题，官方不保证第三方应用适配效果。</li>
+</ul>
+</li>
+<li>设计认可度：凭借“简洁、实用、以用户福祉为核心”的设计理念，获2025年红点设计奖、iF设计奖两大国际设计奖项，同时被TechAeris评为“2025年度精选产品”，认可其在“正念科技”领域的创新价值。</li>
+</ul>
+<p><strong>重要性：</strong> Mudita Kompakt填补了“极简主义功能机”市场的空白，在智能手机功能过剩、用户受屏幕干扰严重的当下，以“去冗余、重隐私、护健康”的定位，为追求数字极简生活的用户提供新选择；其硬件级隐私保护与E Ink护眼技术的结合，既响应了用户对数据安全的关注，也解决了长期使用电子设备的眼部健康问题，同时获国际设计奖项的认可，为“科技产品应服务于人的生活平衡”提供了实践范本。</p>
+<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="【宝马（BMW）-amp-汽车轻量化领域】"><a href="#【宝马（BMW）-amp-汽车轻量化领域】" class="headerlink" title="【宝马（BMW）&amp; 汽车轻量化领域】"></a>【宝马（BMW）&amp; 汽车轻量化领域】</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/answer-making-cars-lighter-youre-sitting-it">The answer to making cars lighter? You’re sitting on it…</a></p>
+<p>让汽车更轻量化的答案是什么？答案可能就藏在你正坐着的东西上……</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-7.2dp72fltl9.webp" alt="image.png"></p>
+<p><em>图片来源：Autocar</em></p>
+<p><strong>概要：</strong> 2025年12月24日，Autocar聚焦汽车轻量化核心突破口——座椅减重，以宝马M Visionary Materials座椅为核心案例，结合行业技术实践，指出座椅作为汽车“隐形重部件”（传统座椅系统总重约50kg），可通过材料创新、结构优化、先进制造工艺实现大幅减重与可持续升级，同时补充汽车轻量化的整体技术路径与行业价值。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、汽车座椅减重：轻量化的“关键隐形领域”"><a href="#一、汽车座椅减重：轻量化的“关键隐形领域”" class="headerlink" title="一、汽车座椅减重：轻量化的“关键隐形领域”"></a>一、汽车座椅减重：轻量化的“关键隐形领域”</h3><ol>
+<li><strong>传统座椅的重量痛点</strong><ul>
+<li>结构复杂：单座包含底座&#x2F;靠背框架、泡沫填充、头枕、调节机构（ lumbar支撑、 recliner等）、加热&#x2F;通风模块及安全组件（如座椅气囊），蒂森克虏伯数据显示，普通前排座椅钢框架单重12.5kg，前后排座椅总重约50kg。</li>
+<li>现有轻量化局限：当前多采用轻量化钢、铝材，仅能实现15%左右减重（如蒂森克虏伯轻量化钢方案），难以满足汽车整体轻量化需求。</li>
+</ul>
+</li>
+<li><strong>行业创新实践</strong><ul>
+<li>宝马M Visionary Materials座椅（核心案例）：<ul>
+<li>技术突破：与Gradel Light Weight合作，采用<strong>机器人 filament缠绕工艺</strong>（树脂混合纤维丝绕关键节点骨架缠绕成型），结构强度与传统材料持平，但重量降低60%；减少零部件数量，同时外观极简且可视化骨架设计。</li>
+<li>可持续性：使用回收材料、植物基原料及生物基皮革替代品，碳足迹较宝马M碳纤维运动座椅降低90%，获2024年Altair Enlighten奖“可持续工艺”类别一等奖，生命周期末端回收便捷性提升。</li>
+</ul>
+</li>
+<li>其他品牌探索：丰田尝试座椅结构3D打印；保时捷2021年推出3D打印全桶形座椅；奥迪与不伦瑞克艺术大学合作“Concept Breathe”座椅（生物可降解塑料骨架+38个活性缓冲垫）。</li>
+<li>材料创新：网易新闻提及“增强尼龙座椅底座”，密度1.1-1.3g&#x2F;cm³（远低于钢7.8g&#x2F;cm³、铝2.7g&#x2F;cm³），单套底座减重30%-50%，且抗疲劳、抗冲击性能达标。</li>
+</ul>
+</li>
+</ol>
+<h3 id="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"><a href="#二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）" class="headerlink" title="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"></a>二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）</h3><ol>
+<li><strong>核心目标</strong><ul>
+<li>平衡性能与减重：在保证车身强度、刚度、耐撞性等前提下降低整备质量，提升操控性、制动安全性（减重100kg，燃油车WLTC油耗降0.3-0.6L&#x2F;100km；电动车续航增6%-9%，电池成本省15%-20%）。</li>
+<li>行业标准：白车身轻量化系数（宝马提出，L&#x3D;M&#x2F;(Ct×A)，系数越小越优）、整车轻量化系数（《节能与新能源汽车技术路线图3.0》提出，纳入动力、能耗等因素），2035年纯电动乘用车轻量化系数需较2020年降35%。</li>
+</ul>
+</li>
+<li><strong>三大技术路线</strong><ul>
+<li>先进材料：铝合金（悬架、车门等，密度仅钢1&#x2F;3）、镁合金（内饰件、座椅骨架，密度1.74g&#x2F;cm³）、钛合金（高比强度但成本高）、碳纤维复合材料（强度为钢7-9倍，当前应用于高端车型）。</li>
+<li>先进设计：拓扑优化（优化材料分布）、尺寸&#x2F;形状优化，结合CAE仿真减少冗余设计；零部件集成（如电池底盘一体化CTC）。</li>
+<li>先进制造：激光焊接、热冲压成型、异种材料连接（胶接+铆接）、一体化压铸（一次性成型多零件，革命性减重）。</li>
+</ul>
+</li>
+</ol>
+<h3 id="三、轻量化的行业价值与意义"><a href="#三、轻量化的行业价值与意义" class="headerlink" title="三、轻量化的行业价值与意义"></a>三、轻量化的行业价值与意义</h3><ul>
+<li>环保与能效：美国能源部数据显示，车辆减重10%可提升燃油经济性6%-8%，若1&#x2F;4美国车队采用轻量化部件，2030年每年可节省超50亿加仑燃油；电动车减重可抵消电池&#x2F;电机重量，延长续航或降低电池成本。</li>
+<li>可持续转型：宝马座椅案例印证“轻量化与可持续性协同”，材料循环利用、低碳制造成为行业趋势，符合全球减排目标。</li>
+</ul>
+<p><strong>重要性：</strong> 座椅减重作为汽车轻量化的“细分关键领域”，宝马M Visionary Materials座椅等创新案例为行业提供“轻量化+可持续+设计感”的整合方案，打破“减重必降性能”“环保必增成本”的误区；同时，汽车轻量化整体技术框架明确了从材料、设计到制造的全链路路径，对燃油车降油耗、电动车提续航、行业实现“双碳”目标具有核心推动作用，也为零部件企业（如材料供应商、设备厂商）指明创新方向。</p>
 ]]></content>
       <tags>
         <tag>小行周刊</tag>
@@ -1351,6 +1333,190 @@ git rerere gc          # 清理过期记录
       </tags>
   </entry>
   <entry>
+    <title>第九期：续航优化</title>
+    <url>//2026/03/02/weekly-09/</url>
+    <content><![CDATA[<h1 id="第九期：续航优化"><a href="#第九期：续航优化" class="headerlink" title="第九期：续航优化"></a>第九期：续航优化</h1><h1 id="文章速览"><a href="#文章速览" class="headerlink" title="文章速览"></a>文章速览</h1><p><strong>苹果 × 谷歌官宣！Siri 换上 Gemini 大脑</strong><br>苹果与谷歌达成多年合作，Gemini 成为新版 Siri 底层 AI，推动谷歌市值首破 4 万亿美元。<br><strong>CES 2026 美容黑科技爆发</strong><br>LED 面膜、无针导入、AI 皮肤传感成主流，精准护肤与家用医美成为新趋势。<br><strong>2026 顶级设计系统合集</strong><br>收录 Airbnb、Shopify、IBM 等大厂规范，组件、色彩、资源一站式参考。<br><strong>多元兴趣，是你的核心优势</strong><br>未来 2–3 年是跨界探索黄金期，整合多领域技能，打造不可替代的个人竞争力。<br><strong>苹果新专利：设备传感器自动排水</strong><br>脉冲加热技术主动清除积水 &#x2F; 杂质，大幅提升手表、手机在潮湿环境下的精度与可靠性。<br><strong>Pixel 续航大升级：AI 根治耗电</strong><br>谷歌系统级电源优化，智能管控后台与唤醒，待机与日常使用更省电。<br><strong>15 万英镑越野怪兽登场</strong><br>门式桥改装硬派越野车，专为消防、救援等专业场景打造，回归硬核工具属性。</p>
+<span id="more"></span>
+<h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><p><strong>谷歌和苹果</strong></p>
+<p><strong>📱<a href="https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp">苹果和谷歌正式宣布对 Siri 进行改版</a></strong></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/imagsse.99twanwe3n.webp"></p>
+<p><em>图片来源：Nano Banana Pro &#x2F; The Rundown</em></p>
+<p><strong>简讯：</strong> 苹果和谷歌刚刚正式<a href="https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>宣布了</strong></a>一项多年合作关系，双方将使用 Gemini 为苹果的基础 AI 模型以及期待已久的 Siri 升级（预计将于今年晚些时候推出）提供支持。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>两家科技巨头发表联合声明确认了这笔交易，苹果公司表示，Gemini 为其人工智能“提供了最强大的基础”。</li>
+<li><a href="https://www.rundown.ai/articles/apple-taps-gemini-for-siri-overhaul?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>彭博社在11 月份</strong></a>率先<a href="https://www.bloomberg.com/news/articles/2025-11-05/apple-plans-to-use-1-2-trillion-parameter-google-gemini-model-to-power-new-siri?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>报道了</strong></a>这笔潜在交易，称苹果每年将花费约 10 亿美元用于获得谷歌的技术许可。</li>
+<li>苹果公司<a href="https://www.cnbc.com/2026/01/12/apple-google-ai-siri-gemini.html?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>告诉</strong></a>CNBC，其与 ChatGPT 的合作协议仍然有效，同时确认其人工智能功能将继续在设备上运行，并通过私有云计算运行。</li>
+<li>该消息一度推动谷歌市值首次突破 4 万亿美元大关，目前仅次于英伟达、微软和苹果公司。</li>
+</ul>
+<p><strong>重要性：</strong> 在围绕 Siri 未来发展方向的种种猜测之后，苹果终于（正式）选定了方向——将 Siri 的人工智能开发外包给其主要竞争对手。这笔交易印证了谷歌 Gemini 项目的强势崛起，同时也让苹果与 OpenAI 的合作显得有些尴尬，因为 Siri 的“大脑”正是由其最大的竞争对手 OpenAI 提供技术支持。</p>
+<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.inspiration-creation.com/cosmeticseeds-blog//ces2026"><strong>设计美学 🍀 Beauty Tech CES 2026📱 Beauty Innovation at CES 2026 — Beauty Tech 趋势盘点</strong></a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image.8dxev7k1lt.webp" alt="image.png"></p>
+<p>图片来源：Inspiration Creation</p>
+<p><strong>简讯：</strong></p>
+<p>Inspiration-Creation 在其 Cosmeticseeds 博客梳理了 <strong>CES 2026 美容科技创新亮点</strong>，重点展示了在美容与科技融合领域获得奖项的四项前沿技术，它们体现了个性化、非侵入式治疗、AI 驱动预测与精细化护肤趋势。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>L’Oréal 推出 <strong>LED Face Mask</strong>︱超薄柔性 LED 面膜，通过红光和近红外光每日 10 分钟处理细纹与肤色不均，代表居家医美设备趋势。</li>
+<li>L’Oréal 的 <strong>SkinBoosters Jet</strong>︱无针微喷雾技术以高速微雾方式将活性成分导入角质层，实现医疗级护肤效果，无痛无恢复期。</li>
+<li>Amorepacific 的 <strong>Skinsight™</strong>︱与 MIT 合作的“电子皮肤”传感贴片实时采集皮肤老化信号，预测老化轨迹并提供个性化护肤建议。</li>
+<li>LG Household &amp; Health Care 的 <strong>Hyper Rejuvenating Eye Patch</strong>︱结合 AI 诊断、成分个性化与光疗的眼部补丁，为特定肌肤需求提供定制化、免手操作治疗。</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>这篇趋势汇总反映了 <strong>美容科技由单纯产品升级向精准、数据与 AI 驱动的整体解决方案演进</strong>的方向。技术不再只满足基础护理，而是聚焦<strong>个性化体验、非侵入性治疗与智能反馈机制</strong>，标志着美容行业在科技融合上进入一个新阶段、尤其在居家护理与预测性健康管理层面形成新的增长动能。</p>
+<p><a href="https://www.youtube.com/watch?v=b-PhgLFCHPw">[CES 2026] Introducing Skinsight: AI-Powered Skin Analysis for Holistic Beauty</a></p>
+<p><a href="https://x.com/minchoi/status/2010473496233603443?s=20">https://x.com/minchoi/status/2010473496233603443?s=20</a></p>
+<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><p><a href="https://www.adhamdannaway.com/blog/design-systems/design-system-examples"><strong>Best design system examples in 2026</strong></a></p>
+<p><strong>设计系统📚 <em>Design System Examples — Adham Dannaway</em></strong></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-1.b9g2fbuvj.webp" alt="image.png"></p>
+<p>图片来源：Adham Dannaway</p>
+<p><strong>简讯：</strong></p>
+<p>这篇文章收集整理了一系列优秀的 <strong>设计系统实例与资源链接</strong>，涵盖企业级、开源与广泛启发性的方案，旨在帮助设计师和产品团队理解与借鉴真实世界中设计系统的结构、规范与实践。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>文章通过列表形式介绍了多个设计系统示例，包括界面组件库、规范文档、品牌视觉规则等。</li>
+<li>每个示例均附带链接与简要说明，让读者能够直接查看其结构、组件设计与规范应用。</li>
+<li>覆盖范围从大型企业（如 Airbnb、Shopify、IBM、Atlassian 等）到开源社区项目，展示了不同规模组织的设计系统构建方式。</li>
+<li>示例内容通常包括：组件样式指南、色彩与排版规范、布局与响应式策略、可访问性指南、代码与设计资源链接。</li>
+<li>同时文章还提供了一些设计系统聚合资源页，可供进一步探索更多真实世界的系统例子。</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>通过汇总现实中成熟设计系统的示例，这篇文章为设计师和产品团队提供了<strong>借鉴参考与学习路径</strong>，帮助理解“设计系统不仅是 UI 组件集合，更是跨团队一致性、可扩展性与协作流程的基础”，有助于提升设计与开发一致性、加速产品迭代与构建更可靠的界面体系。</p>
+<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><h1 id="【DAN-KOE】"><a href="#【DAN-KOE】" class="headerlink" title="【DAN KOE】"></a>【DAN KOE】</h1><p>📚<a href="https://x.com/thedankoe/status/2010042119121957316">如果你有多种兴趣，不要浪费接下来的2-3年</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-2.4qrv7oo93k.webp" alt="image.png"></p>
+<p><em>图片来源：文章原文配图</em></p>
+<p><strong>概要：</strong> 作者DAN KOE发布文章，核心观点为“多种兴趣并非劣势而是独特优势”，鼓励读者充分利用未来2-3年时间，通过自我学习、内容创作、建立成长系统、深度探索等方式，整合跨领域兴趣与技能，最终找到专属价值方向，文中辅以多个成功案例佐证，引发读者对“兴趣多样性”的重新认知。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、核心观点与价值主张"><a href="#一、核心观点与价值主张" class="headerlink" title="一、核心观点与价值主张"></a>一、核心观点与价值主张</h3><ol>
+<li><strong>重新定义兴趣多样性</strong>：多种兴趣不是分散精力的负担，而是构建差异化竞争力的基础，跨领域知识与技能的结合能创造出独特价值；</li>
+<li><strong>时间窗口的重要性</strong>：未来2-3年是探索多元兴趣的黄金时期，这段时间足够完成从“浅尝辄止”到“深度入门”的跨越，避免因过早限定单一方向而错失潜力领域；</li>
+<li><strong>核心逻辑</strong>：拒绝“非此即彼”的选择困境，通过持续探索与实践，让兴趣之间产生协同效应，而非被迫放弃部分兴趣。</li>
+</ol>
+<h3 id="二、行动建议：如何落地多元兴趣探索"><a href="#二、行动建议：如何落地多元兴趣探索" class="headerlink" title="二、行动建议：如何落地多元兴趣探索"></a>二、行动建议：如何落地多元兴趣探索</h3><ol>
+<li><strong>自我学习</strong>：借助在线课程、书籍等资源，系统性学习各兴趣领域的核心知识，搭建基础认知框架；</li>
+<li><strong>内容创作</strong>：通过写作、视频制作、播客等形式，输出所学所感，在分享中深化理解，同时积累个人影响力；</li>
+<li><strong>建立成长系统</strong>：设计可复用的学习流程与复盘机制（如每周总结、月度复盘），确保持续进步，避免探索流于表面；</li>
+<li><strong>深度探索原则</strong>：每个兴趣领域至少投入足够时间达到“入门以上”水平，了解核心逻辑与行业痛点，为后续跨界整合铺垫。</li>
+</ol>
+<h3 id="三、案例支撑：跨领域成功范式"><a href="#三、案例支撑：跨领域成功范式" class="headerlink" title="三、案例支撑：跨领域成功范式"></a>三、案例支撑：跨领域成功范式</h3><ul>
+<li>艺术与科学交叉：在设计、科技产品等领域，通过艺术审美与科学逻辑的结合，打造兼具颜值与实用性的创新产品；</li>
+<li>商业与创意融合：利用商业思维整合创意资源，将兴趣转化为可持续的商业项目（如手工创作+线上电商、技术能力+内容服务）；</li>
+<li>多技能协同：如“编程+设计+写作”“手工制作+教育”等组合，形成难以被单一领域从业者替代的核心竞争力。</li>
+</ul>
+<h3 id="四、读者反馈与共鸣点"><a href="#四、读者反馈与共鸣点" class="headerlink" title="四、读者反馈与共鸣点"></a>四、读者反馈与共鸣点</h3><ol>
+<li>Trace Cohen：认同“创业精神是后天培养的”，多元兴趣探索过程本身就是锻炼综合能力的过程；</li>
+<li>Tony：文章值得反复阅读，每次都能获得新启发，缓解了“兴趣太多无法聚焦”的焦虑；</li>
+<li>Darby Bailey, Ph.D.：强调跨学科知识的重要性，与文章“兴趣整合”理念高度契合；</li>
+<li>Phillionaire：分享自身跨领域成功经验，印证了“多元兴趣可转化为实际价值”；</li>
+<li>Ashira：通过文章重新接纳自己的兴趣多样性，不再因“不够专注”而自我否定。</li>
+</ol>
+<h3 id="五、核心结论"><a href="#五、核心结论" class="headerlink" title="五、核心结论"></a>五、核心结论</h3><ul>
+<li>关键心态：不要害怕尝试新事物，失败是探索过程中的必然环节，每一次尝试都是认知升级的机会；</li>
+<li>终极目标：并非成为所有领域的专家，而是通过整合多元兴趣，形成“人无我有”的独特优势，找到既热爱又能创造价值的专属路径。</li>
+</ul>
+<p><strong>重要性</strong>：文章直击“兴趣多元者的选择焦虑”，打破了“专注单一领域才能成功”的传统认知，为互联网时代“斜杠青年”“跨领域创作者”提供了行动指南。其核心价值在于引导读者将“兴趣分散”的痛点转化为“跨界整合”的亮点，尤其适合具备多种技能、渴望突破单一职业路径的人群，为个人成长与职业发展提供了全新思路。</p>
+<h1 id="五、专利-amp-论文"><a href="#五、专利-amp-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><p><a href="https://x.com/PatentlyApple/status/2008654965041156395">⌚ [苹果新专利：脉冲加热式液体喷射技术，赋能设备传感器自清洁]</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-3.9gx463fvgx.webp" alt="image.png"></p>
+<p><em>图片来源：综合专利公开信息报道</em></p>
+<p><strong>概要：</strong> 苹果公司于2026年1月7日获批“先进液体喷射技术”专利，核心为通过脉冲加热产生并膨胀气穴，主动清除智能手表、手机等设备压力传感器腔内的积水与堵塞物，替代现有被动排水方式，显著提升潮湿环境下传感器的可靠性与测量精度，标志着苹果在可穿戴设备环境适应性技术上的重要突破。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、专利核心信息与技术原理"><a href="#一、专利核心信息与技术原理" class="headerlink" title="一、专利核心信息与技术原理"></a>一、专利核心信息与技术原理</h3><ol>
+<li><strong>基础信息</strong><ul>
+<li>发布日期：2026年1月7日</li>
+<li>主要发明人：运动传感系统工程师Gregory Arndt博士、传感系统工程师Michael Glickman</li>
+<li>应用设备：智能手表（如Apple Watch）、手机、平板电脑、耳机等</li>
+<li>核心目标：解决压力传感器端口积水堵塞问题，保障海拔测量、健身追踪等功能的精准性</li>
+</ul>
+</li>
+<li><strong>技术原理与流程</strong><ul>
+<li>现有方法：依赖机械振动、扬声器驱动排水，属于被动式解决方案，对颗粒防护网阻挡的积水效果有限</li>
+<li>新系统两阶段加热流程：<ol>
+<li>第一阶段：设备检测到压力端口堵塞后，释放短促高功率脉冲，快速加热腔内部分液体，在加热器周围形成气穴；</li>
+<li>第二阶段：通过低功率脉冲使气穴膨胀，产生类似“鲸鱼喷水孔”的推力，突破液膜并排出堵塞物（积水或杂质）。</li>
+</ol>
+</li>
+<li>硬件设计：加热元件可采用线圈、键合线或薄膜加热器，搭配热隔离结构提升能量利用效率。</li>
+</ul>
+</li>
+</ol>
+<h3 id="二、核心优势与应用价值"><a href="#二、核心优势与应用价值" class="headerlink" title="二、核心优势与应用价值"></a>二、核心优势与应用价值</h3><ol>
+<li><strong>技术优势</strong><ul>
+<li>主动高效：自动检测堵塞并主动清除，不受蒸发速度、颗粒阻挡影响，比被动干燥更可靠；</li>
+<li>节能适配：相比煮沸式除水更节能，可根据设备电池状态调整功率，延迟激活至脱离水环境，避免无效消耗；</li>
+<li>精度保障：即使设备接触水后，也能快速恢复压力传感器功能，确保海拔、气压等数据读取准确。</li>
+</ul>
+</li>
+<li><strong>应用场景拓展</strong><ul>
+<li>可穿戴设备：Apple Watch等在游泳、雨天、高湿度环境使用时，仍能精准提供健身追踪、海拔测量服务；</li>
+<li>移动设备：手机、平板电脑在户外潮湿场景（如海边、雨天）使用时，传感器性能不受积水影响；</li>
+<li>音频设备：耳机等小型设备的压力传感器或接口，可通过该技术避免积水损坏或功能失效。</li>
+</ul>
+</li>
+</ol>
+<h3 id="三、行业意义与技术趋势"><a href="#三、行业意义与技术趋势" class="headerlink" title="三、行业意义与技术趋势"></a>三、行业意义与技术趋势</h3><ol>
+<li><strong>对苹果产品的影响</strong>：弥补现有设备压力传感器“无主动除水机制”的短板，强化可穿戴设备的环境适应性，提升用户在潮湿场景下的使用体验，为健身、户外等核心功能提供更稳定的技术支撑。</li>
+<li><strong>行业技术趋势</strong>：推动传感器向“自维护”方向发展，无需用户干预即可自主应对环境干扰（如积水、杂质堵塞），为消费电子设备的可靠性设计提供新范式。</li>
+<li><strong>关联技术协同</strong>：与苹果另一项“内置光学检测的智能触控面板”专利形成技术互补，后者可主动补偿环境光干扰，共同构建设备“多场景自适应防护体系”。</li>
+</ol>
+<p><strong>重要性</strong>：该专利是苹果在环境传感器优化领域的关键创新，通过主动式除水方案解决了消费电子设备在潮湿环境下的核心痛点，不仅提升了产品使用体验与可靠性，更引领了“传感器自维护”的行业发展方向，为可穿戴设备、移动设备的场景拓展奠定了技术基础。</p>
+<h1 id="六、Mobile-OR-Glasses"><a href="#六、Mobile-OR-Glasses" class="headerlink" title="六、Mobile OR Glasses"></a>六、Mobile OR Glasses</h1><h2 id="Android-Authority-—-Google-solved-the-biggest-issue-with-Pixel-battery-life"><a href="#Android-Authority-—-Google-solved-the-biggest-issue-with-Pixel-battery-life" class="headerlink" title="Android Authority — Google solved the biggest issue with Pixel battery life"></a><a href="https://www.androidauthority.com/google-solved-biggest-issue-with-pixel-battery-life-3633075/"><strong>Android Authority — <em>Google solved the biggest issue with Pixel battery life</em></strong></a></h2><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-4.2oc2jmpo2b.webp" alt="image.png"></p>
+<p><strong>概要：</strong></p>
+<p>这篇文章介绍了 Google 在最新 <strong>Pixel 手机电池寿命表现方面的重大改进</strong>。文章指出，Google 通过一项系统级优化解决了 Pixel 手机长期以来用户抱怨的电池续航不稳定问题，显著提升日常使用电池表现，尤其是在背景任务调度与能源管理方面。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li><p><strong>核心改进</strong></p>
+<p>Google 为 Pixel 系列引入了一种新的 <strong>系统电源管理机制</strong>，优化了后台任务调度、应用唤醒控制和电量分配策略，从而减少不必要的能源消耗，延长整体续航时间。</p>
+</li>
+<li><p><strong>背景问题</strong></p>
+<p>在此前几代 Pixel 手机上，一些用户反馈电池寿命不如同档竞品，主要原因在于：</p>
+<ul>
+<li>部分后台应用频繁唤醒设备</li>
+<li>系统任务调度不精细导致能耗波动</li>
+<li>部分场景下电量分配不够智能</li>
+</ul>
+</li>
+<li><p><strong>具体优化措施</strong></p>
+<ul>
+<li><strong>动态后台控制</strong>：系统更加智能识别何时允许后台活动运行，何时限制唤醒，从而减少不必要的 CPU 与网络使用。</li>
+<li><strong>AI 预测电量使用模式</strong>：利用机器学习更准确预测用户行为，根据习惯调整电源分配与唤醒策略。</li>
+<li><strong>优化系统服务调度</strong>：减少系统服务不必要的启动与运行频率，让待机与低活动阶段更省电。</li>
+</ul>
+</li>
+<li><p><strong>实际表现提升</strong></p>
+<ul>
+<li>普遍用户测试显示在日常混合使用场景下电池续航有所延长，与上一代 Pixel 机型相比在部分任务中表现出明显优势。</li>
+<li>特别在夜间待机和轻度使用场景（如社交应用、浏览网页、播放媒体内容）中省电效果更显著。</li>
+</ul>
+</li>
+<li><p><strong>对比竞品</strong></p>
+<p>虽然 Pixel 仍面临与某些旗舰竞品电池容量与续航时间差距的问题，但这一系统优化已明显缩小了用户体验上的差别。</p>
+</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>这次改进表明电池性能不仅取决于电池容量与硬件参数，更与系统级能源调度策略密切相关。Google 通过软硬协同优化，解决了长期用户反馈的痛点，为 Pixel 系列提升整体续航竞争力奠定了重要基础，同时也体现了 AI 和智能调度在移动能源管理中的潜力。</p>
+<h1 id="七、Car-OR-Motor"><a href="#七、Car-OR-Motor" class="headerlink" title="七、Car OR Motor"></a>七、Car OR Motor</h1><p><strong>汽车</strong></p>
+<p>🚙 <a href="https://www.autocar.co.uk/car-news/new-cars/high-and-mighty-we-drive-%C2%A3150000-portal-axle-ineos">Autocar 试驾门式桥怪兽版 Ineos Automotive Grenadier</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-5.73uhow22ah.webp" alt="image.png"></p>
+<p><em>图片来源：Autocar</em></p>
+<p><strong>简讯：</strong></p>
+<p>英国汽车媒体报道了一款由德国改装专家 Letech 打造的门式桥版本 Ineos Grenadier，这台售价高达 15 万英镑的车型把原本就极端硬派的越野车，升级为接近工程装备级别的专业工具车。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>最大变化是采用 <strong>portal axle（门式车桥）</strong> 结构，使车桥中心高于轮心，大幅提升离地间隙与通过角度，这是军用和特种救援车辆常见方案。</li>
+<li>改装后离地间隙显著增加，可跨越岩石、沟壑和基础设施障碍，而无需依赖过度悬挂行程。</li>
+<li>车辆并非面向普通越野玩家，而是瞄准消防、救援、公用事业巡检等 <strong>高可靠性任务场景</strong>。</li>
+<li>保留 BMW 来源的直列六缸动力系统与梯形车架结构，强调“可修复性”和长期耐用，而不是电子化豪华体验。</li>
+<li>Letech 对传动、悬挂、制动与整车结构进行了系统级强化，使其能够承受长期重载和极端环境运行。</li>
+<li>高昂售价来自低产量工程化改装，而非消费级选装，本质更接近特种设备采购逻辑。</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>这台 portal-axle Grenadier 展示了一条与当前 SUV“城市化、电子化”完全相反的产品路径——不是让越野车更像乘用车，而是让其回归 <strong>基础设施工具属性</strong>。在电动化与软件定义汽车成为主流的背景下，这类机械强化型车辆反而在专业领域形成不可替代的细分价值。</p>
+]]></content>
+      <tags>
+        <tag>小行周刊</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>第八期：眼识革新</title>
     <url>//2026/03/02/weekly-08/</url>
     <content><![CDATA[<h1 id="第八期：眼识革新"><a href="#第八期：眼识革新" class="headerlink" title="第八期：眼识革新"></a>第八期：眼识革新</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h2 id="🛠️在-Google-Labs-中查找数十种免费的-AI-工具"><a href="#🛠️在-Google-Labs-中查找数十种免费的-AI-工具" class="headerlink" title="🛠️在 Google Labs 中查找数十种免费的 AI 工具"></a><strong>🛠️<a href="https://app.therundown.ai/guides/find-dozens-of-free-ai-tools-with-google-labs?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=anthropic-blocks-xai-s-claude-access">在 Google Labs 中查找数十种免费的 AI 工具</a></strong></h2><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/08/imag22e.9ddhxo4ioz.webp"></p>
@@ -1657,190 +1823,6 @@ git rerere gc          # 清理过期记录
 </ul>
 <p><strong>重要性：</strong></p>
 <p>该手机固定系统解决了摩托车骑行场景下长期存在的<strong>稳定性差、易振动、充电不便和安装繁琐</strong>等痛点，通过机械设计与供电集成提升了手机作为导航与辅助工具的可靠性。这种解决方案对提升骑行安全、减少分心操作具有实用价值，尤其在长途摩旅与多功能装备体系中更具吸引力。</p>
-]]></content>
-      <tags>
-        <tag>小行周刊</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第九期：续航优化</title>
-    <url>//2026/03/02/weekly-09/</url>
-    <content><![CDATA[<h1 id="第九期：续航优化"><a href="#第九期：续航优化" class="headerlink" title="第九期：续航优化"></a>第九期：续航优化</h1><h1 id="文章速览"><a href="#文章速览" class="headerlink" title="文章速览"></a>文章速览</h1><p><strong>苹果 × 谷歌官宣！Siri 换上 Gemini 大脑</strong><br>苹果与谷歌达成多年合作，Gemini 成为新版 Siri 底层 AI，推动谷歌市值首破 4 万亿美元。<br><strong>CES 2026 美容黑科技爆发</strong><br>LED 面膜、无针导入、AI 皮肤传感成主流，精准护肤与家用医美成为新趋势。<br><strong>2026 顶级设计系统合集</strong><br>收录 Airbnb、Shopify、IBM 等大厂规范，组件、色彩、资源一站式参考。<br><strong>多元兴趣，是你的核心优势</strong><br>未来 2–3 年是跨界探索黄金期，整合多领域技能，打造不可替代的个人竞争力。<br><strong>苹果新专利：设备传感器自动排水</strong><br>脉冲加热技术主动清除积水 &#x2F; 杂质，大幅提升手表、手机在潮湿环境下的精度与可靠性。<br><strong>Pixel 续航大升级：AI 根治耗电</strong><br>谷歌系统级电源优化，智能管控后台与唤醒，待机与日常使用更省电。<br><strong>15 万英镑越野怪兽登场</strong><br>门式桥改装硬派越野车，专为消防、救援等专业场景打造，回归硬核工具属性。</p>
-<span id="more"></span>
-<h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><p><strong>谷歌和苹果</strong></p>
-<p><strong>📱<a href="https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp">苹果和谷歌正式宣布对 Siri 进行改版</a></strong></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/imagsse.99twanwe3n.webp"></p>
-<p><em>图片来源：Nano Banana Pro &#x2F; The Rundown</em></p>
-<p><strong>简讯：</strong> 苹果和谷歌刚刚正式<a href="https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>宣布了</strong></a>一项多年合作关系，双方将使用 Gemini 为苹果的基础 AI 模型以及期待已久的 Siri 升级（预计将于今年晚些时候推出）提供支持。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>两家科技巨头发表联合声明确认了这笔交易，苹果公司表示，Gemini 为其人工智能“提供了最强大的基础”。</li>
-<li><a href="https://www.rundown.ai/articles/apple-taps-gemini-for-siri-overhaul?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>彭博社在11 月份</strong></a>率先<a href="https://www.bloomberg.com/news/articles/2025-11-05/apple-plans-to-use-1-2-trillion-parameter-google-gemini-model-to-power-new-siri?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>报道了</strong></a>这笔潜在交易，称苹果每年将花费约 10 亿美元用于获得谷歌的技术许可。</li>
-<li>苹果公司<a href="https://www.cnbc.com/2026/01/12/apple-google-ai-siri-gemini.html?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=apple-google-go-official-for-siri-revamp"><strong>告诉</strong></a>CNBC，其与 ChatGPT 的合作协议仍然有效，同时确认其人工智能功能将继续在设备上运行，并通过私有云计算运行。</li>
-<li>该消息一度推动谷歌市值首次突破 4 万亿美元大关，目前仅次于英伟达、微软和苹果公司。</li>
-</ul>
-<p><strong>重要性：</strong> 在围绕 Siri 未来发展方向的种种猜测之后，苹果终于（正式）选定了方向——将 Siri 的人工智能开发外包给其主要竞争对手。这笔交易印证了谷歌 Gemini 项目的强势崛起，同时也让苹果与 OpenAI 的合作显得有些尴尬，因为 Siri 的“大脑”正是由其最大的竞争对手 OpenAI 提供技术支持。</p>
-<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.inspiration-creation.com/cosmeticseeds-blog//ces2026"><strong>设计美学 🍀 Beauty Tech CES 2026📱 Beauty Innovation at CES 2026 — Beauty Tech 趋势盘点</strong></a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image.8dxev7k1lt.webp" alt="image.png"></p>
-<p>图片来源：Inspiration Creation</p>
-<p><strong>简讯：</strong></p>
-<p>Inspiration-Creation 在其 Cosmeticseeds 博客梳理了 <strong>CES 2026 美容科技创新亮点</strong>，重点展示了在美容与科技融合领域获得奖项的四项前沿技术，它们体现了个性化、非侵入式治疗、AI 驱动预测与精细化护肤趋势。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>L’Oréal 推出 <strong>LED Face Mask</strong>︱超薄柔性 LED 面膜，通过红光和近红外光每日 10 分钟处理细纹与肤色不均，代表居家医美设备趋势。</li>
-<li>L’Oréal 的 <strong>SkinBoosters Jet</strong>︱无针微喷雾技术以高速微雾方式将活性成分导入角质层，实现医疗级护肤效果，无痛无恢复期。</li>
-<li>Amorepacific 的 <strong>Skinsight™</strong>︱与 MIT 合作的“电子皮肤”传感贴片实时采集皮肤老化信号，预测老化轨迹并提供个性化护肤建议。</li>
-<li>LG Household &amp; Health Care 的 <strong>Hyper Rejuvenating Eye Patch</strong>︱结合 AI 诊断、成分个性化与光疗的眼部补丁，为特定肌肤需求提供定制化、免手操作治疗。</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>这篇趋势汇总反映了 <strong>美容科技由单纯产品升级向精准、数据与 AI 驱动的整体解决方案演进</strong>的方向。技术不再只满足基础护理，而是聚焦<strong>个性化体验、非侵入性治疗与智能反馈机制</strong>，标志着美容行业在科技融合上进入一个新阶段、尤其在居家护理与预测性健康管理层面形成新的增长动能。</p>
-<p><a href="https://www.youtube.com/watch?v=b-PhgLFCHPw">[CES 2026] Introducing Skinsight: AI-Powered Skin Analysis for Holistic Beauty</a></p>
-<p><a href="https://x.com/minchoi/status/2010473496233603443?s=20">https://x.com/minchoi/status/2010473496233603443?s=20</a></p>
-<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><p><a href="https://www.adhamdannaway.com/blog/design-systems/design-system-examples"><strong>Best design system examples in 2026</strong></a></p>
-<p><strong>设计系统📚 <em>Design System Examples — Adham Dannaway</em></strong></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-1.b9g2fbuvj.webp" alt="image.png"></p>
-<p>图片来源：Adham Dannaway</p>
-<p><strong>简讯：</strong></p>
-<p>这篇文章收集整理了一系列优秀的 <strong>设计系统实例与资源链接</strong>，涵盖企业级、开源与广泛启发性的方案，旨在帮助设计师和产品团队理解与借鉴真实世界中设计系统的结构、规范与实践。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>文章通过列表形式介绍了多个设计系统示例，包括界面组件库、规范文档、品牌视觉规则等。</li>
-<li>每个示例均附带链接与简要说明，让读者能够直接查看其结构、组件设计与规范应用。</li>
-<li>覆盖范围从大型企业（如 Airbnb、Shopify、IBM、Atlassian 等）到开源社区项目，展示了不同规模组织的设计系统构建方式。</li>
-<li>示例内容通常包括：组件样式指南、色彩与排版规范、布局与响应式策略、可访问性指南、代码与设计资源链接。</li>
-<li>同时文章还提供了一些设计系统聚合资源页，可供进一步探索更多真实世界的系统例子。</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>通过汇总现实中成熟设计系统的示例，这篇文章为设计师和产品团队提供了<strong>借鉴参考与学习路径</strong>，帮助理解“设计系统不仅是 UI 组件集合，更是跨团队一致性、可扩展性与协作流程的基础”，有助于提升设计与开发一致性、加速产品迭代与构建更可靠的界面体系。</p>
-<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><h1 id="【DAN-KOE】"><a href="#【DAN-KOE】" class="headerlink" title="【DAN KOE】"></a>【DAN KOE】</h1><p>📚<a href="https://x.com/thedankoe/status/2010042119121957316">如果你有多种兴趣，不要浪费接下来的2-3年</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-2.4qrv7oo93k.webp" alt="image.png"></p>
-<p><em>图片来源：文章原文配图</em></p>
-<p><strong>概要：</strong> 作者DAN KOE发布文章，核心观点为“多种兴趣并非劣势而是独特优势”，鼓励读者充分利用未来2-3年时间，通过自我学习、内容创作、建立成长系统、深度探索等方式，整合跨领域兴趣与技能，最终找到专属价值方向，文中辅以多个成功案例佐证，引发读者对“兴趣多样性”的重新认知。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、核心观点与价值主张"><a href="#一、核心观点与价值主张" class="headerlink" title="一、核心观点与价值主张"></a>一、核心观点与价值主张</h3><ol>
-<li><strong>重新定义兴趣多样性</strong>：多种兴趣不是分散精力的负担，而是构建差异化竞争力的基础，跨领域知识与技能的结合能创造出独特价值；</li>
-<li><strong>时间窗口的重要性</strong>：未来2-3年是探索多元兴趣的黄金时期，这段时间足够完成从“浅尝辄止”到“深度入门”的跨越，避免因过早限定单一方向而错失潜力领域；</li>
-<li><strong>核心逻辑</strong>：拒绝“非此即彼”的选择困境，通过持续探索与实践，让兴趣之间产生协同效应，而非被迫放弃部分兴趣。</li>
-</ol>
-<h3 id="二、行动建议：如何落地多元兴趣探索"><a href="#二、行动建议：如何落地多元兴趣探索" class="headerlink" title="二、行动建议：如何落地多元兴趣探索"></a>二、行动建议：如何落地多元兴趣探索</h3><ol>
-<li><strong>自我学习</strong>：借助在线课程、书籍等资源，系统性学习各兴趣领域的核心知识，搭建基础认知框架；</li>
-<li><strong>内容创作</strong>：通过写作、视频制作、播客等形式，输出所学所感，在分享中深化理解，同时积累个人影响力；</li>
-<li><strong>建立成长系统</strong>：设计可复用的学习流程与复盘机制（如每周总结、月度复盘），确保持续进步，避免探索流于表面；</li>
-<li><strong>深度探索原则</strong>：每个兴趣领域至少投入足够时间达到“入门以上”水平，了解核心逻辑与行业痛点，为后续跨界整合铺垫。</li>
-</ol>
-<h3 id="三、案例支撑：跨领域成功范式"><a href="#三、案例支撑：跨领域成功范式" class="headerlink" title="三、案例支撑：跨领域成功范式"></a>三、案例支撑：跨领域成功范式</h3><ul>
-<li>艺术与科学交叉：在设计、科技产品等领域，通过艺术审美与科学逻辑的结合，打造兼具颜值与实用性的创新产品；</li>
-<li>商业与创意融合：利用商业思维整合创意资源，将兴趣转化为可持续的商业项目（如手工创作+线上电商、技术能力+内容服务）；</li>
-<li>多技能协同：如“编程+设计+写作”“手工制作+教育”等组合，形成难以被单一领域从业者替代的核心竞争力。</li>
-</ul>
-<h3 id="四、读者反馈与共鸣点"><a href="#四、读者反馈与共鸣点" class="headerlink" title="四、读者反馈与共鸣点"></a>四、读者反馈与共鸣点</h3><ol>
-<li>Trace Cohen：认同“创业精神是后天培养的”，多元兴趣探索过程本身就是锻炼综合能力的过程；</li>
-<li>Tony：文章值得反复阅读，每次都能获得新启发，缓解了“兴趣太多无法聚焦”的焦虑；</li>
-<li>Darby Bailey, Ph.D.：强调跨学科知识的重要性，与文章“兴趣整合”理念高度契合；</li>
-<li>Phillionaire：分享自身跨领域成功经验，印证了“多元兴趣可转化为实际价值”；</li>
-<li>Ashira：通过文章重新接纳自己的兴趣多样性，不再因“不够专注”而自我否定。</li>
-</ol>
-<h3 id="五、核心结论"><a href="#五、核心结论" class="headerlink" title="五、核心结论"></a>五、核心结论</h3><ul>
-<li>关键心态：不要害怕尝试新事物，失败是探索过程中的必然环节，每一次尝试都是认知升级的机会；</li>
-<li>终极目标：并非成为所有领域的专家，而是通过整合多元兴趣，形成“人无我有”的独特优势，找到既热爱又能创造价值的专属路径。</li>
-</ul>
-<p><strong>重要性</strong>：文章直击“兴趣多元者的选择焦虑”，打破了“专注单一领域才能成功”的传统认知，为互联网时代“斜杠青年”“跨领域创作者”提供了行动指南。其核心价值在于引导读者将“兴趣分散”的痛点转化为“跨界整合”的亮点，尤其适合具备多种技能、渴望突破单一职业路径的人群，为个人成长与职业发展提供了全新思路。</p>
-<h1 id="五、专利-amp-论文"><a href="#五、专利-amp-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><p><a href="https://x.com/PatentlyApple/status/2008654965041156395">⌚ [苹果新专利：脉冲加热式液体喷射技术，赋能设备传感器自清洁]</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-3.9gx463fvgx.webp" alt="image.png"></p>
-<p><em>图片来源：综合专利公开信息报道</em></p>
-<p><strong>概要：</strong> 苹果公司于2026年1月7日获批“先进液体喷射技术”专利，核心为通过脉冲加热产生并膨胀气穴，主动清除智能手表、手机等设备压力传感器腔内的积水与堵塞物，替代现有被动排水方式，显著提升潮湿环境下传感器的可靠性与测量精度，标志着苹果在可穿戴设备环境适应性技术上的重要突破。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、专利核心信息与技术原理"><a href="#一、专利核心信息与技术原理" class="headerlink" title="一、专利核心信息与技术原理"></a>一、专利核心信息与技术原理</h3><ol>
-<li><strong>基础信息</strong><ul>
-<li>发布日期：2026年1月7日</li>
-<li>主要发明人：运动传感系统工程师Gregory Arndt博士、传感系统工程师Michael Glickman</li>
-<li>应用设备：智能手表（如Apple Watch）、手机、平板电脑、耳机等</li>
-<li>核心目标：解决压力传感器端口积水堵塞问题，保障海拔测量、健身追踪等功能的精准性</li>
-</ul>
-</li>
-<li><strong>技术原理与流程</strong><ul>
-<li>现有方法：依赖机械振动、扬声器驱动排水，属于被动式解决方案，对颗粒防护网阻挡的积水效果有限</li>
-<li>新系统两阶段加热流程：<ol>
-<li>第一阶段：设备检测到压力端口堵塞后，释放短促高功率脉冲，快速加热腔内部分液体，在加热器周围形成气穴；</li>
-<li>第二阶段：通过低功率脉冲使气穴膨胀，产生类似“鲸鱼喷水孔”的推力，突破液膜并排出堵塞物（积水或杂质）。</li>
-</ol>
-</li>
-<li>硬件设计：加热元件可采用线圈、键合线或薄膜加热器，搭配热隔离结构提升能量利用效率。</li>
-</ul>
-</li>
-</ol>
-<h3 id="二、核心优势与应用价值"><a href="#二、核心优势与应用价值" class="headerlink" title="二、核心优势与应用价值"></a>二、核心优势与应用价值</h3><ol>
-<li><strong>技术优势</strong><ul>
-<li>主动高效：自动检测堵塞并主动清除，不受蒸发速度、颗粒阻挡影响，比被动干燥更可靠；</li>
-<li>节能适配：相比煮沸式除水更节能，可根据设备电池状态调整功率，延迟激活至脱离水环境，避免无效消耗；</li>
-<li>精度保障：即使设备接触水后，也能快速恢复压力传感器功能，确保海拔、气压等数据读取准确。</li>
-</ul>
-</li>
-<li><strong>应用场景拓展</strong><ul>
-<li>可穿戴设备：Apple Watch等在游泳、雨天、高湿度环境使用时，仍能精准提供健身追踪、海拔测量服务；</li>
-<li>移动设备：手机、平板电脑在户外潮湿场景（如海边、雨天）使用时，传感器性能不受积水影响；</li>
-<li>音频设备：耳机等小型设备的压力传感器或接口，可通过该技术避免积水损坏或功能失效。</li>
-</ul>
-</li>
-</ol>
-<h3 id="三、行业意义与技术趋势"><a href="#三、行业意义与技术趋势" class="headerlink" title="三、行业意义与技术趋势"></a>三、行业意义与技术趋势</h3><ol>
-<li><strong>对苹果产品的影响</strong>：弥补现有设备压力传感器“无主动除水机制”的短板，强化可穿戴设备的环境适应性，提升用户在潮湿场景下的使用体验，为健身、户外等核心功能提供更稳定的技术支撑。</li>
-<li><strong>行业技术趋势</strong>：推动传感器向“自维护”方向发展，无需用户干预即可自主应对环境干扰（如积水、杂质堵塞），为消费电子设备的可靠性设计提供新范式。</li>
-<li><strong>关联技术协同</strong>：与苹果另一项“内置光学检测的智能触控面板”专利形成技术互补，后者可主动补偿环境光干扰，共同构建设备“多场景自适应防护体系”。</li>
-</ol>
-<p><strong>重要性</strong>：该专利是苹果在环境传感器优化领域的关键创新，通过主动式除水方案解决了消费电子设备在潮湿环境下的核心痛点，不仅提升了产品使用体验与可靠性，更引领了“传感器自维护”的行业发展方向，为可穿戴设备、移动设备的场景拓展奠定了技术基础。</p>
-<h1 id="六、Mobile-OR-Glasses"><a href="#六、Mobile-OR-Glasses" class="headerlink" title="六、Mobile OR Glasses"></a>六、Mobile OR Glasses</h1><h2 id="Android-Authority-—-Google-solved-the-biggest-issue-with-Pixel-battery-life"><a href="#Android-Authority-—-Google-solved-the-biggest-issue-with-Pixel-battery-life" class="headerlink" title="Android Authority — Google solved the biggest issue with Pixel battery life"></a><a href="https://www.androidauthority.com/google-solved-biggest-issue-with-pixel-battery-life-3633075/"><strong>Android Authority — <em>Google solved the biggest issue with Pixel battery life</em></strong></a></h2><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-4.2oc2jmpo2b.webp" alt="image.png"></p>
-<p><strong>概要：</strong></p>
-<p>这篇文章介绍了 Google 在最新 <strong>Pixel 手机电池寿命表现方面的重大改进</strong>。文章指出，Google 通过一项系统级优化解决了 Pixel 手机长期以来用户抱怨的电池续航不稳定问题，显著提升日常使用电池表现，尤其是在背景任务调度与能源管理方面。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li><p><strong>核心改进</strong></p>
-<p>Google 为 Pixel 系列引入了一种新的 <strong>系统电源管理机制</strong>，优化了后台任务调度、应用唤醒控制和电量分配策略，从而减少不必要的能源消耗，延长整体续航时间。</p>
-</li>
-<li><p><strong>背景问题</strong></p>
-<p>在此前几代 Pixel 手机上，一些用户反馈电池寿命不如同档竞品，主要原因在于：</p>
-<ul>
-<li>部分后台应用频繁唤醒设备</li>
-<li>系统任务调度不精细导致能耗波动</li>
-<li>部分场景下电量分配不够智能</li>
-</ul>
-</li>
-<li><p><strong>具体优化措施</strong></p>
-<ul>
-<li><strong>动态后台控制</strong>：系统更加智能识别何时允许后台活动运行，何时限制唤醒，从而减少不必要的 CPU 与网络使用。</li>
-<li><strong>AI 预测电量使用模式</strong>：利用机器学习更准确预测用户行为，根据习惯调整电源分配与唤醒策略。</li>
-<li><strong>优化系统服务调度</strong>：减少系统服务不必要的启动与运行频率，让待机与低活动阶段更省电。</li>
-</ul>
-</li>
-<li><p><strong>实际表现提升</strong></p>
-<ul>
-<li>普遍用户测试显示在日常混合使用场景下电池续航有所延长，与上一代 Pixel 机型相比在部分任务中表现出明显优势。</li>
-<li>特别在夜间待机和轻度使用场景（如社交应用、浏览网页、播放媒体内容）中省电效果更显著。</li>
-</ul>
-</li>
-<li><p><strong>对比竞品</strong></p>
-<p>虽然 Pixel 仍面临与某些旗舰竞品电池容量与续航时间差距的问题，但这一系统优化已明显缩小了用户体验上的差别。</p>
-</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>这次改进表明电池性能不仅取决于电池容量与硬件参数，更与系统级能源调度策略密切相关。Google 通过软硬协同优化，解决了长期用户反馈的痛点，为 Pixel 系列提升整体续航竞争力奠定了重要基础，同时也体现了 AI 和智能调度在移动能源管理中的潜力。</p>
-<h1 id="七、Car-OR-Motor"><a href="#七、Car-OR-Motor" class="headerlink" title="七、Car OR Motor"></a>七、Car OR Motor</h1><p><strong>汽车</strong></p>
-<p>🚙 <a href="https://www.autocar.co.uk/car-news/new-cars/high-and-mighty-we-drive-%C2%A3150000-portal-axle-ineos">Autocar 试驾门式桥怪兽版 Ineos Automotive Grenadier</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/09/image-5.73uhow22ah.webp" alt="image.png"></p>
-<p><em>图片来源：Autocar</em></p>
-<p><strong>简讯：</strong></p>
-<p>英国汽车媒体报道了一款由德国改装专家 Letech 打造的门式桥版本 Ineos Grenadier，这台售价高达 15 万英镑的车型把原本就极端硬派的越野车，升级为接近工程装备级别的专业工具车。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>最大变化是采用 <strong>portal axle（门式车桥）</strong> 结构，使车桥中心高于轮心，大幅提升离地间隙与通过角度，这是军用和特种救援车辆常见方案。</li>
-<li>改装后离地间隙显著增加，可跨越岩石、沟壑和基础设施障碍，而无需依赖过度悬挂行程。</li>
-<li>车辆并非面向普通越野玩家，而是瞄准消防、救援、公用事业巡检等 <strong>高可靠性任务场景</strong>。</li>
-<li>保留 BMW 来源的直列六缸动力系统与梯形车架结构，强调“可修复性”和长期耐用，而不是电子化豪华体验。</li>
-<li>Letech 对传动、悬挂、制动与整车结构进行了系统级强化，使其能够承受长期重载和极端环境运行。</li>
-<li>高昂售价来自低产量工程化改装，而非消费级选装，本质更接近特种设备采购逻辑。</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>这台 portal-axle Grenadier 展示了一条与当前 SUV“城市化、电子化”完全相反的产品路径——不是让越野车更像乘用车，而是让其回归 <strong>基础设施工具属性</strong>。在电动化与软件定义汽车成为主流的背景下，这类机械强化型车辆反而在专业领域形成不可替代的细分价值。</p>
 ]]></content>
       <tags>
         <tag>小行周刊</tag>
