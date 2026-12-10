@@ -1078,6 +1078,38 @@ body {
     text-align: left;
   }
 }
+.category-groups {
+  margin-top: 0.5rem;
+}
+.category-groups .category-group {
+  margin-bottom: 1.5rem;
+}
+.category-groups .category-group h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.category-groups .category-group h3 a {
+  background: none;
+  color: #17395c;
+  text-decoration: none;
+}
+.category-groups .category-group h3 a:hover {
+  color: #1e4e82;
+  background-image: linear-gradient(transparent, transparent 5px, #1e4e82 5px, #1e4e82);
+  background-position: bottom;
+  background-size: 100% 6px;
+  background-repeat: repeat-x;
+}
+.category-groups .category-group h3 .count {
+  margin-left: 0.5rem;
+  color: #5c6b7f;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+.category-groups .category-group .post-list {
+  margin-bottom: 0;
+}
 .project-list {
   padding: 0;
   list-style: none;
