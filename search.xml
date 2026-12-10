@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>Study</title>
+    <url>//2022/11/29/apple-design-resources/</url>
+    <content><![CDATA[<h1 id="苹果相关资料收集"><a href="#苹果相关资料收集" class="headerlink" title="苹果相关资料收集"></a>苹果相关资料收集</h1><h2 id="Designing-Notifications"><a href="#Designing-Notifications" class="headerlink" title="Designing Notifications"></a>Designing Notifications</h2><p><a href="https://developer.apple.com/videos/design">Designing Notifications</a></p>
+<blockquote>
+<p>Thoughtfully designed notifications are a powerful way to communicate timely information to people that they will find valuable and useful. Learn how you can design notifications people want to receive by making them beautiful, helpful, actionable, and respectful of their valuable time and attention.</p>
+</blockquote>
+<span id="more"></span>
+<h2 id="Rich-Notifications"><a href="#Rich-Notifications" class="headerlink" title="Rich Notifications"></a>Rich Notifications</h2><p><a href="https://developer.apple.com/videos/play/wwdc2017/817/">Rich Notifications</a></p>
+<blockquote>
+<p>Discover the keys to creating informative, useful and beautiful rich notifications in iOS. Get practical and detailed guidance about how to design short looks, long looks, and quick actions that will make your app’s notifications something people look forward to receiving.</p>
+</blockquote>
+<h2 id="Build-Mail-app-extensions"><a href="#Build-Mail-app-extensions" class="headerlink" title="Build Mail app extensions"></a>Build Mail app extensions</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10168/">Build Mail app extensions</a></p>
+<blockquote>
+<p>Meet MailKit: the best way to build amazing experiences on top of Mail. MailKit enables apps to easily and securely interact with the Mail app for macOS. We’ll deep dive into the MailKit API, and show you how to create extensions for composing messages, message actions, secure email, and content blocking.</p>
+</blockquote>
+<h2 id="Apple’s-privacy-pillars-in-focus"><a href="#Apple’s-privacy-pillars-in-focus" class="headerlink" title="Apple’s privacy pillars in focus"></a>Apple’s privacy pillars in focus</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10085/">Apple’s privacy pillars in focus</a></p>
+<blockquote>
+<p>At Apple, we believe that privacy is a fundamental human right. Learn about our four pillars of privacy, how we brought these principles together to design iCloud Private Relay, and how you can approach building privacy in your app in line with those fundamentals. Explore how you can build data minimization, on-device processing, transparency and control, and security protections right into your app.</p>
+</blockquote>
+<h2 id="Discover-Sign-in-with-Apple-at-Work-School"><a href="#Discover-Sign-in-with-Apple-at-Work-School" class="headerlink" title="Discover Sign in with Apple at Work &amp; School"></a>Discover Sign in with Apple at Work &amp; School</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10053/">Discover Sign in with Apple at Work &amp; School</a></p>
+<blockquote>
+<p>Learn how you can support Sign In with Apple for Managed Apple IDs in organizational settings. We’ll introduce you to Sign In with Apple at Work &amp; School and explore how education apps can harness the power of this REST API to streamline the import process for student and class information. We’ll also share how to configure Access Management controls for these features within Apple Business Manager and Apple School Manager. To get the most out of this session, we recommend having familiarity with Sign In with Apple and REST APIs.</p>
+</blockquote>
+<h2 id="Design-for-Collaboration-with-Messages"><a href="#Design-for-Collaboration-with-Messages" class="headerlink" title="Design for Collaboration with Messages"></a>Design for Collaboration with Messages</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10015/">Design for Collaboration with Messages</a></p>
+<blockquote>
+<p>Discover how you can design great collaboration experiences using Apple platforms. We’ll show you how to combine the Share Sheet, live editing notifications, Messages, FaceTime, and your app’s existing collaboration features to help people connect and collaborate effortlessly. (Note: API will be available in an upcoming beta.)</p>
+</blockquote>
+]]></content>
+  </entry>
+  <entry>
     <title>Git rerere：让重复的冲突解决一次就够了</title>
     <url>//2026/12/06/git-rerere/</url>
     <content><![CDATA[<h1 id="Git-rerere：让重复的冲突解决一次就够了"><a href="#Git-rerere：让重复的冲突解决一次就够了" class="headerlink" title="Git rerere：让重复的冲突解决一次就够了"></a>Git rerere：让重复的冲突解决一次就够了</h1><p>如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。</p>
@@ -90,45 +120,6 @@
 ]]></content>
   </entry>
   <entry>
-    <title>纸模笔记</title>
-    <url>//2022/11/22/papercraft-notes/</url>
-    <content><![CDATA[<h1 id="纸模的工作流程"><a href="#纸模的工作流程" class="headerlink" title="纸模的工作流程"></a>纸模的工作流程</h1><p>• 从哪里下载纸模型？<br>• 有哪些纸模型工具？<br>• 如何制作？<br>这不是手办</p>
-<blockquote>
-<p>珠光纸，白卡纸，铜版纸（有防水的），120g ~ 180g我常用的纸的规格，大型穿戴类零件180~220g吧，个人观点[吃瓜][吃瓜]</p>
-</blockquote>
-]]></content>
-  </entry>
-  <entry>
-    <title>Study</title>
-    <url>//2022/11/29/apple-design-resources/</url>
-    <content><![CDATA[<h1 id="苹果相关资料收集"><a href="#苹果相关资料收集" class="headerlink" title="苹果相关资料收集"></a>苹果相关资料收集</h1><h2 id="Designing-Notifications"><a href="#Designing-Notifications" class="headerlink" title="Designing Notifications"></a>Designing Notifications</h2><p><a href="https://developer.apple.com/videos/design">Designing Notifications</a></p>
-<blockquote>
-<p>Thoughtfully designed notifications are a powerful way to communicate timely information to people that they will find valuable and useful. Learn how you can design notifications people want to receive by making them beautiful, helpful, actionable, and respectful of their valuable time and attention.</p>
-</blockquote>
-<span id="more"></span>
-<h2 id="Rich-Notifications"><a href="#Rich-Notifications" class="headerlink" title="Rich Notifications"></a>Rich Notifications</h2><p><a href="https://developer.apple.com/videos/play/wwdc2017/817/">Rich Notifications</a></p>
-<blockquote>
-<p>Discover the keys to creating informative, useful and beautiful rich notifications in iOS. Get practical and detailed guidance about how to design short looks, long looks, and quick actions that will make your app’s notifications something people look forward to receiving.</p>
-</blockquote>
-<h2 id="Build-Mail-app-extensions"><a href="#Build-Mail-app-extensions" class="headerlink" title="Build Mail app extensions"></a>Build Mail app extensions</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10168/">Build Mail app extensions</a></p>
-<blockquote>
-<p>Meet MailKit: the best way to build amazing experiences on top of Mail. MailKit enables apps to easily and securely interact with the Mail app for macOS. We’ll deep dive into the MailKit API, and show you how to create extensions for composing messages, message actions, secure email, and content blocking.</p>
-</blockquote>
-<h2 id="Apple’s-privacy-pillars-in-focus"><a href="#Apple’s-privacy-pillars-in-focus" class="headerlink" title="Apple’s privacy pillars in focus"></a>Apple’s privacy pillars in focus</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10085/">Apple’s privacy pillars in focus</a></p>
-<blockquote>
-<p>At Apple, we believe that privacy is a fundamental human right. Learn about our four pillars of privacy, how we brought these principles together to design iCloud Private Relay, and how you can approach building privacy in your app in line with those fundamentals. Explore how you can build data minimization, on-device processing, transparency and control, and security protections right into your app.</p>
-</blockquote>
-<h2 id="Discover-Sign-in-with-Apple-at-Work-School"><a href="#Discover-Sign-in-with-Apple-at-Work-School" class="headerlink" title="Discover Sign in with Apple at Work &amp; School"></a>Discover Sign in with Apple at Work &amp; School</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10053/">Discover Sign in with Apple at Work &amp; School</a></p>
-<blockquote>
-<p>Learn how you can support Sign In with Apple for Managed Apple IDs in organizational settings. We’ll introduce you to Sign In with Apple at Work &amp; School and explore how education apps can harness the power of this REST API to streamline the import process for student and class information. We’ll also share how to configure Access Management controls for these features within Apple Business Manager and Apple School Manager. To get the most out of this session, we recommend having familiarity with Sign In with Apple and REST APIs.</p>
-</blockquote>
-<h2 id="Design-for-Collaboration-with-Messages"><a href="#Design-for-Collaboration-with-Messages" class="headerlink" title="Design for Collaboration with Messages"></a>Design for Collaboration with Messages</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10015/">Design for Collaboration with Messages</a></p>
-<blockquote>
-<p>Discover how you can design great collaboration experiences using Apple platforms. We’ll show you how to combine the Share Sheet, live editing notifications, Messages, FaceTime, and your app’s existing collaboration features to help people connect and collaborate effortlessly. (Note: API will be available in an upcoming beta.)</p>
-</blockquote>
-]]></content>
-  </entry>
-  <entry>
     <title>浅谈摇一摇广告乱象</title>
     <url>//2023/11/16/shake-ad-abuse/</url>
     <content><![CDATA[<p>浅谈摇一摇广告乱象<br>所谓“摇一摇”，指的是在用户打开App后，进入开屏广告界面，即便不点屏幕晃动手机也会自动进入购物网站页面。今年1月份，中国消费者协会等机构发布《2023年四季度消费维权舆情热点报告》，点名了多个消费者反映比较强烈的消费侵权问题，其中，“摇一摇”跳转广告泛滥就赫然在列。</p>
@@ -157,6 +148,15 @@
     <title>聊一聊Circle to Search</title>
     <url>//2024/05/11/circle-to-search/</url>
     <content><![CDATA[<p>这是谷歌的原生功能</p>
+]]></content>
+  </entry>
+  <entry>
+    <title>纸模笔记</title>
+    <url>//2022/11/22/papercraft-notes/</url>
+    <content><![CDATA[<h1 id="纸模的工作流程"><a href="#纸模的工作流程" class="headerlink" title="纸模的工作流程"></a>纸模的工作流程</h1><p>• 从哪里下载纸模型？<br>• 有哪些纸模型工具？<br>• 如何制作？<br>这不是手办</p>
+<blockquote>
+<p>珠光纸，白卡纸，铜版纸（有防水的），120g ~ 180g我常用的纸的规格，大型穿戴类零件180~220g吧，个人观点[吃瓜][吃瓜]</p>
+</blockquote>
 ]]></content>
   </entry>
   <entry>
@@ -420,6 +420,190 @@
 <td>11 分</td>
 </tr>
 </tbody></table>
+]]></content>
+      <tags>
+        <tag>小行周刊</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第三期：大雪纷飞</title>
+    <url>//2026/01/19/weekly-03/</url>
+    <content><![CDATA[<h1 id="第三期：大雪纷飞"><a href="#第三期：大雪纷飞" class="headerlink" title="第三期：大雪纷飞"></a>第三期：大雪纷飞</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h1 id="【谷歌（Google）】"><a href="#【谷歌（Google）】" class="headerlink" title="【谷歌（Google）】"></a>【谷歌（Google）】</h1><p>📱<a href="https://blog.google/products/android/android-auto-gemini-tips/">Gemini is here for Android Auto: 5 things to try</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image.b9eedn8jz.webp" alt="image.png"></p>
+<p><em>图片来源：Google Blog</em></p>
+<p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>
+<span id="more"></span>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心功能：<ol>
+<li>智能导航与沿途探索：深度整合Google Maps，支持自然语言查询沿途兴趣点（如“找路线上现在营业的烧烤店”），可基于用户需求提供店铺热门菜品、宠物友好度、评价等细节，辅助精准决策；</li>
+<li>便捷消息交互：自动总结多轮消息，支持语音编辑回复（如补充ETA、添加表情符号），并实时翻译至40+语言，避免驾驶中手动操作；</li>
+<li>跨应用 productivity 协同：可访问Gmail提取关键信息（如酒店地址）、总结未读邮件，同步支持Google Calendar&#x2F;Tasks&#x2F;Keep及三星日历&#x2F;备忘录等第三方应用，实现通勤时段高效事务处理；</li>
+<li>个性化娱乐生成：联动YouTube Music、Spotify等平台，按场景（如“3小时适合亲子的 upbeat 公路旅行歌单”）或天气（如“雨天驾驶专属歌曲”）生成播放列表，无需指定具体曲目；</li>
+<li>实时对话与辅助：通过“Hey Google, let’s talk live”唤醒Gemini Live（测试版），支持多轮连续交互，如了解目的地趣闻、 brainstorm 礼物方案、排练重要发言等，适配驾驶中的碎片化需求。</li>
+</ol>
+</li>
+<li>技术与生态亮点：<ol>
+<li>无缝平台整合：Gemini不仅覆盖Android Auto，还同步适配Wear OS（智能手表）、Google TV、Android Automotive及未来XR设备，具备跨场景记忆能力（如手表端记录储物柜信息，车载端可查询），成为Android生态统一智能中枢；</li>
+<li>低门槛适配与过渡：用户仅需手机安装Gemini应用，车载端将通过提示启用；2026年3月前支持Google Assistant与Gemini自由切换，原Assistant功能（如驾驶模式）已逐步迁移至Gemini，保障体验连贯；</li>
+<li>硬件与交互优化：依托Android Auto 14.4稳定版奠定的代码基础，Gemini采用 overlay 面板交互（非全屏占用），支持屏幕投射（手机画面同步至车载屏）与反向控制（车载按键操控手机），兼顾实时性（30帧&#x2F;秒HD分辨率）与驾驶安全；</li>
+<li>安全与场景适配：通过Gemini Nano本地模型实现实时诈骗通话预警，同时优化语音交互逻辑，减少驾驶中视线偏离与手部操作，符合车载场景安全规范。</li>
+</ol>
+</li>
+</ul>
+<p><strong>重要性：</strong> Gemini对Android Auto的整合，不仅是语音助手的迭代，更是车载交互范式的革新——从“单任务指令”升级为“多轮对话协作”，大幅降低驾驶中功能调用门槛；其跨平台能力与系统级定位，进一步强化了Android生态的统一性，为后续车载AI与智能家居、移动设备的联动奠定基础；同时，2026年停用Google Assistant的规划，标志着谷歌AI战略从“功能补充”全面转向“核心驱动”，将深刻影响车载智能交互的行业标准与用户习惯。</p>
+<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.ithome.com/0/910/085.htm"><strong>荣耀 Power2 手机行业首发天玑 8500 Elite 芯片，1 月 5 日发布</strong></a></p>
+<p>📱<a href="https://www.ithome.com/0/910/864.htm">荣耀Power2发布售价2699元起：四大技术革新引领户外轻旗舰体验越级</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-1.5fl33nn5rs.webp" alt="image.png"></p>
+<p><em>图片来源：IT之家</em></p>
+<p><strong>概要：</strong> 2026年1月5日荣耀发布户外轻旗舰荣耀Power2，12GB+256GB版售价2699元、12GB+512GB版2999元，国补后低至2294.15元起，1月9日正式开售。该机以万级续航、旗舰通信、越级性能、满级品质四大核心技术为卖点，精准适配户外工作者与轻户外爱好者，打破中端机型体验妥协的行业现状。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、-核心技术革新"><a href="#一、-核心技术革新" class="headerlink" title="一、 核心技术革新"></a>一、 核心技术革新</h3><ol>
+<li><strong>续航能力</strong>：内置10080mAh第四代青海湖电池（硅含量15%，能量密度926Wh&#x2F;L），支持普通用户两天一充、重度户外全天续航；配备80W超级快充（30分钟充至45%）、27W反向快充及AI短时极速充电（提速40%）。</li>
+<li><strong>通信表现</strong>：搭载Magic8系列同款鸿燕六翼天线+自研射频增强芯片C1，首创平行双轨天线设计，弱网信号提升200%；通过SRTC电梯强信号与精准导航双五星认证，京沪高铁语音零掉线，支持GPS双频+北斗三频定位，车库路线规划准确率提升25%。</li>
+<li><strong>性能配置</strong>：首发天玑8500芯片（全大核8核CPU，GPU性能提升25%），《王者荣耀》高清120fps满帧运行；搭配冰封液冷散热系统（散热面积超40000mm²），芯片温度降低1℃。</li>
+<li><strong>耐用品质</strong>：中框采用四角榫卯卸力设计，通过SGS金标五星抗跌耐摔+抗挤压认证；支持IP68+IP69+IP69K防水体系，可承受100℃高温喷溅和30天1米深水浸泡。</li>
+</ol>
+<h3 id="二、-其他关键配置"><a href="#二、-其他关键配置" class="headerlink" title="二、 其他关键配置"></a>二、 其他关键配置</h3><ol>
+<li><strong>屏幕</strong>：6.79英寸1.5K荣耀绿洲护眼屏，8000nits峰值亮度，支持晕动舒缓功能。</li>
+<li><strong>音频</strong>：上下对称式超线性扬声器，AI骑行风噪抑制可降低93%环境风噪。</li>
+<li><strong>系统功能</strong>：搭载MagicOS 10，支持跨品牌互传、AI反诈、AI户外模式（异常天气预警+应用加速保活），配备全场景NFC、红外遥控。</li>
+<li><strong>外观形态</strong>：幻夜黑、雪原白、旭日橙三款配色，机身厚7.98mm、重216g，平衡大电池与轻薄手感。</li>
+</ol>
+<h3 id="三、-市场定位"><a href="#三、-市场定位" class="headerlink" title="三、 市场定位"></a>三、 市场定位</h3><ul>
+<li><strong>目标人群</strong>：外卖员、快递员等户外工作者，轻户外爱好者，续航焦虑用户。</li>
+<li><strong>行业价值</strong>：以旗舰技术下放中端市场，避免参数内卷，重塑2000-3500元价位段价值标准。</li>
+</ul>
+<p><strong>重要性</strong>：荣耀Power2以“续航+通信+耐用”三大核心痛点为切入点，通过技术普惠打破中端机型的体验短板，为户外场景手机树立了新标杆，同时也为行业提供了“精准需求导向”而非“堆砌参数”的产品设计思路。</p>
+<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><h1 id="【Smashing-Magazine】"><a href="#【Smashing-Magazine】" class="headerlink" title="【Smashing Magazine】"></a>【Smashing Magazine】</h1><p>📱<a href="https://www.smashingmagazine.com/2025/12/how-measure-impact-features-tars/?utm_source=tldrdesign">How To Measure The Impact Of Features</a></p>
+<p>如何衡量功能的影响？</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-2.4cldsrrbwd.webp" alt="image.png"></p>
+<p><em>图片来源：Smashing Magazine</em></p>
+<p><strong>概要：</strong> 2025年12月19日，Smashing Magazine发布文章，介绍专为产品功能性能追踪设计的UX度量框架TARS（Target Audience、Adoption、Retention、Satisfaction Score），该框架源于Adrian H. Raudschl的研究，通过四维度量化评估功能价值，同时指出转化率并非有效UX指标，强调需结合用户体验与业务目标综合判断，并推荐配套课程《Measure UX &amp; Design Impact》（使用优惠码“IMPACT”可享8折优惠）。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>TARS框架核心维度（四步量化功能影响）：<ol>
+<li>目标受众（Target Audience，%）：统计产品用户中存在该功能所解决问题的比例，需注意“功能使用率≠目标受众占比”——部分用户可能因未发现功能而未使用，核心问题为“多少用户存在该功能需解决的特定问题”；</li>
+<li>采用率（Adoption，%）：特定时间段内，目标用户中成功且有意义使用该功能的比例（如完成导出文件、使用筛选设置等有效操作，而非仅点击），按表现分为低（&lt;20%）、中、高（&gt;60%）三级；低采用率可能源于用户习惯依赖替代方案、功能UI隐藏或标签混淆，若问题仅影响10%用户，50%-75%的采用率即可视为成功；</li>
+<li>留存率（Retention，%）：已采用功能的用户中，后续持续使用的比例，反映功能长期价值——平均留存&gt;50%对应高战略重要性，25%-35%为中等，10%-20%为低，核心问题为“有多少采用功能的用户会再次使用”；</li>
+<li>满意度评分（Satisfaction Score，基于CES客户努力度评分）：仅针对留存用户，询问其使用功能解决问题的难易程度（选项从“比预期难得多”到“比预期容易得多”），用于挖掘留存率未体现的潜在问题（如用户虽持续使用但操作繁琐）。</li>
+</ol>
+</li>
+<li>TARS框架的战略应用：<ul>
+<li>计算S÷T得分（满意用户占比÷目标用户占比），并将所有功能纳入2×2象限矩阵分类：“表现超预期功能”（低留存但高满意度，如低频但高效的应急功能）、“负担功能”（高留存但低满意度，需优先优化）、“核心功能”（高留存高满意度）、“项目功能”（低留存低满意度），为产品团队提供优先级决策依据；</li>
+<li>强调该框架连接用户使用行为、体验与产品指标，可根据项目需求补充UX聚焦指标（如任务完成率、错误率等）。</li>
+</ul>
+</li>
+<li>关键认知纠正（转化率≠UX指标）：<ul>
+<li>转化率受多因素干扰（销售、营销、季节性、网页性能等），难以直接关联具体UX设计动作；</li>
+<li>高转化率可能伴随差UX（如强品牌吸引力、低价策略、用户无替代选择），低转化率也可能存在优UX（如offer与受众不匹配、品牌信任度低、外部竞争）；</li>
+<li>UX的核心价值体现在提升任务完成率、缩短任务时间、减少错误、避免决策瘫痪，而非直接驱动转化。</li>
+</ul>
+</li>
+</ul>
+<p><strong>重要性：</strong> TARS框架填补了“功能影响评估缺乏简单可复用UX metric”的空白，相比传统零散指标，其通过四维度闭环量化功能从“解决用户问题”到“实现长期价值”的全链路表现，帮助产品、设计、开发团队客观判断功能成败；同时纠正“唯转化率论”的认知偏差，引导行业更关注用户体验本质，为功能迭代优先级划分与资源分配提供数据支撑，尤其适合中小团队快速落地功能效果评估。</p>
+<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="http://zettelkasten.de/"><strong>zettelkasten.de</strong></a></p>
+<p>📚 <a href="https://zettelkasten.de/overview/">zettelkasten 笔记法全指南：从原理到实践，构建个人知识网络</a><br><em>图片来源：<a href="http://zettelkasten.de/">zettelkasten.de</a></em></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-3.2yyuoqg9vk.webp" alt="image.png"></p>
+<p><strong>概要：</strong> <a href="http://zettelkasten.de/">zettelkasten.de</a> 网站系统介绍了zettelkasten（卡片盒）笔记法，涵盖其核心原则、知识管理逻辑、读写应用场景、历史背景及专属工具，旨在帮助用户通过原子化笔记、关联链接构建高效知识网络，优化学习与创作 workflow。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心原则：①原子性原则（单条笔记聚焦单一主题并分配ID）；②关联性原则（通过链接而非分类建立笔记关联，辅助长期知识沉淀）。</li>
+<li>知识管理体系：基础模块包括收件箱、笔记档案库、参考文献管理器；核心技巧为用标签替代分类、为笔记添加身份标识、避免“收集者谬误”（需主动处理信息而非单纯收藏）。</li>
+<li>读写应用：①写作：以大纲为基础，将笔记内容整合进草稿，分离创作与编辑流程，迭代发布；②阅读：采用“杠铃阅读法”（深度研读+快速浏览），纸质阅读需提取笔记而非仅做页边批注，线上阅读可借助RSS高效管理。</li>
+<li>笔记库扩容：通过临时“缓冲笔记”收集信息，后续整理为数据描述、解读、综合三层内容；随档案增长构建“内容层-结构笔记层-主结构笔记+特殊标签层”的多层结构。</li>
+<li>工具与资源：推出 macOS 专属管理工具 The Archive，支持标签、链接、脚本扩展等功能；提供第三方宏包、Alfred 工作流等生态工具，同时社区论坛分享多平台工具推荐；含卢曼卡片盒历史研究、原文翻译等理论资源。</li>
+<li>常见问题解答：建议终身使用一个卡片盒；首条笔记无需纠结主题，立即启动即可；笔记链接比全文搜索更重要，需主动建立关联。</li>
+</ul>
+<p><strong>重要性：</strong> zettelkasten 笔记法通过模拟大脑思维逻辑，将孤立信息转化为互联的知识网络，既能提升学习效率与记忆留存，又能为写作、研究等创作类工作提供持续灵感支撑；其强调“主动处理信息”的核心逻辑，有效规避了信息过载时代的收藏式学习陷阱，是个人知识管理的经典且实用的方法论。</p>
+<h1 id="五、专利-论文"><a href="#五、专利-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><h1 id="【苹果（Apple）-普渡大学】"><a href="#【苹果（Apple）-普渡大学】" class="headerlink" title="【苹果（Apple）&amp; 普渡大学】"></a>【苹果（Apple）&amp; 普渡大学】</h1><p>📱<a href="https://9to5mac.com/2025/12/19/apple-study-shows-how-an-ai-powered-isp-could-dramatically-improve-low-light-iphone-photos/">Apple study shows how an AI-powered ISP could dramatically improve low-light iPhone photos</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-4.83aje0g744.webp" alt="image.png"></p>
+<p><em>图片来源：9to5mac</em></p>
+<p><strong>概要：</strong> 苹果联合普渡大学于2025年12月19日发布研究成果，推出名为DarkDiff的AI模型，通过将生成式扩散模型深度集成到相机图像信号处理（ISP）流程，而非传统后期处理，解决极暗环境下照片噪点多、细节丢失且易出现“油画感”的问题，处理效果可媲美长曝光参考图，但目前存在算力、速度及非英文文本识别局限。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心痛点与技术突破：极暗环境下相机传感器进光不足，传统ISP算法或后期AI为降噪常过度平滑图像，导致细节模糊、“油画感”明显；DarkDiff创新将预训练的生成式扩散模型（基于Stable Diffusion）融入ISP早期流程，在ISP完成白平衡、去马赛克生成线性RGB图像后，直接介入降噪与细节生成，从源头提升画质。</li>
+<li>关键技术设计：<ol>
+<li>局部图像块注意力机制：聚焦图像局部结构，避免AI“幻觉”（无中生有篡改内容），确保细节忠实于原始场景；</li>
+<li>无分类器引导技术：可调节引导强度，平衡图像平滑度与锐利度（低引导更平滑，高引导显细节，需避免伪影）。</li>
+</ol>
+</li>
+<li>测试效果：使用索尼A7SII在极暗环境拍摄（曝光时间最短0.033秒，需300倍数字增益），DarkDiff处理后的图像在色彩还原、细节清晰度上优于ExposureDiffusion等主流模型，且可媲美三脚架300倍长曝光的参考图，在三项低光RAW图像基准测试中感知质量达行业领先。</li>
+<li>当前局限：处理速度远慢于传统算法，算力需求高，若手机本地运行易耗尽电量，未来或需依赖云端；对低光场景下的非英文文本识别能力较弱；目前仅为研究成果，未明确何时应用于iPhone。</li>
+</ul>
+<p><strong>重要性：</strong> DarkDiff突破了传统低光摄影依赖后期修图的技术路径，为移动设备计算摄影提供新方向，体现苹果在AI与影像融合领域的技术深耕；虽暂未商用，但为未来iPhone夜拍能力升级奠定基础，也为行业解决“低光画质与细节保真”矛盾提供参考，推动移动摄影向更复杂光线场景拓展。</p>
+<blockquote>
+<p><a href="https://arxiv.org/abs/2505.23743"><strong>DarkDiff: Advancing Low-Light Raw Enhancement by Retasking Diffusion Models for Camera ISP</strong></a></p>
+</blockquote>
+<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【Mudita】"><a href="#【Mudita】" class="headerlink" title="【Mudita】"></a>【Mudita】</h1><p>📱<a href="https://mudita.com/products/phones/mudita-kompakt/">Mudita Kompakt: More offline. More life.</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-5.4ubfhcsphi.webp" alt="image.png"></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-6.4jolo7dhc7.webp" alt="image.png"></p>
+<p><em>图片来源：Mudita</em></p>
+<p><strong>概要：</strong> Mudita推出的Mudita Kompakt是一款主打“减少屏幕干扰、聚焦隐私与护眼”的极简主义E Ink电子墨水屏手机，凭借定制化系统、硬件级隐私保护、长续航等核心优势，获2025年红点设计奖与iF设计奖，同时被TechAeris评为“2025年度精选产品”，旨在帮助用户平衡数字生活与现实生活，目前提供全球版与北美版两种区域适配版本。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心产品亮点：<ol>
+<li>干扰控制与极简体验：搭载定制化操作系统，仅保留通话、短信等核心功能，无多余应用与广告，界面简洁无杂乱，帮助用户减少屏幕依赖，专注现实生活；支持作为主力机使用，适配注重“简洁与专注”的日常场景。</li>
+<li>硬件级隐私保护：配备专属物理按键，按下可从硬件层面切断麦克风与GSM调制解调器连接，同时从软件层面禁用相机、WiFi与蓝牙；全程无数据追踪，确保用户数据仅归个人所有，无第三方数据共享风险。</li>
+<li>护眼E Ink屏幕：采用4.3英寸E Ink电子墨水屏，呈现纸质般阅读体验，无蓝光伤害，可减少眼部疲劳；屏幕在强光下仍清晰可读，兼顾护眼与户外使用需求。</li>
+<li>长续航与实用功能：单次充电最长支持6天续航，解决频繁充电困扰；内置离线地图（支持无网络导航）、3.5mm耳机接口（稳定音频输出）、相机（用于文档数字化或记录回忆），同时机身采用人体工学设计，耐用性强。</li>
+</ol>
+</li>
+<li>版本与适配：<ul>
+<li>全球版：通过FCC与PTCRB认证，在欧洲、美国、澳大利亚、新西兰等地区网络适配性强，同时支持北美、亚洲、南美洲等地区的出行使用；</li>
+<li>北美版：专为美国、加拿大市场优化（同样FCC与PTCRB认证），适配当地独特移动网络需求，在其他地区使用时稳定性略低于北美本土。</li>
+</ul>
+</li>
+<li>购买与售后保障：<ul>
+<li>提供免费配送服务、14天满意保障（未损坏情况下可全额退款，含配套配件）；</li>
+<li>机身享有2年保修，同时提供5年软件与安全更新支持；</li>
+<li>支持通过Mudita Center桌面应用侧载第三方Android应用，但非E Ink屏幕优化或依赖谷歌服务的应用可能存在兼容性问题，官方不保证第三方应用适配效果。</li>
+</ul>
+</li>
+<li>设计认可度：凭借“简洁、实用、以用户福祉为核心”的设计理念，获2025年红点设计奖、iF设计奖两大国际设计奖项，同时被TechAeris评为“2025年度精选产品”，认可其在“正念科技”领域的创新价值。</li>
+</ul>
+<p><strong>重要性：</strong> Mudita Kompakt填补了“极简主义功能机”市场的空白，在智能手机功能过剩、用户受屏幕干扰严重的当下，以“去冗余、重隐私、护健康”的定位，为追求数字极简生活的用户提供新选择；其硬件级隐私保护与E Ink护眼技术的结合，既响应了用户对数据安全的关注，也解决了长期使用电子设备的眼部健康问题，同时获国际设计奖项的认可，为“科技产品应服务于人的生活平衡”提供了实践范本。</p>
+<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="【宝马（BMW）-汽车轻量化领域】"><a href="#【宝马（BMW）-汽车轻量化领域】" class="headerlink" title="【宝马（BMW）&amp; 汽车轻量化领域】"></a>【宝马（BMW）&amp; 汽车轻量化领域】</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/answer-making-cars-lighter-youre-sitting-it">The answer to making cars lighter? You’re sitting on it…</a></p>
+<p>让汽车更轻量化的答案是什么？答案可能就藏在你正坐着的东西上……</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-7.2dp72fltl9.webp" alt="image.png"></p>
+<p><em>图片来源：Autocar</em></p>
+<p><strong>概要：</strong> 2025年12月24日，Autocar聚焦汽车轻量化核心突破口——座椅减重，以宝马M Visionary Materials座椅为核心案例，结合行业技术实践，指出座椅作为汽车“隐形重部件”（传统座椅系统总重约50kg），可通过材料创新、结构优化、先进制造工艺实现大幅减重与可持续升级，同时补充汽车轻量化的整体技术路径与行业价值。</p>
+<p><strong>详情如下：</strong></p>
+<h3 id="一、汽车座椅减重：轻量化的“关键隐形领域”"><a href="#一、汽车座椅减重：轻量化的“关键隐形领域”" class="headerlink" title="一、汽车座椅减重：轻量化的“关键隐形领域”"></a>一、汽车座椅减重：轻量化的“关键隐形领域”</h3><ol>
+<li><strong>传统座椅的重量痛点</strong><ul>
+<li>结构复杂：单座包含底座&#x2F;靠背框架、泡沫填充、头枕、调节机构（ lumbar支撑、 recliner等）、加热&#x2F;通风模块及安全组件（如座椅气囊），蒂森克虏伯数据显示，普通前排座椅钢框架单重12.5kg，前后排座椅总重约50kg。</li>
+<li>现有轻量化局限：当前多采用轻量化钢、铝材，仅能实现15%左右减重（如蒂森克虏伯轻量化钢方案），难以满足汽车整体轻量化需求。</li>
+</ul>
+</li>
+<li><strong>行业创新实践</strong><ul>
+<li>宝马M Visionary Materials座椅（核心案例）：<ul>
+<li>技术突破：与Gradel Light Weight合作，采用<strong>机器人 filament缠绕工艺</strong>（树脂混合纤维丝绕关键节点骨架缠绕成型），结构强度与传统材料持平，但重量降低60%；减少零部件数量，同时外观极简且可视化骨架设计。</li>
+<li>可持续性：使用回收材料、植物基原料及生物基皮革替代品，碳足迹较宝马M碳纤维运动座椅降低90%，获2024年Altair Enlighten奖“可持续工艺”类别一等奖，生命周期末端回收便捷性提升。</li>
+</ul>
+</li>
+<li>其他品牌探索：丰田尝试座椅结构3D打印；保时捷2021年推出3D打印全桶形座椅；奥迪与不伦瑞克艺术大学合作“Concept Breathe”座椅（生物可降解塑料骨架+38个活性缓冲垫）。</li>
+<li>材料创新：网易新闻提及“增强尼龙座椅底座”，密度1.1-1.3g&#x2F;cm³（远低于钢7.8g&#x2F;cm³、铝2.7g&#x2F;cm³），单套底座减重30%-50%，且抗疲劳、抗冲击性能达标。</li>
+</ul>
+</li>
+</ol>
+<h3 id="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"><a href="#二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）" class="headerlink" title="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"></a>二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）</h3><ol>
+<li><strong>核心目标</strong><ul>
+<li>平衡性能与减重：在保证车身强度、刚度、耐撞性等前提下降低整备质量，提升操控性、制动安全性（减重100kg，燃油车WLTC油耗降0.3-0.6L&#x2F;100km；电动车续航增6%-9%，电池成本省15%-20%）。</li>
+<li>行业标准：白车身轻量化系数（宝马提出，L&#x3D;M&#x2F;(Ct×A)，系数越小越优）、整车轻量化系数（《节能与新能源汽车技术路线图3.0》提出，纳入动力、能耗等因素），2035年纯电动乘用车轻量化系数需较2020年降35%。</li>
+</ul>
+</li>
+<li><strong>三大技术路线</strong><ul>
+<li>先进材料：铝合金（悬架、车门等，密度仅钢1&#x2F;3）、镁合金（内饰件、座椅骨架，密度1.74g&#x2F;cm³）、钛合金（高比强度但成本高）、碳纤维复合材料（强度为钢7-9倍，当前应用于高端车型）。</li>
+<li>先进设计：拓扑优化（优化材料分布）、尺寸&#x2F;形状优化，结合CAE仿真减少冗余设计；零部件集成（如电池底盘一体化CTC）。</li>
+<li>先进制造：激光焊接、热冲压成型、异种材料连接（胶接+铆接）、一体化压铸（一次性成型多零件，革命性减重）。</li>
+</ul>
+</li>
+</ol>
+<h3 id="三、轻量化的行业价值与意义"><a href="#三、轻量化的行业价值与意义" class="headerlink" title="三、轻量化的行业价值与意义"></a>三、轻量化的行业价值与意义</h3><ul>
+<li>环保与能效：美国能源部数据显示，车辆减重10%可提升燃油经济性6%-8%，若1&#x2F;4美国车队采用轻量化部件，2030年每年可节省超50亿加仑燃油；电动车减重可抵消电池&#x2F;电机重量，延长续航或降低电池成本。</li>
+<li>可持续转型：宝马座椅案例印证“轻量化与可持续性协同”，材料循环利用、低碳制造成为行业趋势，符合全球减排目标。</li>
+</ul>
+<p><strong>重要性：</strong> 座椅减重作为汽车轻量化的“细分关键领域”，宝马M Visionary Materials座椅等创新案例为行业提供“轻量化+可持续+设计感”的整合方案，打破“减重必降性能”“环保必增成本”的误区；同时，汽车轻量化整体技术框架明确了从材料、设计到制造的全链路路径，对燃油车降油耗、电动车提续航、行业实现“双碳”目标具有核心推动作用，也为零部件企业（如材料供应商、设备厂商）指明创新方向。</p>
 ]]></content>
       <tags>
         <tag>小行周刊</tag>
@@ -806,190 +990,6 @@
 </ul>
 <p><strong>重要性：</strong></p>
 <p>AI 驱动的摩托车安全系统标志着行业从传统被动防护向主动风险预测与干预的根本转变，这不仅能够减少事故发生率，还可能推动市场接受度、保险定价和骑士信心的提升，为摩托车行业安全标准设定新基准。</p>
-]]></content>
-      <tags>
-        <tag>小行周刊</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第三期：大雪纷飞</title>
-    <url>//2026/01/19/weekly-03/</url>
-    <content><![CDATA[<h1 id="第三期：大雪纷飞"><a href="#第三期：大雪纷飞" class="headerlink" title="第三期：大雪纷飞"></a>第三期：大雪纷飞</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h1 id="【谷歌（Google）】"><a href="#【谷歌（Google）】" class="headerlink" title="【谷歌（Google）】"></a>【谷歌（Google）】</h1><p>📱<a href="https://blog.google/products/android/android-auto-gemini-tips/">Gemini is here for Android Auto: 5 things to try</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image.b9eedn8jz.webp" alt="image.png"></p>
-<p><em>图片来源：Google Blog</em></p>
-<p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>
-<span id="more"></span>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心功能：<ol>
-<li>智能导航与沿途探索：深度整合Google Maps，支持自然语言查询沿途兴趣点（如“找路线上现在营业的烧烤店”），可基于用户需求提供店铺热门菜品、宠物友好度、评价等细节，辅助精准决策；</li>
-<li>便捷消息交互：自动总结多轮消息，支持语音编辑回复（如补充ETA、添加表情符号），并实时翻译至40+语言，避免驾驶中手动操作；</li>
-<li>跨应用 productivity 协同：可访问Gmail提取关键信息（如酒店地址）、总结未读邮件，同步支持Google Calendar&#x2F;Tasks&#x2F;Keep及三星日历&#x2F;备忘录等第三方应用，实现通勤时段高效事务处理；</li>
-<li>个性化娱乐生成：联动YouTube Music、Spotify等平台，按场景（如“3小时适合亲子的 upbeat 公路旅行歌单”）或天气（如“雨天驾驶专属歌曲”）生成播放列表，无需指定具体曲目；</li>
-<li>实时对话与辅助：通过“Hey Google, let’s talk live”唤醒Gemini Live（测试版），支持多轮连续交互，如了解目的地趣闻、 brainstorm 礼物方案、排练重要发言等，适配驾驶中的碎片化需求。</li>
-</ol>
-</li>
-<li>技术与生态亮点：<ol>
-<li>无缝平台整合：Gemini不仅覆盖Android Auto，还同步适配Wear OS（智能手表）、Google TV、Android Automotive及未来XR设备，具备跨场景记忆能力（如手表端记录储物柜信息，车载端可查询），成为Android生态统一智能中枢；</li>
-<li>低门槛适配与过渡：用户仅需手机安装Gemini应用，车载端将通过提示启用；2026年3月前支持Google Assistant与Gemini自由切换，原Assistant功能（如驾驶模式）已逐步迁移至Gemini，保障体验连贯；</li>
-<li>硬件与交互优化：依托Android Auto 14.4稳定版奠定的代码基础，Gemini采用 overlay 面板交互（非全屏占用），支持屏幕投射（手机画面同步至车载屏）与反向控制（车载按键操控手机），兼顾实时性（30帧&#x2F;秒HD分辨率）与驾驶安全；</li>
-<li>安全与场景适配：通过Gemini Nano本地模型实现实时诈骗通话预警，同时优化语音交互逻辑，减少驾驶中视线偏离与手部操作，符合车载场景安全规范。</li>
-</ol>
-</li>
-</ul>
-<p><strong>重要性：</strong> Gemini对Android Auto的整合，不仅是语音助手的迭代，更是车载交互范式的革新——从“单任务指令”升级为“多轮对话协作”，大幅降低驾驶中功能调用门槛；其跨平台能力与系统级定位，进一步强化了Android生态的统一性，为后续车载AI与智能家居、移动设备的联动奠定基础；同时，2026年停用Google Assistant的规划，标志着谷歌AI战略从“功能补充”全面转向“核心驱动”，将深刻影响车载智能交互的行业标准与用户习惯。</p>
-<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p><a href="https://www.ithome.com/0/910/085.htm"><strong>荣耀 Power2 手机行业首发天玑 8500 Elite 芯片，1 月 5 日发布</strong></a></p>
-<p>📱<a href="https://www.ithome.com/0/910/864.htm">荣耀Power2发布售价2699元起：四大技术革新引领户外轻旗舰体验越级</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-1.5fl33nn5rs.webp" alt="image.png"></p>
-<p><em>图片来源：IT之家</em></p>
-<p><strong>概要：</strong> 2026年1月5日荣耀发布户外轻旗舰荣耀Power2，12GB+256GB版售价2699元、12GB+512GB版2999元，国补后低至2294.15元起，1月9日正式开售。该机以万级续航、旗舰通信、越级性能、满级品质四大核心技术为卖点，精准适配户外工作者与轻户外爱好者，打破中端机型体验妥协的行业现状。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、-核心技术革新"><a href="#一、-核心技术革新" class="headerlink" title="一、 核心技术革新"></a>一、 核心技术革新</h3><ol>
-<li><strong>续航能力</strong>：内置10080mAh第四代青海湖电池（硅含量15%，能量密度926Wh&#x2F;L），支持普通用户两天一充、重度户外全天续航；配备80W超级快充（30分钟充至45%）、27W反向快充及AI短时极速充电（提速40%）。</li>
-<li><strong>通信表现</strong>：搭载Magic8系列同款鸿燕六翼天线+自研射频增强芯片C1，首创平行双轨天线设计，弱网信号提升200%；通过SRTC电梯强信号与精准导航双五星认证，京沪高铁语音零掉线，支持GPS双频+北斗三频定位，车库路线规划准确率提升25%。</li>
-<li><strong>性能配置</strong>：首发天玑8500芯片（全大核8核CPU，GPU性能提升25%），《王者荣耀》高清120fps满帧运行；搭配冰封液冷散热系统（散热面积超40000mm²），芯片温度降低1℃。</li>
-<li><strong>耐用品质</strong>：中框采用四角榫卯卸力设计，通过SGS金标五星抗跌耐摔+抗挤压认证；支持IP68+IP69+IP69K防水体系，可承受100℃高温喷溅和30天1米深水浸泡。</li>
-</ol>
-<h3 id="二、-其他关键配置"><a href="#二、-其他关键配置" class="headerlink" title="二、 其他关键配置"></a>二、 其他关键配置</h3><ol>
-<li><strong>屏幕</strong>：6.79英寸1.5K荣耀绿洲护眼屏，8000nits峰值亮度，支持晕动舒缓功能。</li>
-<li><strong>音频</strong>：上下对称式超线性扬声器，AI骑行风噪抑制可降低93%环境风噪。</li>
-<li><strong>系统功能</strong>：搭载MagicOS 10，支持跨品牌互传、AI反诈、AI户外模式（异常天气预警+应用加速保活），配备全场景NFC、红外遥控。</li>
-<li><strong>外观形态</strong>：幻夜黑、雪原白、旭日橙三款配色，机身厚7.98mm、重216g，平衡大电池与轻薄手感。</li>
-</ol>
-<h3 id="三、-市场定位"><a href="#三、-市场定位" class="headerlink" title="三、 市场定位"></a>三、 市场定位</h3><ul>
-<li><strong>目标人群</strong>：外卖员、快递员等户外工作者，轻户外爱好者，续航焦虑用户。</li>
-<li><strong>行业价值</strong>：以旗舰技术下放中端市场，避免参数内卷，重塑2000-3500元价位段价值标准。</li>
-</ul>
-<p><strong>重要性</strong>：荣耀Power2以“续航+通信+耐用”三大核心痛点为切入点，通过技术普惠打破中端机型的体验短板，为户外场景手机树立了新标杆，同时也为行业提供了“精准需求导向”而非“堆砌参数”的产品设计思路。</p>
-<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><h1 id="【Smashing-Magazine】"><a href="#【Smashing-Magazine】" class="headerlink" title="【Smashing Magazine】"></a>【Smashing Magazine】</h1><p>📱<a href="https://www.smashingmagazine.com/2025/12/how-measure-impact-features-tars/?utm_source=tldrdesign">How To Measure The Impact Of Features</a></p>
-<p>如何衡量功能的影响？</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-2.4cldsrrbwd.webp" alt="image.png"></p>
-<p><em>图片来源：Smashing Magazine</em></p>
-<p><strong>概要：</strong> 2025年12月19日，Smashing Magazine发布文章，介绍专为产品功能性能追踪设计的UX度量框架TARS（Target Audience、Adoption、Retention、Satisfaction Score），该框架源于Adrian H. Raudschl的研究，通过四维度量化评估功能价值，同时指出转化率并非有效UX指标，强调需结合用户体验与业务目标综合判断，并推荐配套课程《Measure UX &amp; Design Impact》（使用优惠码“IMPACT”可享8折优惠）。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>TARS框架核心维度（四步量化功能影响）：<ol>
-<li>目标受众（Target Audience，%）：统计产品用户中存在该功能所解决问题的比例，需注意“功能使用率≠目标受众占比”——部分用户可能因未发现功能而未使用，核心问题为“多少用户存在该功能需解决的特定问题”；</li>
-<li>采用率（Adoption，%）：特定时间段内，目标用户中成功且有意义使用该功能的比例（如完成导出文件、使用筛选设置等有效操作，而非仅点击），按表现分为低（&lt;20%）、中、高（&gt;60%）三级；低采用率可能源于用户习惯依赖替代方案、功能UI隐藏或标签混淆，若问题仅影响10%用户，50%-75%的采用率即可视为成功；</li>
-<li>留存率（Retention，%）：已采用功能的用户中，后续持续使用的比例，反映功能长期价值——平均留存&gt;50%对应高战略重要性，25%-35%为中等，10%-20%为低，核心问题为“有多少采用功能的用户会再次使用”；</li>
-<li>满意度评分（Satisfaction Score，基于CES客户努力度评分）：仅针对留存用户，询问其使用功能解决问题的难易程度（选项从“比预期难得多”到“比预期容易得多”），用于挖掘留存率未体现的潜在问题（如用户虽持续使用但操作繁琐）。</li>
-</ol>
-</li>
-<li>TARS框架的战略应用：<ul>
-<li>计算S÷T得分（满意用户占比÷目标用户占比），并将所有功能纳入2×2象限矩阵分类：“表现超预期功能”（低留存但高满意度，如低频但高效的应急功能）、“负担功能”（高留存但低满意度，需优先优化）、“核心功能”（高留存高满意度）、“项目功能”（低留存低满意度），为产品团队提供优先级决策依据；</li>
-<li>强调该框架连接用户使用行为、体验与产品指标，可根据项目需求补充UX聚焦指标（如任务完成率、错误率等）。</li>
-</ul>
-</li>
-<li>关键认知纠正（转化率≠UX指标）：<ul>
-<li>转化率受多因素干扰（销售、营销、季节性、网页性能等），难以直接关联具体UX设计动作；</li>
-<li>高转化率可能伴随差UX（如强品牌吸引力、低价策略、用户无替代选择），低转化率也可能存在优UX（如offer与受众不匹配、品牌信任度低、外部竞争）；</li>
-<li>UX的核心价值体现在提升任务完成率、缩短任务时间、减少错误、避免决策瘫痪，而非直接驱动转化。</li>
-</ul>
-</li>
-</ul>
-<p><strong>重要性：</strong> TARS框架填补了“功能影响评估缺乏简单可复用UX metric”的空白，相比传统零散指标，其通过四维度闭环量化功能从“解决用户问题”到“实现长期价值”的全链路表现，帮助产品、设计、开发团队客观判断功能成败；同时纠正“唯转化率论”的认知偏差，引导行业更关注用户体验本质，为功能迭代优先级划分与资源分配提供数据支撑，尤其适合中小团队快速落地功能效果评估。</p>
-<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="http://zettelkasten.de/"><strong>zettelkasten.de</strong></a></p>
-<p>📚 <a href="https://zettelkasten.de/overview/">zettelkasten 笔记法全指南：从原理到实践，构建个人知识网络</a><br><em>图片来源：<a href="http://zettelkasten.de/">zettelkasten.de</a></em></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-3.2yyuoqg9vk.webp" alt="image.png"></p>
-<p><strong>概要：</strong> <a href="http://zettelkasten.de/">zettelkasten.de</a> 网站系统介绍了zettelkasten（卡片盒）笔记法，涵盖其核心原则、知识管理逻辑、读写应用场景、历史背景及专属工具，旨在帮助用户通过原子化笔记、关联链接构建高效知识网络，优化学习与创作 workflow。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心原则：①原子性原则（单条笔记聚焦单一主题并分配ID）；②关联性原则（通过链接而非分类建立笔记关联，辅助长期知识沉淀）。</li>
-<li>知识管理体系：基础模块包括收件箱、笔记档案库、参考文献管理器；核心技巧为用标签替代分类、为笔记添加身份标识、避免“收集者谬误”（需主动处理信息而非单纯收藏）。</li>
-<li>读写应用：①写作：以大纲为基础，将笔记内容整合进草稿，分离创作与编辑流程，迭代发布；②阅读：采用“杠铃阅读法”（深度研读+快速浏览），纸质阅读需提取笔记而非仅做页边批注，线上阅读可借助RSS高效管理。</li>
-<li>笔记库扩容：通过临时“缓冲笔记”收集信息，后续整理为数据描述、解读、综合三层内容；随档案增长构建“内容层-结构笔记层-主结构笔记+特殊标签层”的多层结构。</li>
-<li>工具与资源：推出 macOS 专属管理工具 The Archive，支持标签、链接、脚本扩展等功能；提供第三方宏包、Alfred 工作流等生态工具，同时社区论坛分享多平台工具推荐；含卢曼卡片盒历史研究、原文翻译等理论资源。</li>
-<li>常见问题解答：建议终身使用一个卡片盒；首条笔记无需纠结主题，立即启动即可；笔记链接比全文搜索更重要，需主动建立关联。</li>
-</ul>
-<p><strong>重要性：</strong> zettelkasten 笔记法通过模拟大脑思维逻辑，将孤立信息转化为互联的知识网络，既能提升学习效率与记忆留存，又能为写作、研究等创作类工作提供持续灵感支撑；其强调“主动处理信息”的核心逻辑，有效规避了信息过载时代的收藏式学习陷阱，是个人知识管理的经典且实用的方法论。</p>
-<h1 id="五、专利-论文"><a href="#五、专利-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><h1 id="【苹果（Apple）-普渡大学】"><a href="#【苹果（Apple）-普渡大学】" class="headerlink" title="【苹果（Apple）&amp; 普渡大学】"></a>【苹果（Apple）&amp; 普渡大学】</h1><p>📱<a href="https://9to5mac.com/2025/12/19/apple-study-shows-how-an-ai-powered-isp-could-dramatically-improve-low-light-iphone-photos/">Apple study shows how an AI-powered ISP could dramatically improve low-light iPhone photos</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-4.83aje0g744.webp" alt="image.png"></p>
-<p><em>图片来源：9to5mac</em></p>
-<p><strong>概要：</strong> 苹果联合普渡大学于2025年12月19日发布研究成果，推出名为DarkDiff的AI模型，通过将生成式扩散模型深度集成到相机图像信号处理（ISP）流程，而非传统后期处理，解决极暗环境下照片噪点多、细节丢失且易出现“油画感”的问题，处理效果可媲美长曝光参考图，但目前存在算力、速度及非英文文本识别局限。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心痛点与技术突破：极暗环境下相机传感器进光不足，传统ISP算法或后期AI为降噪常过度平滑图像，导致细节模糊、“油画感”明显；DarkDiff创新将预训练的生成式扩散模型（基于Stable Diffusion）融入ISP早期流程，在ISP完成白平衡、去马赛克生成线性RGB图像后，直接介入降噪与细节生成，从源头提升画质。</li>
-<li>关键技术设计：<ol>
-<li>局部图像块注意力机制：聚焦图像局部结构，避免AI“幻觉”（无中生有篡改内容），确保细节忠实于原始场景；</li>
-<li>无分类器引导技术：可调节引导强度，平衡图像平滑度与锐利度（低引导更平滑，高引导显细节，需避免伪影）。</li>
-</ol>
-</li>
-<li>测试效果：使用索尼A7SII在极暗环境拍摄（曝光时间最短0.033秒，需300倍数字增益），DarkDiff处理后的图像在色彩还原、细节清晰度上优于ExposureDiffusion等主流模型，且可媲美三脚架300倍长曝光的参考图，在三项低光RAW图像基准测试中感知质量达行业领先。</li>
-<li>当前局限：处理速度远慢于传统算法，算力需求高，若手机本地运行易耗尽电量，未来或需依赖云端；对低光场景下的非英文文本识别能力较弱；目前仅为研究成果，未明确何时应用于iPhone。</li>
-</ul>
-<p><strong>重要性：</strong> DarkDiff突破了传统低光摄影依赖后期修图的技术路径，为移动设备计算摄影提供新方向，体现苹果在AI与影像融合领域的技术深耕；虽暂未商用，但为未来iPhone夜拍能力升级奠定基础，也为行业解决“低光画质与细节保真”矛盾提供参考，推动移动摄影向更复杂光线场景拓展。</p>
-<blockquote>
-<p><a href="https://arxiv.org/abs/2505.23743"><strong>DarkDiff: Advancing Low-Light Raw Enhancement by Retasking Diffusion Models for Camera ISP</strong></a></p>
-</blockquote>
-<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【Mudita】"><a href="#【Mudita】" class="headerlink" title="【Mudita】"></a>【Mudita】</h1><p>📱<a href="https://mudita.com/products/phones/mudita-kompakt/">Mudita Kompakt: More offline. More life.</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-5.4ubfhcsphi.webp" alt="image.png"></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-6.4jolo7dhc7.webp" alt="image.png"></p>
-<p><em>图片来源：Mudita</em></p>
-<p><strong>概要：</strong> Mudita推出的Mudita Kompakt是一款主打“减少屏幕干扰、聚焦隐私与护眼”的极简主义E Ink电子墨水屏手机，凭借定制化系统、硬件级隐私保护、长续航等核心优势，获2025年红点设计奖与iF设计奖，同时被TechAeris评为“2025年度精选产品”，旨在帮助用户平衡数字生活与现实生活，目前提供全球版与北美版两种区域适配版本。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心产品亮点：<ol>
-<li>干扰控制与极简体验：搭载定制化操作系统，仅保留通话、短信等核心功能，无多余应用与广告，界面简洁无杂乱，帮助用户减少屏幕依赖，专注现实生活；支持作为主力机使用，适配注重“简洁与专注”的日常场景。</li>
-<li>硬件级隐私保护：配备专属物理按键，按下可从硬件层面切断麦克风与GSM调制解调器连接，同时从软件层面禁用相机、WiFi与蓝牙；全程无数据追踪，确保用户数据仅归个人所有，无第三方数据共享风险。</li>
-<li>护眼E Ink屏幕：采用4.3英寸E Ink电子墨水屏，呈现纸质般阅读体验，无蓝光伤害，可减少眼部疲劳；屏幕在强光下仍清晰可读，兼顾护眼与户外使用需求。</li>
-<li>长续航与实用功能：单次充电最长支持6天续航，解决频繁充电困扰；内置离线地图（支持无网络导航）、3.5mm耳机接口（稳定音频输出）、相机（用于文档数字化或记录回忆），同时机身采用人体工学设计，耐用性强。</li>
-</ol>
-</li>
-<li>版本与适配：<ul>
-<li>全球版：通过FCC与PTCRB认证，在欧洲、美国、澳大利亚、新西兰等地区网络适配性强，同时支持北美、亚洲、南美洲等地区的出行使用；</li>
-<li>北美版：专为美国、加拿大市场优化（同样FCC与PTCRB认证），适配当地独特移动网络需求，在其他地区使用时稳定性略低于北美本土。</li>
-</ul>
-</li>
-<li>购买与售后保障：<ul>
-<li>提供免费配送服务、14天满意保障（未损坏情况下可全额退款，含配套配件）；</li>
-<li>机身享有2年保修，同时提供5年软件与安全更新支持；</li>
-<li>支持通过Mudita Center桌面应用侧载第三方Android应用，但非E Ink屏幕优化或依赖谷歌服务的应用可能存在兼容性问题，官方不保证第三方应用适配效果。</li>
-</ul>
-</li>
-<li>设计认可度：凭借“简洁、实用、以用户福祉为核心”的设计理念，获2025年红点设计奖、iF设计奖两大国际设计奖项，同时被TechAeris评为“2025年度精选产品”，认可其在“正念科技”领域的创新价值。</li>
-</ul>
-<p><strong>重要性：</strong> Mudita Kompakt填补了“极简主义功能机”市场的空白，在智能手机功能过剩、用户受屏幕干扰严重的当下，以“去冗余、重隐私、护健康”的定位，为追求数字极简生活的用户提供新选择；其硬件级隐私保护与E Ink护眼技术的结合，既响应了用户对数据安全的关注，也解决了长期使用电子设备的眼部健康问题，同时获国际设计奖项的认可，为“科技产品应服务于人的生活平衡”提供了实践范本。</p>
-<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="【宝马（BMW）-汽车轻量化领域】"><a href="#【宝马（BMW）-汽车轻量化领域】" class="headerlink" title="【宝马（BMW）&amp; 汽车轻量化领域】"></a>【宝马（BMW）&amp; 汽车轻量化领域】</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/answer-making-cars-lighter-youre-sitting-it">The answer to making cars lighter? You’re sitting on it…</a></p>
-<p>让汽车更轻量化的答案是什么？答案可能就藏在你正坐着的东西上……</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/03/image-7.2dp72fltl9.webp" alt="image.png"></p>
-<p><em>图片来源：Autocar</em></p>
-<p><strong>概要：</strong> 2025年12月24日，Autocar聚焦汽车轻量化核心突破口——座椅减重，以宝马M Visionary Materials座椅为核心案例，结合行业技术实践，指出座椅作为汽车“隐形重部件”（传统座椅系统总重约50kg），可通过材料创新、结构优化、先进制造工艺实现大幅减重与可持续升级，同时补充汽车轻量化的整体技术路径与行业价值。</p>
-<p><strong>详情如下：</strong></p>
-<h3 id="一、汽车座椅减重：轻量化的“关键隐形领域”"><a href="#一、汽车座椅减重：轻量化的“关键隐形领域”" class="headerlink" title="一、汽车座椅减重：轻量化的“关键隐形领域”"></a>一、汽车座椅减重：轻量化的“关键隐形领域”</h3><ol>
-<li><strong>传统座椅的重量痛点</strong><ul>
-<li>结构复杂：单座包含底座&#x2F;靠背框架、泡沫填充、头枕、调节机构（ lumbar支撑、 recliner等）、加热&#x2F;通风模块及安全组件（如座椅气囊），蒂森克虏伯数据显示，普通前排座椅钢框架单重12.5kg，前后排座椅总重约50kg。</li>
-<li>现有轻量化局限：当前多采用轻量化钢、铝材，仅能实现15%左右减重（如蒂森克虏伯轻量化钢方案），难以满足汽车整体轻量化需求。</li>
-</ul>
-</li>
-<li><strong>行业创新实践</strong><ul>
-<li>宝马M Visionary Materials座椅（核心案例）：<ul>
-<li>技术突破：与Gradel Light Weight合作，采用<strong>机器人 filament缠绕工艺</strong>（树脂混合纤维丝绕关键节点骨架缠绕成型），结构强度与传统材料持平，但重量降低60%；减少零部件数量，同时外观极简且可视化骨架设计。</li>
-<li>可持续性：使用回收材料、植物基原料及生物基皮革替代品，碳足迹较宝马M碳纤维运动座椅降低90%，获2024年Altair Enlighten奖“可持续工艺”类别一等奖，生命周期末端回收便捷性提升。</li>
-</ul>
-</li>
-<li>其他品牌探索：丰田尝试座椅结构3D打印；保时捷2021年推出3D打印全桶形座椅；奥迪与不伦瑞克艺术大学合作“Concept Breathe”座椅（生物可降解塑料骨架+38个活性缓冲垫）。</li>
-<li>材料创新：网易新闻提及“增强尼龙座椅底座”，密度1.1-1.3g&#x2F;cm³（远低于钢7.8g&#x2F;cm³、铝2.7g&#x2F;cm³），单套底座减重30%-50%，且抗疲劳、抗冲击性能达标。</li>
-</ul>
-</li>
-</ol>
-<h3 id="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"><a href="#二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）" class="headerlink" title="二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）"></a>二、汽车轻量化整体技术框架（中国质量新闻、美国能源部补充）</h3><ol>
-<li><strong>核心目标</strong><ul>
-<li>平衡性能与减重：在保证车身强度、刚度、耐撞性等前提下降低整备质量，提升操控性、制动安全性（减重100kg，燃油车WLTC油耗降0.3-0.6L&#x2F;100km；电动车续航增6%-9%，电池成本省15%-20%）。</li>
-<li>行业标准：白车身轻量化系数（宝马提出，L&#x3D;M&#x2F;(Ct×A)，系数越小越优）、整车轻量化系数（《节能与新能源汽车技术路线图3.0》提出，纳入动力、能耗等因素），2035年纯电动乘用车轻量化系数需较2020年降35%。</li>
-</ul>
-</li>
-<li><strong>三大技术路线</strong><ul>
-<li>先进材料：铝合金（悬架、车门等，密度仅钢1&#x2F;3）、镁合金（内饰件、座椅骨架，密度1.74g&#x2F;cm³）、钛合金（高比强度但成本高）、碳纤维复合材料（强度为钢7-9倍，当前应用于高端车型）。</li>
-<li>先进设计：拓扑优化（优化材料分布）、尺寸&#x2F;形状优化，结合CAE仿真减少冗余设计；零部件集成（如电池底盘一体化CTC）。</li>
-<li>先进制造：激光焊接、热冲压成型、异种材料连接（胶接+铆接）、一体化压铸（一次性成型多零件，革命性减重）。</li>
-</ul>
-</li>
-</ol>
-<h3 id="三、轻量化的行业价值与意义"><a href="#三、轻量化的行业价值与意义" class="headerlink" title="三、轻量化的行业价值与意义"></a>三、轻量化的行业价值与意义</h3><ul>
-<li>环保与能效：美国能源部数据显示，车辆减重10%可提升燃油经济性6%-8%，若1&#x2F;4美国车队采用轻量化部件，2030年每年可节省超50亿加仑燃油；电动车减重可抵消电池&#x2F;电机重量，延长续航或降低电池成本。</li>
-<li>可持续转型：宝马座椅案例印证“轻量化与可持续性协同”，材料循环利用、低碳制造成为行业趋势，符合全球减排目标。</li>
-</ul>
-<p><strong>重要性：</strong> 座椅减重作为汽车轻量化的“细分关键领域”，宝马M Visionary Materials座椅等创新案例为行业提供“轻量化+可持续+设计感”的整合方案，打破“减重必降性能”“环保必增成本”的误区；同时，汽车轻量化整体技术框架明确了从材料、设计到制造的全链路路径，对燃油车降油耗、电动车提续航、行业实现“双碳”目标具有核心推动作用，也为零部件企业（如材料供应商、设备厂商）指明创新方向。</p>
 ]]></content>
       <tags>
         <tag>小行周刊</tag>
@@ -1555,6 +1555,245 @@
       </categories>
   </entry>
   <entry>
+    <title>努比亚Z70 Ultra新品发布会</title>
+    <url>//2024/11/22/nubia-z70-ultra/</url>
+    <content><![CDATA[<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/153412648.3d4tn9e9bk.jpg" alt="图片标题"><br>时间：2024.11.21日下午14.00<br>地点：线上<br>产品：努比亚Z70 Ultra</p>
+<p>全面好屏真AI，努比亚Z70 Ultra新品发布会11月21日14:00线上直播！</p>
+<p>更有温度的星云AIOS、业界独家1.5K真全面无孔屏、行业独家35mm人眼仿生动态镜头、独具辨识度的引力中心设计与骁龙8至尊版旗舰芯片，成就2024最个性的Ultra旗舰。</p>
+<span id="more"></span>
+
+
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8d101add5c894afbbb0c4ace8f7ce689.3d4tn9e9bt.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d9c4389b13744daeae8e61c28fc639e0.2h8c7t4kw8.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8039cc826c8244bdbe7abba0191ddca1.3rb9e4mk7a.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d21c8c574b32479ea94ebf089993a857.2rv60yjt1l.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_71a94cf9500347c7bcf12f90716a4e69.491b2pnxs1.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_169eee30cf264c219b2343b15561d916.92q5yu8mv7.webp" alt="图片标题"></p>
+<p>#努比亚Z70 Ultra# 将搭载端云融合的中国电信星辰AI大模型。它拥有千亿级云侧大模型，和30亿端侧大模型，组成了自然语言、语音、影像、视觉、性能、多模态等多个大模型矩阵。以大模型矩阵为技术基座，我们将AI和OS进行深度融合，推出全新的星云AIOS，为用户带来更有温度的智能服务，更自然的交互体验。它将是业界首个全语音全场景穿透式AI操作系统。今天的星云AIOS，将带来一种全新的交互方式，通过语音、情感和思维共鸣，打破传统，开启未来交互之路。</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_67e39a65fa7245a89c2f46d24d908607.175f1hmlkw.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_14be26f169614d479e5d2abcfc273e6b.8s3c5otepm.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_e28830c3ad734e9582067cc918aa63dd.1lbuscuwgc.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_ae30a04cf89648908b01a6e5778219a0.58hefvqoxy.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_077e097a520f4eb5bf1a30f671ad9334.1ovgq2nz5u.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_3c780993fd2f4a32ba5dae6a9f7646df.8vmy3emhf5.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8b413581193f406586b45d1dcb096765.5q7g4gs2ig.webp" alt="图片标题"></p>
+<p>努比亚品牌营销部长张琦先生为大家带来产品方面的讲解。</p>
+<p>星云AIOS，以全面升级的星辰AI大模型为底座，创新的全语音交互未来模式。</p>
+<p>极度纯粹的干净界面、一句话语音AI功能、替你记忆的“时光胶囊”智能助手、成为你的专属智能聊天搭子。</p>
+<p>星云AIOS以AI为起点，让温暖直达人心，不仅为用户带来触手可及的智能服务，更会从细节为你带来知己悦己的体验。</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_5c67e698e3224cab8d2358ed7c90f781.54xsi5xm7q.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_531f3c25ec214ac9a8ac55979cd98fc7.5xanzwe7yc.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_f081e603f2ef42938a2c65db59fc45c8.lvrf6s5ak.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_5c8cdc00e7fa47919a67d7967ca3317b.4xukmqbgs5.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_da00c7ada0354f51bd8ec1f61b71f1c8.1ap0z7foay.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d285043fa1014cf58bea1c9eab70b10f.3yeh9k8pmx.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_693ddef519574fd08da0fbb980e4ac8f.8s3c5otepw.webp" alt="图片标题"></p>
+<p>AI翻译是努比亚星云AIOS的一个强大功能，有会议翻译、方言翻译、通话翻译和同声传译等七大功能，可以说是目前为止翻译能力最强的旗舰手机。</p>
+<p>不仅有多种外语，还支持粤语，吴语、闽南语 等绝大多数方言。响应超快，准确率超高，语言种类超多。</p>
+<p>更有独家AI“超会翻”。此外，努比亚和中国电信、腾讯文档、火山引擎都展开了深度合作，探索AI助力的新可能。<br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_267e2174ac0940828e8727737bb542be.969rwk1pkz.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_052ded50d4e9491f937fcd784d31646d.361lrts3we.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_322370cad69148d187bffc94b083b119.7ax73xp9za.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_51cdf7e403134de08f043d9680ddc69e.7egt1nicou.webp" alt="图片标题"></p>
+<p>11月25日上午10:00正式开售，大家可以前往中兴商城、京东、天猫、抖音等各大合作渠道进行抢购。</p>
+<p>12+256：4599元；16+512：4999元；16+1T：5599元；24+1T：6299元；</p>
+<p>星空典藏版16+512：5499元；星空典藏版16+1T：5999元。</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_45e6ea34c8e64e948232d62e8cf29267.3k81ip0erh.webp" alt="图片标题"></p>
+<p>努比亚首款开放式蓝牙耳机：Nubia LiveFlip，支持IPX4生活防水，双麦ENC降噪，AI语音助手。还有一款耳夹式耳机：Nubia LiveClip，轻量化设计，仅重4.5g，综合续航达到了30小时。首款运动健康手表：</p>
+<p>Nubia Watch GT，1.43英寸，无边界大屏，PPI高达326。支持IP68防尘防水，双频独立GPS，接入了混元AI大模型，续航时间长达15天之久，远超同类产品。</p>
+<p>努比亚 liVE Flip 售价249元，努比亚 liVE clip售价179元，努比亚 wtch GT 售价699元。</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_c0fcefc576134b9da4ae40a3e6cbb9ae.5fkmbbcudk.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_62abd8ec372a447981228465624a8484.8hgicje6kf.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_de00a57e5f704902908111d1e41bc558.7p3musxkuj.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_75b60c1d68884f118be91f49b8fa8a66.969rwk1pky.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_6493a57769424f5da778a6e424137596.2doqa3bi6d.webp" alt="图片标题"></p>
+]]></content>
+      <categories>
+        <category>conference</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>罗兰FD-8踩镲修复</title>
+    <url>//2024/11/23/diy-notes-01/</url>
+    <content><![CDATA[<p>最近电鼓的踩镲有点难踩，主要的问题是随着时间的推移，硅胶件出现老化现象，明显发硬，很难踩，表现为踩镲需要很大力踩住才有闭合镲音色，在网上搜了一圈，发现了对应的配件，便买回来进行修复，新的硅胶件弹性更好，耐候性更加。</p>
+<span id="more"></span>
+<img src="/2024/11/23/diy-notes-01/IMG_20241123_193455.jpg" class="" title="图片引用方法一">
+<img src="/2024/11/23/diy-notes-01/IMG_20241123_193633.jpg" class="" title="图片引用方法一">
+<img src="/2024/11/23/diy-notes-01/IMG_20241123_193823.jpg" class="" title="图片引用方法一">
+<img src="/2024/11/23/diy-notes-01/IMG_20241123_193853.jpg" class="" title="图片引用方法一">
+
+<p>于是在网上买了对应的配件，便换了上去，试了下，明显力气会更小，但是还是不跟脚，可能跟润滑油有关，便买了润滑油，等到货后再涂抹试试，如果还未改善可能是触发器的老化问题，再买来更换。<br>架子鼓是二手的，用于小孩的学习，我也闲事玩玩。后续有新的进展我再来更新。<br>2024年11月26日22:41:24 昨天货到了，涂抹了下，试了下非常丝滑，不再用力踩就可以动次打次了，哈哈哈。</p>
+<p>附上对应的产品截图</p>
+<img src="/2024/11/23/diy-notes-01/Screenshot_20241123_214413.jpg" class="" title="图片引用方法一">
+<img src="/2024/11/23/diy-notes-01/tb_image_share_1732362763351.jpg.png" class="" title="图片引用方法一">]]></content>
+      <categories>
+        <category>折腾小记</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>基于凝视和头部运动控制多个显示器</title>
+    <url>//2024/11/22/gaze-head-control-displays/</url>
+    <content><![CDATA[<h2 id="基于凝视和头部运动控制多个显示器"><a href="#基于凝视和头部运动控制多个显示器" class="headerlink" title="基于凝视和头部运动控制多个显示器"></a>基于凝视和头部运动控制多个显示器</h2><img src="/2024/11/22/gaze-head-control-displays/01.jpg" class="" title="方法二">
+
+<ul>
+<li>专利申请号：20240385795</li>
+<li>核心目标：提供更快速、更高效的管理多个显示器的方法，减少用户认知负担，提升人机交互效率。</li>
+<li>主要实现方式：<ul>
+<li>通过检测身体部位的运动，特别是凝视和头部运动，来控制光标在多个显示器之间的移动。</li>
+<li>根据用户凝视或头部朝向的位置，将光标跳转到相应的显示器。</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+<p><strong>引用：</strong></p>
+<p>在一些例子中，该方法包括：在第一内容的第一区域的第一位置上显示一个叠加的指示器；当指示器叠加显示在第一内容的第一区域的第一位置时，检测身体部位的运动；以及响应于检测到身体部位的运动：根据确定身体部位指向第二内容的第一区域，在第二内容的第二区域的先前位置上显示叠加的指示器</p>
+<p><strong>分析：</strong></p>
+<p>这两项专利申请都表明了苹果公司致力于通过创新技术提升用户界面和交互体验。动态地图信息显示将为驾驶者提供更便捷、更安全的导航体验。而基于凝视和头部运动的交互方式则预示着未来人机交互将更加自然、高效，摆脱传统鼠标和键盘的束缚。</p>
+<p><strong>值得关注的趋势：</strong></p>
+<ul>
+<li>基于生物识别技术的交互方式将成为未来发展趋势，为用户带来更加个性化和便捷的体验</li>
+</ul>
+<p><strong>专利图示解析</strong></p>
+<ul>
+<li>本节以专利图 6AF-6AG 为例，展示了用户界面如何通过身体位置跟踪，将光标从一个屏幕跳转到另一个屏幕。</li>
+<li>文章详细解释了系统如何检测用户头部的位置变化，并根据光标与不同屏幕的距离，确定光标的跳转目标。</li>
+</ul>
+]]></content>
+      <categories>
+        <category>weekly</category>
+      </categories>
+      <tags>
+        <tag>apple</tag>
+        <tag>专利</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第一期：年末碎语</title>
+    <url>//2026/01/02/weekly-01/</url>
+    <content><![CDATA[<h1 id="第一期：年末碎语"><a href="#第一期：年末碎语" class="headerlink" title="第一期：年末碎语"></a>第一期：年末碎语</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><p><strong>OPENAI</strong></p>
+<p><strong>📱 <a href="https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission">OpenAI 向开发者开放 ChatGPT 应用市场</a></strong></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-1.szfdxk6fk.webp" alt="image.png"></p>
+<p><em>图片来源：OpenAI</em></p>
+<p><strong>概要：</strong> OpenAI 刚刚<a href="https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>发布了</strong></a>ChatGPT 内专用应用程序目录的扩展版本，向第三方开发者开放提交，同时为用户提供了一个可浏览的中心，用于发现和连接集成服务。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>新目录按“特色”、“生活方式”和“效率”类别对产品进行分类，可通过工具菜单或<a href="https://chatgpt.com/apps?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>应用页面</strong></a>访问。</li>
+<li>开发者可以使用 OAI 的 beta SDK 进行构建，现在已有示例代码、接口库和分步提交指南等资源可供使用。</li>
+<li>目前支持的应用包括 Photoshop、Canva、DoorDash、Spotify 和 Zillow，用户可以在 ChatGPT 对话中直接使用这些外部工具。</li>
+<li>目前的收入来源仅限于外部网站链接，不过 OpenAI 表示正在探索数字商品和更广泛的盈利途径。</li>
+</ul>
+<p><strong>重要性：</strong> OpenAI 一直将 ChatGPT 定位为“全能”界面，而非独立的助手，而向第三方应用开放则能进一步拓展用户体验。但正如我们之前在 GPT 应用商店的困境中所见，应用开发完成并不意味着用户就会蜂拥而至。</p>
+<blockquote>
+<p><a href="https://openai.com/zh-Hans-CN/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>开发者现在可以向 ChatGPT 提交应用</strong></a></p>
+</blockquote>
+<span id="more"></span>
+<p><strong>📰 <a href="https://stratechery.com/2025/the-2025-stratechery-year-in-review/">2025年Stratechery年度回顾</a></strong></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-2.491r60tthx.webp" alt="image.png"></p>
+<p><em>图片来源：Stratechery 官网</em></p>
+<p><strong>概要：</strong></p>
+<p>创办13年的科技分析出版物Stratechery于2025年迁回美国本土，年度核心聚焦AI产业影响与美国制造业竞争力两大主题，同步梳理全年26篇免费文章、109篇订阅更新及39期访谈的核心观点。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li><strong>热门文章TOP3</strong>：1.《DeepSeek FAQ》解析中美AI竞争新变量；2.《Google, Nvidia, and OpenAI》指出OpenAI需靠广告模式对抗谷歌；3.《The Agentic Web and Original Sin》强调数字支付对AI内容市场的关键作用。</li>
+<li><strong>科技巨头动态</strong>：Meta押注AI业绩亮眼，Sora模型打开创意赛道；OpenAI剑指“AI界Windows”，打造全生态平台；苹果AI战略滞后，影响力逐渐边缘化；谷歌依托YouTube抢占AI先机。</li>
+<li><strong>核心议题</strong>：AI普及速度超预期但企业落地缓慢，AI泡沫或推动基础设施升级；美国AI领先但制造业薄弱，需通过需求拉动而非抑制解决产业困境。</li>
+<li><strong>访谈亮点</strong>：覆盖英伟达、Meta、OpenAI等企业高管，及AI、半导体、流媒体领域分析师，拆解行业趋势与企业战略。</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>立足行业权威视角，串联AI产业竞争、科技巨头布局与美国产业政策矛盾，为从业者、投资者提供核心决策参考。</p>
+<blockquote>
+<p><a href="https://stratechery.com/2025/the-2025-stratechery-year-in-review/"><strong>The 2025 Stratechery Year in Review</strong></a></p>
+</blockquote>
+<hr>
+<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p>📱 <a href="https://www.ithome.com/0/906/990.htm">华为nova 15系列正式发布：2699元起，首发红枫影像+HarmonyOS 6</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-3.iclks4yaf.webp" alt="image.png"></p>
+<p><em>图片来源：华为终端BG首席执行官何刚微博</em></p>
+<p><strong>概要：</strong></p>
+<p>华为于2025年12月22日正式发布nova 15&#x2F;Pro&#x2F;Ultra系列手机，售价2699元起，全系搭载HarmonyOS 6（不支持降级），首发双红枫影像系统，配备麒麟处理器及卫星通信功能，12月25日10:08正式开售。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li><strong>核心配置</strong>：<ul>
+<li>影像：Ultra&#x2F;Pro支持前置5000万红枫影像（原色镜头+超聚光人像镜头），Ultra独占后置全5000万全RYYB三摄+多光谱通道，支持AI沾色、辅助构图；标准版后置5000万主摄+1200万长焦。</li>
+<li>性能：Ultra&#x2F;Pro搭载麒麟9010S，标准版用麒麟8020；Ultra&#x2F;Pro配6500mAh电池+100W有线快充，Ultra额外支持50W无线快充。</li>
+<li>系统：全系预装HarmonyOS 6，支持心情文字、海报名片等功能，不可降级至4&#x2F;5版本。</li>
+<li>特色：Ultra支持天通卫星通信+北斗卫星消息，全系支持IP68&#x2F;IP69防尘抗水，Ultra&#x2F;Pro可选昆仑玻璃。</li>
+</ul>
+</li>
+<li><strong>售价区间</strong>：<ul>
+<li>nova 15：256GB 2699元、512GB 2999元；</li>
+<li>nova 15 Pro：256GB 3499元（昆仑玻璃版3599元）、512GB 3899元；</li>
+<li>nova 15 Ultra：256GB 4199元、512GB 4499元、1TB 4999元。</li>
+</ul>
+</li>
+<li><strong>专属活动</strong>：华为钱包App推出“鸿蒙生态日日新”签到活动，2025年12月25日-2026年1月31日期间，每日签到可领随机现金红包。</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>作为nova系列年度旗舰，此次首发的红枫影像系统强化了自拍与全场景拍摄能力，搭配麒麟芯片与鸿蒙系统的软硬件协同，进一步巩固了中端市场竞争力；卫星通信功能下放也让产品差异化优势凸显，满足年轻用户对影像、性能与创新功能的多重需求。</p>
+<blockquote>
+<p><a href="https://www.ithome.com/0/906/990.htm"><strong>华为 nova 15 &#x2F; Pro &#x2F; Ultra 系列手机发布：2699 元起、红枫影像，配置一文看懂</strong></a></p>
+</blockquote>
+<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><p><strong>苹果（Apple）</strong></p>
+<p>📱 <a href="https://developer.apple.com/cn/videos/play/wwdc2025/219/">WWDC 2025 发布全新设计语言 Liquid Glass，统一全生态交互体验</a><br><em>图片来源：Apple WWDC 2025</em></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-4.2h8sb4agm1.webp" alt="image.png"></p>
+<p><strong>概要：</strong> Apple在2025年WWDC上发布全新设计语言Liquid Glass，这是一种“动态数字超材质”，通过动态光学效果、自适应系统与跨平台适配逻辑，统一iPhone、Mac、visionOS等全生态设计语言，实现“轻盈透明却可交互”的视觉与触觉革新，助力开发者打造更贴合用户直觉的App与系统界面。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>核心定位：并非单一视觉效果，而是融合Aqua、实时模糊、灵动岛等经典设计经验的“数字超材质”，以“动态折射光线、模拟液体特性”为核心，平衡统一设计与体验生动性，让用户聚焦内容本身。</li>
+<li>动态属性：①透镜效果实现分层显示，下层内容可见且与上层控件分离；②元素显隐通过光线折射&#x2F;透射完成，无需淡入淡出；③触摸时触发“倒映+光线加强”“凝胶弹性”反馈，仅交互时激活效果，静态保持简洁。</li>
+<li>自适应性：①分层动态调整（阴影、着色、材质厚度随内容&#x2F;尺寸变化），确保控件清晰不遮挡；②跨平台适配iPad&#x2F;Mac等，以悬浮控件&#x2F;导航层形式预留大内容画布，细节上保持圆角同心度、光线溢出强化高度感；③与滚动边缘效果协同，动态适配背景深浅，特殊场景启用“硬风格”视觉分离。</li>
+<li>应用原则：①分层系统（强光层+阴影层+交互发光层）协同工作，优先用于导航层，禁止多元素叠放；②含常规变体（全功能自动适配）与透明变体（高透明需搭配调暗层，仅适用于媒体丰富内容）；③小元素随背景切换外观，大元素保持稳定，着色仅突出核心操作，支持系统级辅助功能适配（降低透明度、提高对比度等）。</li>
+<li>配套资源：提供《Adopting Liquid Glass》实操指南与Human Interface Guidelines（Materials模块），助力开发者落地应用。</li>
+</ul>
+<p><strong>重要性：</strong> Liquid Glass突破了传统数字材质“复刻现实”的局限，解决了“透明与可辨性”的核心矛盾，首次实现Apple全生态设计语言统一；其动态光学与自适应逻辑，不仅提升了人机交互的自然度与质感，更为开发者提供了清晰的设计准则，推动Apple生态界面体验进入“流体动态”新阶段，进一步强化生态一致性优势。</p>
+<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/"><strong>Google Developers Blog — Introducing A2UI: An open project for agent-driven interfaces</strong></a></p>
+<p>谷歌开发者博客 —— 推出 A2UI：一个面向代理驱动界面的开源项目</p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-5.pftg7r3qf.webp" alt="image.png"></p>
+<p><strong>概要：</strong></p>
+<p>Google 正式发布了 <strong>A2UI</strong>（Agent-to-User Interface）这一开源项目，旨在为生成式 AI 代理创建 <strong>可跨平台、安全、原生渲染的用户界面规范</strong>，使 AI 不再仅通过文本或命令行交互，还能生成富 UI 以提升交互体验。该项目当前处于早期公开阶段（v0.8）。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li><strong>项目定义与目标：</strong> A2UI 是一个开源协议规范，使 AI 代理能够生成结构化的 UI 描述（JSON 格式），由前端应用使用自身原生组件库渲染，而非执行任意代码，从而解决跨信任边界的 UI 生成问题。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
+<li><strong>用户体验挑战：</strong> 传统文本对话模式在复杂任务（例如订餐）中交互效率低下；A2UI 允许代理生成动态表单、时间选择器等界面组件，提升交互效率和直观性。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
+<li><strong>安全设计原则：</strong> A2UI 是声明性数据格式（非代码），前端保留对组件目录的控制，从而避免 UI 注入风险，确保安全。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
+<li><strong>框架与跨平台支持：</strong> 该协议框架中立，可在不同 UI 框架（如 Lit、Angular、Flutter、React、SwiftUI 等）上渲染；渲染端负责本地样式和交互实现。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
+<li><strong>生态集成：</strong> Google 提到 A2UI 可与 AG UI、A2A 协议、Flutter 的 GenUI SDK、Opal、Gemini Enterprise 等集成，共同支撑复杂、多代理场景的 UI 交互。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
+<li><strong>协作与开源：</strong> 项目采用 Apache 2 许可，欢迎社区贡献，包括拓展渲染器、实现更多客户端支持和样例等。(<a href="https://a2ui.org/?utm_source=chatgpt.com">A2UI</a>)</li>
+</ul>
+<p><strong>重要性：</strong></p>
+<p>A2UI 的发布标志着 AI 代理交互方式从<strong>文本驱动向 UI 协作驱动</strong>的实质性转变。它为构建安全、可扩展、原生感强的 AI 交互界面提供了开放标准，有望成为多代理系统和跨组织协作的基础组件规范，提升用户体验和开发效率。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</p>
+<h1 id="AI-SVG-动画生成器一句话生成高质量矢量动画"><a href="#AI-SVG-动画生成器一句话生成高质量矢量动画" class="headerlink" title="AI SVG 动画生成器一句话生成高质量矢量动画"></a><strong>AI SVG 动画生成器一句话生成高质量矢量动画</strong></h1><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-6.3ns3jpzd7t.webp" alt="image.png"></p>
+<p><a href="https://www.svganimate.ai/zh/home">https://www.svganimate.ai/zh/home</a></p>
+<h1 id="【Disney】"><a href="#【Disney】" class="headerlink" title="【Disney】"></a><strong>【Disney】</strong></h1><p>📱</p>
+<p><a href="https://disneyparksblog.com/disney-experiences/robotic-olaf-marks-new-era-of-disney-innovation/">Walt Disney Imagineering Debuts Next-Generation Robotic Character, Olaf</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-7.92qm25eilm.webp" alt="image.png"></p>
+<p><strong>概要：</strong> 迪士尼幻想工程于 2025 年 11 月 24 日在巴黎迪士尼乐园推出《冰雪奇缘》雪宝 Olaf 新一代机器人角色，融合技术与叙事，开启迪士尼角色创新新篇章。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>角色设计高度还原电影形象，采用虹彩纤维呈现雪质光泽，嘴、眼、可拆卸胡萝卜鼻子及手臂可灵活活动，能说话互动。</li>
+<li>核心技术采用强化学习，突破非实体动画角色的运动模拟难题，快速掌握行走、优雅动作等技能，硬件水平达新高度。</li>
+<li>与《冰雪奇缘》原动画团队深度合作，精准还原角色动作与创作者初衷，而非单纯复制动画效果。</li>
+<li>亮相计划：将现身巴黎迪士尼乐园迪士尼冒险世界 “冰雪奇缘之地” 的阿伦黛尔湾表演，及香港迪士尼乐园 “冰雪奇缘之地” 的限时特别出场。</li>
+</ul>
+<p><strong>重要性：</strong> 雪宝机器人是迪士尼继 BDX 机器人、自平衡 H.E.R.B.I.E. 后的又一创新成果，标志着其在角色实体化领域的性能与创新升级，将加速更多富有情感、表现力的动画角色落地乐园，提升游客沉浸式体验。</p>
+<h1 id="五、专利-论文"><a href="#五、专利-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><p><a href="https://x.com/PatentlyApple/status/2003526095157756003"><strong>苹果将在未来的 AirPods Pro 中扩展健康监测功能，新增磨牙症检测功能</strong></a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-8.7zqwr9ioq3.webp" alt="image.png"></p>
+<p><em>图片来源：Patently Apple</em></p>
+<p><strong>概要：</strong> 苹果公司获得美国专利，通过 AirPods Pro 内置运动传感器（加速计）结合机器学习技术诊断和监测磨牙症，无需侵入式设备，标志其健康监测功能向行为诊断领域拓展。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>技术原理：利用高带宽加速计捕捉磨牙产生的骨传导振动信号，经分割、滤波后，通过支持向量机等机器学习分类器区分磨牙与说话、进食等活动。</li>
+<li>核心优势：非侵入式设计（无需面部电极）、支持睡眠&#x2F;清醒状态实时监测、依托现有设备（用户无需额外购置）、抗环境噪音干扰，可评估磨牙严重程度并长期追踪。</li>
+<li>应用场景：将与 Apple Health 集成，支持用户查看磨牙症长期趋势，必要时可向临床医生共享数据，提前规避牙齿损伤和慢性疼痛风险。</li>
+<li>专利细节：发明人为苹果机器智能团队 AI&#x2F;机器学习研究工程师 Fereshteh Shahmiri 博士，专利含耳塞使用示意图、系统框图、声学特征频谱图三类图示。</li>
+</ul>
+<p><strong>重要性：</strong> 该专利进一步完善了苹果可穿戴设备健康生态，从传统健身、心率监测延伸至预防保健与行为诊断领域，强化其“全面健康平台”定位，也体现了苹果以专利为基础、持续拓展设备功能边界的产品策略。</p>
+<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【三星】"><a href="#【三星】" class="headerlink" title="【三星】"></a>【三星】</h1><p>📱<a href="https://www.ithome.com/0/906/218.htm">三星 Galaxy Z TriFold 三折叠手机国行今日开售，19999 元起</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-9.70ate3fxkl.webp" alt="image.png"></p>
+<p><em>图片来源：tom’s guide</em></p>
+<p><strong>概要：</strong> 三星首款三折叠手机Galaxy Z TriFold国行版于2025年12月19日正式开售，起售价19999元，采用G字形双侧内折设计，搭载旗舰配置与本地化功能，开售即售罄，市场出现溢价。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>价格与存储：16+512GB版本19999元，16+1TB版本21999元，仅“时空黑”配色，每日上午10点限量发售，上架后迅速售罄，二手平台16+512GB版本溢价超千元。</li>
+<li>外观与防护：采用G字形双侧内折设计（区别于华为Z&#x2F;S型折叠），折叠时主屏收纳于内；展开最薄约3.9mm，折叠厚约12-12.9mm，重309g；钛合金铰链盖+增强型装甲铝边框+陶瓷玻纤背板，外屏覆盖康宁大猩猩陶瓷玻璃2，支持IP48级防尘防水，有折叠操作错误警示功能。</li>
+<li>屏幕配置：外屏6.5英寸Dynamic AMOLED，2520×1080分辨率，1-120Hz自适应刷新率，峰值亮度2600尼特；内屏10英寸QXGA分辨率（2160×1584）Dynamic AMOLED，120Hz刷新率，峰值亮度1600尼特，支持多窗口运行3个应用。</li>
+<li>核心配置：搭载骁龙8至尊版移动平台（for Galaxy），内置5600mAh三电芯电池（三星折叠屏迄今最大），支持45W有线快充（30分钟充至50%）与15W无线充；预装基于Android 16的One UI 8，深度集成Galaxy AI。</li>
+<li>影像系统：后置2亿像素广角主摄（ISOCELL HP2）+1200万像素超广角+1000万像素3倍长焦（均支持OIS），内外屏各配备1000万像素前置镜头。</li>
+<li>特色功能：国行新增天通卫星通信功能（无网络信号时可直连卫星通话）；首款支持独立版Samsung DeX，无需外接显示器即可开启桌面模式，支持4个独立桌面（每桌面可运行5个应用），可外接显示器、鼠标键盘实现PC级办公；Bixby融合多模态AI，支持语聊视界等交互功能。</li>
+</ul>
+<p><strong>重要性：</strong> 作为三星及安卓阵营首款三折叠屏手机，Galaxy Z TriFold在折叠形态、屏幕技术与办公体验上实现突破，天通卫星通信等本地化功能提升实用性，但其高定价与限量发售反映出折叠屏高端市场定位，开售即售罄与溢价现象也显示出市场对创新折叠形态产品的较强需求，为折叠屏手机技术迭代与生态拓展提供参考。</p>
+<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="通往能像人类一样思考和行动的自动驾驶汽车之路"><a href="#通往能像人类一样思考和行动的自动驾驶汽车之路" class="headerlink" title="通往能像人类一样思考和行动的自动驾驶汽车之路"></a>通往能像人类一样思考和行动的自动驾驶汽车之路</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/road-self-driving-cars-think-and-behave-humans">The road to self-driving cars that think and behave like humans</a></p>
+<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-10.41yjal7o3c.webp" alt="image.png"></p>
+<p><em>图片来源：Autocar</em></p>
+<p><strong>概要：</strong> 2025年12月23日，博世与大众集团软件部门Cariad（二者于2022年组建自动驾驶联盟）宣布合作开发具备“认知能力”的自动驾驶技术，目标打造能像人类驾驶员一样思考和行动的自动驾驶系统，其基于AI的软件栈正处于车队测试阶段，计划2026年年中实现量产，以提升L2、L3级自动驾驶的性能与安全性。</p>
+<p><strong>详情如下：</strong></p>
+<ul>
+<li>合作背景与目标：双方组建的自动驾驶联盟初衷是开发L2级（城市道路、高速公路、乡村道路双手脱离驾驶）与L3级（高速公路完全自主控制）自动驾驶系统，此次进一步聚焦“类人驾驶”，旨在让系统能像人类一样分析场景、推理判断、做出关键决策，同时完成精准定位、辨别行驶方向等基础任务。</li>
+<li>核心技术与方案：采用“基于AI的软件栈”，可处理感知、解读、决策、行动等所有核心认知任务；当前软件已为后续升级奠定基础，未来计划整合“视觉-语言-行动”方案，模仿人类逻辑思维与行动模式，以应对复杂交通场景（如识别潜在隐藏风险）。</li>
+<li>技术优势与迭代逻辑：通过持续输入海量数据，利用AI擅长数据处理的特性，提升L2、L3级自动驾驶系统的稳定性；软件架构设计注重安全性、可追溯性与可解释性，确保AI决策与行动可追责，避免“黑箱操作”。</li>
+<li>发展进度：该AI软件栈目前已在车队中开展测试，按计划将于2026年年中完成开发并投入量产。</li>
+</ul>
+<p><strong>重要性：</strong> 此次合作聚焦的“认知型”自动驾驶技术，突破了传统自动驾驶依赖规则化编程的局限，通过AI模拟人类驾驶的感知与决策逻辑，有望解决复杂交通场景下的长尾问题，推动L2、L3级自动驾驶向更安全、更贴近人类驾驶习惯的方向发展；同时，其对软件架构“可解释性”与“可追责性”的重视，也为行业在自动驾驶安全规范与技术标准制定上提供了参考，助力自动驾驶技术从“功能实现”向“安全落地”迈进。</p>
+]]></content>
+      <tags>
+        <tag>小行周刊</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>第八期：眼识革新</title>
     <url>//2026/03/02/weekly-08/</url>
     <content><![CDATA[<h1 id="第八期：眼识革新"><a href="#第八期：眼识革新" class="headerlink" title="第八期：眼识革新"></a>第八期：眼识革新</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><h2 id="🛠️在-Google-Labs-中查找数十种免费的-AI-工具"><a href="#🛠️在-Google-Labs-中查找数十种免费的-AI-工具" class="headerlink" title="🛠️在 Google Labs 中查找数十种免费的 AI 工具"></a><strong>🛠️<a href="https://app.therundown.ai/guides/find-dozens-of-free-ai-tools-with-google-labs?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=anthropic-blocks-xai-s-claude-access">在 Google Labs 中查找数十种免费的 AI 工具</a></strong></h2><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/08/imag22e.9ddhxo4ioz.webp"></p>
@@ -1861,245 +2100,6 @@
 </ul>
 <p><strong>重要性：</strong></p>
 <p>该手机固定系统解决了摩托车骑行场景下长期存在的<strong>稳定性差、易振动、充电不便和安装繁琐</strong>等痛点，通过机械设计与供电集成提升了手机作为导航与辅助工具的可靠性。这种解决方案对提升骑行安全、减少分心操作具有实用价值，尤其在长途摩旅与多功能装备体系中更具吸引力。</p>
-]]></content>
-      <tags>
-        <tag>小行周刊</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>努比亚Z70 Ultra新品发布会</title>
-    <url>//2024/11/22/nubia-z70-ultra/</url>
-    <content><![CDATA[<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/153412648.3d4tn9e9bk.jpg" alt="图片标题"><br>时间：2024.11.21日下午14.00<br>地点：线上<br>产品：努比亚Z70 Ultra</p>
-<p>全面好屏真AI，努比亚Z70 Ultra新品发布会11月21日14:00线上直播！</p>
-<p>更有温度的星云AIOS、业界独家1.5K真全面无孔屏、行业独家35mm人眼仿生动态镜头、独具辨识度的引力中心设计与骁龙8至尊版旗舰芯片，成就2024最个性的Ultra旗舰。</p>
-<span id="more"></span>
-
-
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8d101add5c894afbbb0c4ace8f7ce689.3d4tn9e9bt.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d9c4389b13744daeae8e61c28fc639e0.2h8c7t4kw8.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8039cc826c8244bdbe7abba0191ddca1.3rb9e4mk7a.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d21c8c574b32479ea94ebf089993a857.2rv60yjt1l.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_71a94cf9500347c7bcf12f90716a4e69.491b2pnxs1.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_169eee30cf264c219b2343b15561d916.92q5yu8mv7.webp" alt="图片标题"></p>
-<p>#努比亚Z70 Ultra# 将搭载端云融合的中国电信星辰AI大模型。它拥有千亿级云侧大模型，和30亿端侧大模型，组成了自然语言、语音、影像、视觉、性能、多模态等多个大模型矩阵。以大模型矩阵为技术基座，我们将AI和OS进行深度融合，推出全新的星云AIOS，为用户带来更有温度的智能服务，更自然的交互体验。它将是业界首个全语音全场景穿透式AI操作系统。今天的星云AIOS，将带来一种全新的交互方式，通过语音、情感和思维共鸣，打破传统，开启未来交互之路。</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_67e39a65fa7245a89c2f46d24d908607.175f1hmlkw.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_14be26f169614d479e5d2abcfc273e6b.8s3c5otepm.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_e28830c3ad734e9582067cc918aa63dd.1lbuscuwgc.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_ae30a04cf89648908b01a6e5778219a0.58hefvqoxy.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_077e097a520f4eb5bf1a30f671ad9334.1ovgq2nz5u.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_3c780993fd2f4a32ba5dae6a9f7646df.8vmy3emhf5.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_8b413581193f406586b45d1dcb096765.5q7g4gs2ig.webp" alt="图片标题"></p>
-<p>努比亚品牌营销部长张琦先生为大家带来产品方面的讲解。</p>
-<p>星云AIOS，以全面升级的星辰AI大模型为底座，创新的全语音交互未来模式。</p>
-<p>极度纯粹的干净界面、一句话语音AI功能、替你记忆的“时光胶囊”智能助手、成为你的专属智能聊天搭子。</p>
-<p>星云AIOS以AI为起点，让温暖直达人心，不仅为用户带来触手可及的智能服务，更会从细节为你带来知己悦己的体验。</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_5c67e698e3224cab8d2358ed7c90f781.54xsi5xm7q.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_531f3c25ec214ac9a8ac55979cd98fc7.5xanzwe7yc.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_f081e603f2ef42938a2c65db59fc45c8.lvrf6s5ak.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_5c8cdc00e7fa47919a67d7967ca3317b.4xukmqbgs5.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_da00c7ada0354f51bd8ec1f61b71f1c8.1ap0z7foay.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_d285043fa1014cf58bea1c9eab70b10f.3yeh9k8pmx.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_693ddef519574fd08da0fbb980e4ac8f.8s3c5otepw.webp" alt="图片标题"></p>
-<p>AI翻译是努比亚星云AIOS的一个强大功能，有会议翻译、方言翻译、通话翻译和同声传译等七大功能，可以说是目前为止翻译能力最强的旗舰手机。</p>
-<p>不仅有多种外语，还支持粤语，吴语、闽南语 等绝大多数方言。响应超快，准确率超高，语言种类超多。</p>
-<p>更有独家AI“超会翻”。此外，努比亚和中国电信、腾讯文档、火山引擎都展开了深度合作，探索AI助力的新可能。<br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_267e2174ac0940828e8727737bb542be.969rwk1pkz.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_052ded50d4e9491f937fcd784d31646d.361lrts3we.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_322370cad69148d187bffc94b083b119.7ax73xp9za.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_51cdf7e403134de08f043d9680ddc69e.7egt1nicou.webp" alt="图片标题"></p>
-<p>11月25日上午10:00正式开售，大家可以前往中兴商城、京东、天猫、抖音等各大合作渠道进行抢购。</p>
-<p>12+256：4599元；16+512：4999元；16+1T：5599元；24+1T：6299元；</p>
-<p>星空典藏版16+512：5499元；星空典藏版16+1T：5999元。</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_45e6ea34c8e64e948232d62e8cf29267.3k81ip0erh.webp" alt="图片标题"></p>
-<p>努比亚首款开放式蓝牙耳机：Nubia LiveFlip，支持IPX4生活防水，双麦ENC降噪，AI语音助手。还有一款耳夹式耳机：Nubia LiveClip，轻量化设计，仅重4.5g，综合续航达到了30小时。首款运动健康手表：</p>
-<p>Nubia Watch GT，1.43英寸，无边界大屏，PPI高达326。支持IP68防尘防水，双频独立GPS，接入了混元AI大模型，续航时间长达15天之久，远超同类产品。</p>
-<p>努比亚 liVE Flip 售价249元，努比亚 liVE clip售价179元，努比亚 wtch GT 售价699元。</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_c0fcefc576134b9da4ae40a3e6cbb9ae.5fkmbbcudk.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_62abd8ec372a447981228465624a8484.8hgicje6kf.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_de00a57e5f704902908111d1e41bc558.7p3musxkuj.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_75b60c1d68884f118be91f49b8fa8a66.969rwk1pky.webp" alt="图片标题"><br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8A%AA%E6%AF%94%E4%BA%9AZ70-Ultra%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/s_6493a57769424f5da778a6e424137596.2doqa3bi6d.webp" alt="图片标题"></p>
-]]></content>
-      <categories>
-        <category>conference</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>罗兰FD-8踩镲修复</title>
-    <url>//2024/11/23/diy-notes-01/</url>
-    <content><![CDATA[<p>最近电鼓的踩镲有点难踩，主要的问题是随着时间的推移，硅胶件出现老化现象，明显发硬，很难踩，表现为踩镲需要很大力踩住才有闭合镲音色，在网上搜了一圈，发现了对应的配件，便买回来进行修复，新的硅胶件弹性更好，耐候性更加。</p>
-<span id="more"></span>
-<img src="/2024/11/23/diy-notes-01/IMG_20241123_193455.jpg" class="" title="图片引用方法一">
-<img src="/2024/11/23/diy-notes-01/IMG_20241123_193633.jpg" class="" title="图片引用方法一">
-<img src="/2024/11/23/diy-notes-01/IMG_20241123_193823.jpg" class="" title="图片引用方法一">
-<img src="/2024/11/23/diy-notes-01/IMG_20241123_193853.jpg" class="" title="图片引用方法一">
-
-<p>于是在网上买了对应的配件，便换了上去，试了下，明显力气会更小，但是还是不跟脚，可能跟润滑油有关，便买了润滑油，等到货后再涂抹试试，如果还未改善可能是触发器的老化问题，再买来更换。<br>架子鼓是二手的，用于小孩的学习，我也闲事玩玩。后续有新的进展我再来更新。<br>2024年11月26日22:41:24 昨天货到了，涂抹了下，试了下非常丝滑，不再用力踩就可以动次打次了，哈哈哈。</p>
-<p>附上对应的产品截图</p>
-<img src="/2024/11/23/diy-notes-01/Screenshot_20241123_214413.jpg" class="" title="图片引用方法一">
-<img src="/2024/11/23/diy-notes-01/tb_image_share_1732362763351.jpg.png" class="" title="图片引用方法一">]]></content>
-      <categories>
-        <category>折腾小记</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>基于凝视和头部运动控制多个显示器</title>
-    <url>//2024/11/22/gaze-head-control-displays/</url>
-    <content><![CDATA[<h2 id="基于凝视和头部运动控制多个显示器"><a href="#基于凝视和头部运动控制多个显示器" class="headerlink" title="基于凝视和头部运动控制多个显示器"></a>基于凝视和头部运动控制多个显示器</h2><img src="/2024/11/22/gaze-head-control-displays/01.jpg" class="" title="方法二">
-
-<ul>
-<li>专利申请号：20240385795</li>
-<li>核心目标：提供更快速、更高效的管理多个显示器的方法，减少用户认知负担，提升人机交互效率。</li>
-<li>主要实现方式：<ul>
-<li>通过检测身体部位的运动，特别是凝视和头部运动，来控制光标在多个显示器之间的移动。</li>
-<li>根据用户凝视或头部朝向的位置，将光标跳转到相应的显示器。</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-<p><strong>引用：</strong></p>
-<p>在一些例子中，该方法包括：在第一内容的第一区域的第一位置上显示一个叠加的指示器；当指示器叠加显示在第一内容的第一区域的第一位置时，检测身体部位的运动；以及响应于检测到身体部位的运动：根据确定身体部位指向第二内容的第一区域，在第二内容的第二区域的先前位置上显示叠加的指示器</p>
-<p><strong>分析：</strong></p>
-<p>这两项专利申请都表明了苹果公司致力于通过创新技术提升用户界面和交互体验。动态地图信息显示将为驾驶者提供更便捷、更安全的导航体验。而基于凝视和头部运动的交互方式则预示着未来人机交互将更加自然、高效，摆脱传统鼠标和键盘的束缚。</p>
-<p><strong>值得关注的趋势：</strong></p>
-<ul>
-<li>基于生物识别技术的交互方式将成为未来发展趋势，为用户带来更加个性化和便捷的体验</li>
-</ul>
-<p><strong>专利图示解析</strong></p>
-<ul>
-<li>本节以专利图 6AF-6AG 为例，展示了用户界面如何通过身体位置跟踪，将光标从一个屏幕跳转到另一个屏幕。</li>
-<li>文章详细解释了系统如何检测用户头部的位置变化，并根据光标与不同屏幕的距离，确定光标的跳转目标。</li>
-</ul>
-]]></content>
-      <categories>
-        <category>weekly</category>
-      </categories>
-      <tags>
-        <tag>apple</tag>
-        <tag>专利</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>第一期：年末碎语</title>
-    <url>//2026/01/02/weekly-01/</url>
-    <content><![CDATA[<h1 id="第一期：年末碎语"><a href="#第一期：年末碎语" class="headerlink" title="第一期：年末碎语"></a>第一期：年末碎语</h1><h1 id="一、AI资讯"><a href="#一、AI资讯" class="headerlink" title="一、AI资讯"></a>一、AI资讯</h1><p><strong>OPENAI</strong></p>
-<p><strong>📱 <a href="https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission">OpenAI 向开发者开放 ChatGPT 应用市场</a></strong></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-1.szfdxk6fk.webp" alt="image.png"></p>
-<p><em>图片来源：OpenAI</em></p>
-<p><strong>概要：</strong> OpenAI 刚刚<a href="https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>发布了</strong></a>ChatGPT 内专用应用程序目录的扩展版本，向第三方开发者开放提交，同时为用户提供了一个可浏览的中心，用于发现和连接集成服务。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>新目录按“特色”、“生活方式”和“效率”类别对产品进行分类，可通过工具菜单或<a href="https://chatgpt.com/apps?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>应用页面</strong></a>访问。</li>
-<li>开发者可以使用 OAI 的 beta SDK 进行构建，现在已有示例代码、接口库和分步提交指南等资源可供使用。</li>
-<li>目前支持的应用包括 Photoshop、Canva、DoorDash、Spotify 和 Zillow，用户可以在 ChatGPT 对话中直接使用这些外部工具。</li>
-<li>目前的收入来源仅限于外部网站链接，不过 OpenAI 表示正在探索数字商品和更广泛的盈利途径。</li>
-</ul>
-<p><strong>重要性：</strong> OpenAI 一直将 ChatGPT 定位为“全能”界面，而非独立的助手，而向第三方应用开放则能进一步拓展用户体验。但正如我们之前在 GPT 应用商店的困境中所见，应用开发完成并不意味着用户就会蜂拥而至。</p>
-<blockquote>
-<p><a href="https://openai.com/zh-Hans-CN/index/developers-can-now-submit-apps-to-chatgpt/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=ai-giants-join-forces-on-genesis-mission"><strong>开发者现在可以向 ChatGPT 提交应用</strong></a></p>
-</blockquote>
-<span id="more"></span>
-<p><strong>📰 <a href="https://stratechery.com/2025/the-2025-stratechery-year-in-review/">2025年Stratechery年度回顾</a></strong></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-2.491r60tthx.webp" alt="image.png"></p>
-<p><em>图片来源：Stratechery 官网</em></p>
-<p><strong>概要：</strong></p>
-<p>创办13年的科技分析出版物Stratechery于2025年迁回美国本土，年度核心聚焦AI产业影响与美国制造业竞争力两大主题，同步梳理全年26篇免费文章、109篇订阅更新及39期访谈的核心观点。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li><strong>热门文章TOP3</strong>：1.《DeepSeek FAQ》解析中美AI竞争新变量；2.《Google, Nvidia, and OpenAI》指出OpenAI需靠广告模式对抗谷歌；3.《The Agentic Web and Original Sin》强调数字支付对AI内容市场的关键作用。</li>
-<li><strong>科技巨头动态</strong>：Meta押注AI业绩亮眼，Sora模型打开创意赛道；OpenAI剑指“AI界Windows”，打造全生态平台；苹果AI战略滞后，影响力逐渐边缘化；谷歌依托YouTube抢占AI先机。</li>
-<li><strong>核心议题</strong>：AI普及速度超预期但企业落地缓慢，AI泡沫或推动基础设施升级；美国AI领先但制造业薄弱，需通过需求拉动而非抑制解决产业困境。</li>
-<li><strong>访谈亮点</strong>：覆盖英伟达、Meta、OpenAI等企业高管，及AI、半导体、流媒体领域分析师，拆解行业趋势与企业战略。</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>立足行业权威视角，串联AI产业竞争、科技巨头布局与美国产业政策矛盾，为从业者、投资者提供核心决策参考。</p>
-<blockquote>
-<p><a href="https://stratechery.com/2025/the-2025-stratechery-year-in-review/"><strong>The 2025 Stratechery Year in Review</strong></a></p>
-</blockquote>
-<hr>
-<h1 id="二、新品发布"><a href="#二、新品发布" class="headerlink" title="二、新品发布"></a>二、新品发布</h1><p>📱 <a href="https://www.ithome.com/0/906/990.htm">华为nova 15系列正式发布：2699元起，首发红枫影像+HarmonyOS 6</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-3.iclks4yaf.webp" alt="image.png"></p>
-<p><em>图片来源：华为终端BG首席执行官何刚微博</em></p>
-<p><strong>概要：</strong></p>
-<p>华为于2025年12月22日正式发布nova 15&#x2F;Pro&#x2F;Ultra系列手机，售价2699元起，全系搭载HarmonyOS 6（不支持降级），首发双红枫影像系统，配备麒麟处理器及卫星通信功能，12月25日10:08正式开售。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li><strong>核心配置</strong>：<ul>
-<li>影像：Ultra&#x2F;Pro支持前置5000万红枫影像（原色镜头+超聚光人像镜头），Ultra独占后置全5000万全RYYB三摄+多光谱通道，支持AI沾色、辅助构图；标准版后置5000万主摄+1200万长焦。</li>
-<li>性能：Ultra&#x2F;Pro搭载麒麟9010S，标准版用麒麟8020；Ultra&#x2F;Pro配6500mAh电池+100W有线快充，Ultra额外支持50W无线快充。</li>
-<li>系统：全系预装HarmonyOS 6，支持心情文字、海报名片等功能，不可降级至4&#x2F;5版本。</li>
-<li>特色：Ultra支持天通卫星通信+北斗卫星消息，全系支持IP68&#x2F;IP69防尘抗水，Ultra&#x2F;Pro可选昆仑玻璃。</li>
-</ul>
-</li>
-<li><strong>售价区间</strong>：<ul>
-<li>nova 15：256GB 2699元、512GB 2999元；</li>
-<li>nova 15 Pro：256GB 3499元（昆仑玻璃版3599元）、512GB 3899元；</li>
-<li>nova 15 Ultra：256GB 4199元、512GB 4499元、1TB 4999元。</li>
-</ul>
-</li>
-<li><strong>专属活动</strong>：华为钱包App推出“鸿蒙生态日日新”签到活动，2025年12月25日-2026年1月31日期间，每日签到可领随机现金红包。</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>作为nova系列年度旗舰，此次首发的红枫影像系统强化了自拍与全场景拍摄能力，搭配麒麟芯片与鸿蒙系统的软硬件协同，进一步巩固了中端市场竞争力；卫星通信功能下放也让产品差异化优势凸显，满足年轻用户对影像、性能与创新功能的多重需求。</p>
-<blockquote>
-<p><a href="https://www.ithome.com/0/906/990.htm"><strong>华为 nova 15 &#x2F; Pro &#x2F; Ultra 系列手机发布：2699 元起、红枫影像，配置一文看懂</strong></a></p>
-</blockquote>
-<h1 id="三、Design"><a href="#三、Design" class="headerlink" title="三、Design"></a>三、Design</h1><p><strong>苹果（Apple）</strong></p>
-<p>📱 <a href="https://developer.apple.com/cn/videos/play/wwdc2025/219/">WWDC 2025 发布全新设计语言 Liquid Glass，统一全生态交互体验</a><br><em>图片来源：Apple WWDC 2025</em></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-4.2h8sb4agm1.webp" alt="image.png"></p>
-<p><strong>概要：</strong> Apple在2025年WWDC上发布全新设计语言Liquid Glass，这是一种“动态数字超材质”，通过动态光学效果、自适应系统与跨平台适配逻辑，统一iPhone、Mac、visionOS等全生态设计语言，实现“轻盈透明却可交互”的视觉与触觉革新，助力开发者打造更贴合用户直觉的App与系统界面。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>核心定位：并非单一视觉效果，而是融合Aqua、实时模糊、灵动岛等经典设计经验的“数字超材质”，以“动态折射光线、模拟液体特性”为核心，平衡统一设计与体验生动性，让用户聚焦内容本身。</li>
-<li>动态属性：①透镜效果实现分层显示，下层内容可见且与上层控件分离；②元素显隐通过光线折射&#x2F;透射完成，无需淡入淡出；③触摸时触发“倒映+光线加强”“凝胶弹性”反馈，仅交互时激活效果，静态保持简洁。</li>
-<li>自适应性：①分层动态调整（阴影、着色、材质厚度随内容&#x2F;尺寸变化），确保控件清晰不遮挡；②跨平台适配iPad&#x2F;Mac等，以悬浮控件&#x2F;导航层形式预留大内容画布，细节上保持圆角同心度、光线溢出强化高度感；③与滚动边缘效果协同，动态适配背景深浅，特殊场景启用“硬风格”视觉分离。</li>
-<li>应用原则：①分层系统（强光层+阴影层+交互发光层）协同工作，优先用于导航层，禁止多元素叠放；②含常规变体（全功能自动适配）与透明变体（高透明需搭配调暗层，仅适用于媒体丰富内容）；③小元素随背景切换外观，大元素保持稳定，着色仅突出核心操作，支持系统级辅助功能适配（降低透明度、提高对比度等）。</li>
-<li>配套资源：提供《Adopting Liquid Glass》实操指南与Human Interface Guidelines（Materials模块），助力开发者落地应用。</li>
-</ul>
-<p><strong>重要性：</strong> Liquid Glass突破了传统数字材质“复刻现实”的局限，解决了“透明与可辨性”的核心矛盾，首次实现Apple全生态设计语言统一；其动态光学与自适应逻辑，不仅提升了人机交互的自然度与质感，更为开发者提供了清晰的设计准则，推动Apple生态界面体验进入“流体动态”新阶段，进一步强化生态一致性优势。</p>
-<h1 id="四、有意思"><a href="#四、有意思" class="headerlink" title="四、有意思"></a>四、有意思</h1><p><a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/"><strong>Google Developers Blog — Introducing A2UI: An open project for agent-driven interfaces</strong></a></p>
-<p>谷歌开发者博客 —— 推出 A2UI：一个面向代理驱动界面的开源项目</p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-5.pftg7r3qf.webp" alt="image.png"></p>
-<p><strong>概要：</strong></p>
-<p>Google 正式发布了 <strong>A2UI</strong>（Agent-to-User Interface）这一开源项目，旨在为生成式 AI 代理创建 <strong>可跨平台、安全、原生渲染的用户界面规范</strong>，使 AI 不再仅通过文本或命令行交互，还能生成富 UI 以提升交互体验。该项目当前处于早期公开阶段（v0.8）。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li><strong>项目定义与目标：</strong> A2UI 是一个开源协议规范，使 AI 代理能够生成结构化的 UI 描述（JSON 格式），由前端应用使用自身原生组件库渲染，而非执行任意代码，从而解决跨信任边界的 UI 生成问题。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
-<li><strong>用户体验挑战：</strong> 传统文本对话模式在复杂任务（例如订餐）中交互效率低下；A2UI 允许代理生成动态表单、时间选择器等界面组件，提升交互效率和直观性。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
-<li><strong>安全设计原则：</strong> A2UI 是声明性数据格式（非代码），前端保留对组件目录的控制，从而避免 UI 注入风险，确保安全。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
-<li><strong>框架与跨平台支持：</strong> 该协议框架中立，可在不同 UI 框架（如 Lit、Angular、Flutter、React、SwiftUI 等）上渲染；渲染端负责本地样式和交互实现。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
-<li><strong>生态集成：</strong> Google 提到 A2UI 可与 AG UI、A2A 协议、Flutter 的 GenUI SDK、Opal、Gemini Enterprise 等集成，共同支撑复杂、多代理场景的 UI 交互。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</li>
-<li><strong>协作与开源：</strong> 项目采用 Apache 2 许可，欢迎社区贡献，包括拓展渲染器、实现更多客户端支持和样例等。(<a href="https://a2ui.org/?utm_source=chatgpt.com">A2UI</a>)</li>
-</ul>
-<p><strong>重要性：</strong></p>
-<p>A2UI 的发布标志着 AI 代理交互方式从<strong>文本驱动向 UI 协作驱动</strong>的实质性转变。它为构建安全、可扩展、原生感强的 AI 交互界面提供了开放标准，有望成为多代理系统和跨组织协作的基础组件规范，提升用户体验和开发效率。(<a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/?utm_source=chatgpt.com">Google 开发者博客</a>)</p>
-<h1 id="AI-SVG-动画生成器一句话生成高质量矢量动画"><a href="#AI-SVG-动画生成器一句话生成高质量矢量动画" class="headerlink" title="AI SVG 动画生成器一句话生成高质量矢量动画"></a><strong>AI SVG 动画生成器一句话生成高质量矢量动画</strong></h1><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-6.3ns3jpzd7t.webp" alt="image.png"></p>
-<p><a href="https://www.svganimate.ai/zh/home">https://www.svganimate.ai/zh/home</a></p>
-<h1 id="【Disney】"><a href="#【Disney】" class="headerlink" title="【Disney】"></a><strong>【Disney】</strong></h1><p>📱</p>
-<p><a href="https://disneyparksblog.com/disney-experiences/robotic-olaf-marks-new-era-of-disney-innovation/">Walt Disney Imagineering Debuts Next-Generation Robotic Character, Olaf</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-7.92qm25eilm.webp" alt="image.png"></p>
-<p><strong>概要：</strong> 迪士尼幻想工程于 2025 年 11 月 24 日在巴黎迪士尼乐园推出《冰雪奇缘》雪宝 Olaf 新一代机器人角色，融合技术与叙事，开启迪士尼角色创新新篇章。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>角色设计高度还原电影形象，采用虹彩纤维呈现雪质光泽，嘴、眼、可拆卸胡萝卜鼻子及手臂可灵活活动，能说话互动。</li>
-<li>核心技术采用强化学习，突破非实体动画角色的运动模拟难题，快速掌握行走、优雅动作等技能，硬件水平达新高度。</li>
-<li>与《冰雪奇缘》原动画团队深度合作，精准还原角色动作与创作者初衷，而非单纯复制动画效果。</li>
-<li>亮相计划：将现身巴黎迪士尼乐园迪士尼冒险世界 “冰雪奇缘之地” 的阿伦黛尔湾表演，及香港迪士尼乐园 “冰雪奇缘之地” 的限时特别出场。</li>
-</ul>
-<p><strong>重要性：</strong> 雪宝机器人是迪士尼继 BDX 机器人、自平衡 H.E.R.B.I.E. 后的又一创新成果，标志着其在角色实体化领域的性能与创新升级，将加速更多富有情感、表现力的动画角色落地乐园，提升游客沉浸式体验。</p>
-<h1 id="五、专利-论文"><a href="#五、专利-论文" class="headerlink" title="五、专利&amp;论文"></a>五、专利&amp;论文</h1><p><a href="https://x.com/PatentlyApple/status/2003526095157756003"><strong>苹果将在未来的 AirPods Pro 中扩展健康监测功能，新增磨牙症检测功能</strong></a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-8.7zqwr9ioq3.webp" alt="image.png"></p>
-<p><em>图片来源：Patently Apple</em></p>
-<p><strong>概要：</strong> 苹果公司获得美国专利，通过 AirPods Pro 内置运动传感器（加速计）结合机器学习技术诊断和监测磨牙症，无需侵入式设备，标志其健康监测功能向行为诊断领域拓展。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>技术原理：利用高带宽加速计捕捉磨牙产生的骨传导振动信号，经分割、滤波后，通过支持向量机等机器学习分类器区分磨牙与说话、进食等活动。</li>
-<li>核心优势：非侵入式设计（无需面部电极）、支持睡眠&#x2F;清醒状态实时监测、依托现有设备（用户无需额外购置）、抗环境噪音干扰，可评估磨牙严重程度并长期追踪。</li>
-<li>应用场景：将与 Apple Health 集成，支持用户查看磨牙症长期趋势，必要时可向临床医生共享数据，提前规避牙齿损伤和慢性疼痛风险。</li>
-<li>专利细节：发明人为苹果机器智能团队 AI&#x2F;机器学习研究工程师 Fereshteh Shahmiri 博士，专利含耳塞使用示意图、系统框图、声学特征频谱图三类图示。</li>
-</ul>
-<p><strong>重要性：</strong> 该专利进一步完善了苹果可穿戴设备健康生态，从传统健身、心率监测延伸至预防保健与行为诊断领域，强化其“全面健康平台”定位，也体现了苹果以专利为基础、持续拓展设备功能边界的产品策略。</p>
-<h1 id="六、Mobile"><a href="#六、Mobile" class="headerlink" title="六、Mobile"></a>六、Mobile</h1><h1 id="【三星】"><a href="#【三星】" class="headerlink" title="【三星】"></a>【三星】</h1><p>📱<a href="https://www.ithome.com/0/906/218.htm">三星 Galaxy Z TriFold 三折叠手机国行今日开售，19999 元起</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-9.70ate3fxkl.webp" alt="image.png"></p>
-<p><em>图片来源：tom’s guide</em></p>
-<p><strong>概要：</strong> 三星首款三折叠手机Galaxy Z TriFold国行版于2025年12月19日正式开售，起售价19999元，采用G字形双侧内折设计，搭载旗舰配置与本地化功能，开售即售罄，市场出现溢价。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>价格与存储：16+512GB版本19999元，16+1TB版本21999元，仅“时空黑”配色，每日上午10点限量发售，上架后迅速售罄，二手平台16+512GB版本溢价超千元。</li>
-<li>外观与防护：采用G字形双侧内折设计（区别于华为Z&#x2F;S型折叠），折叠时主屏收纳于内；展开最薄约3.9mm，折叠厚约12-12.9mm，重309g；钛合金铰链盖+增强型装甲铝边框+陶瓷玻纤背板，外屏覆盖康宁大猩猩陶瓷玻璃2，支持IP48级防尘防水，有折叠操作错误警示功能。</li>
-<li>屏幕配置：外屏6.5英寸Dynamic AMOLED，2520×1080分辨率，1-120Hz自适应刷新率，峰值亮度2600尼特；内屏10英寸QXGA分辨率（2160×1584）Dynamic AMOLED，120Hz刷新率，峰值亮度1600尼特，支持多窗口运行3个应用。</li>
-<li>核心配置：搭载骁龙8至尊版移动平台（for Galaxy），内置5600mAh三电芯电池（三星折叠屏迄今最大），支持45W有线快充（30分钟充至50%）与15W无线充；预装基于Android 16的One UI 8，深度集成Galaxy AI。</li>
-<li>影像系统：后置2亿像素广角主摄（ISOCELL HP2）+1200万像素超广角+1000万像素3倍长焦（均支持OIS），内外屏各配备1000万像素前置镜头。</li>
-<li>特色功能：国行新增天通卫星通信功能（无网络信号时可直连卫星通话）；首款支持独立版Samsung DeX，无需外接显示器即可开启桌面模式，支持4个独立桌面（每桌面可运行5个应用），可外接显示器、鼠标键盘实现PC级办公；Bixby融合多模态AI，支持语聊视界等交互功能。</li>
-</ul>
-<p><strong>重要性：</strong> 作为三星及安卓阵营首款三折叠屏手机，Galaxy Z TriFold在折叠形态、屏幕技术与办公体验上实现突破，天通卫星通信等本地化功能提升实用性，但其高定价与限量发售反映出折叠屏高端市场定位，开售即售罄与溢价现象也显示出市场对创新折叠形态产品的较强需求，为折叠屏手机技术迭代与生态拓展提供参考。</p>
-<h1 id="七、Car"><a href="#七、Car" class="headerlink" title="七、Car"></a>七、Car</h1><h1 id="通往能像人类一样思考和行动的自动驾驶汽车之路"><a href="#通往能像人类一样思考和行动的自动驾驶汽车之路" class="headerlink" title="通往能像人类一样思考和行动的自动驾驶汽车之路"></a>通往能像人类一样思考和行动的自动驾驶汽车之路</h1><p>📱<a href="https://www.autocar.co.uk/car-news/technology/road-self-driving-cars-think-and-behave-humans">The road to self-driving cars that think and behave like humans</a></p>
-<p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/image-10.41yjal7o3c.webp" alt="image.png"></p>
-<p><em>图片来源：Autocar</em></p>
-<p><strong>概要：</strong> 2025年12月23日，博世与大众集团软件部门Cariad（二者于2022年组建自动驾驶联盟）宣布合作开发具备“认知能力”的自动驾驶技术，目标打造能像人类驾驶员一样思考和行动的自动驾驶系统，其基于AI的软件栈正处于车队测试阶段，计划2026年年中实现量产，以提升L2、L3级自动驾驶的性能与安全性。</p>
-<p><strong>详情如下：</strong></p>
-<ul>
-<li>合作背景与目标：双方组建的自动驾驶联盟初衷是开发L2级（城市道路、高速公路、乡村道路双手脱离驾驶）与L3级（高速公路完全自主控制）自动驾驶系统，此次进一步聚焦“类人驾驶”，旨在让系统能像人类一样分析场景、推理判断、做出关键决策，同时完成精准定位、辨别行驶方向等基础任务。</li>
-<li>核心技术与方案：采用“基于AI的软件栈”，可处理感知、解读、决策、行动等所有核心认知任务；当前软件已为后续升级奠定基础，未来计划整合“视觉-语言-行动”方案，模仿人类逻辑思维与行动模式，以应对复杂交通场景（如识别潜在隐藏风险）。</li>
-<li>技术优势与迭代逻辑：通过持续输入海量数据，利用AI擅长数据处理的特性，提升L2、L3级自动驾驶系统的稳定性；软件架构设计注重安全性、可追溯性与可解释性，确保AI决策与行动可追责，避免“黑箱操作”。</li>
-<li>发展进度：该AI软件栈目前已在车队中开展测试，按计划将于2026年年中完成开发并投入量产。</li>
-</ul>
-<p><strong>重要性：</strong> 此次合作聚焦的“认知型”自动驾驶技术，突破了传统自动驾驶依赖规则化编程的局限，通过AI模拟人类驾驶的感知与决策逻辑，有望解决复杂交通场景下的长尾问题，推动L2、L3级自动驾驶向更安全、更贴近人类驾驶习惯的方向发展；同时，其对软件架构“可解释性”与“可追责性”的重视，也为行业在自动驾驶安全规范与技术标准制定上提供了参考，助力自动驾驶技术从“功能实现”向“安全落地”迈进。</p>
 ]]></content>
       <tags>
         <tag>小行周刊</tag>
