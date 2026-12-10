@@ -102,43 +102,71 @@
 </header>
 
         
-        <section id="arena" class="p-note" style="margin-bottom: 1.5rem;">
-  <a href="/word-arena/" style="text-decoration: none;">
-    <strong style="font-size: 1.2rem;">学习擂台 · 在线试玩</strong>
-    <br><span style="opacity: .75;">英语 / 数学双人擂台对战游戏，点此直接进入 →</span>
+        <style>
+.home-intro { margin: 0 0 1.8rem; }
+.home-intro .arena-card {
+  display: block; position: relative; overflow: hidden;
+  padding: 14px 18px 14px 20px; margin-bottom: 14px;
+  border: 1px solid #ccd3dd; border-left: 3px solid #1e3e5f; border-radius: 6px;
+  background: linear-gradient(135deg, rgba(30, 78, 130, .07), rgba(58, 123, 181, .02));
+  color: inherit; text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.home-intro .arena-card:hover,
+.home-intro .arena-card:focus-visible {
+  transform: translateY(-2px); text-decoration: none;
+  box-shadow: 0 6px 18px rgba(30, 62, 95, .12);
+  border-left-color: #3a7bb5;
+}
+.arena-kicker { display: block; margin-bottom: 3px; font-size: 11px; letter-spacing: .08em; color: #3a7bb5; }
+.arena-title { display: block; font-size: 1.15rem; font-weight: 700; color: #1e3e5f; }
+.arena-title .arrow { float: right; transition: transform .18s ease; }
+.arena-card:hover .arrow { transform: translateX(4px); }
+.arena-desc { display: block; margin-top: 4px; font-size: 13px; color: #5c6b7f; }
+.home-intro .intro-desc { margin: 0 0 12px; color: #2b3440; }
+.home-intro .intro-desc p { margin: 0; }
+.social-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.social-label { margin-right: 2px; font-size: 12px; color: #5c6b7f; }
+.social-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border: 1px solid #ccd3dd; border-radius: 999px;
+  color: #1e3e5f; font-size: 12px; text-decoration: none;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.social-chip:hover, .social-chip:focus-visible {
+  background: #1e3e5f; border-color: #1e3e5f; color: #fff; text-decoration: none;
+}
+.social-chip i { font-size: 13px; }
+</style>
+
+<section class="home-intro">
+  <a class="arena-card" href="/word-arena/">
+    <span class="arena-kicker">推荐试玩</span>
+    <span class="arena-title">学习擂台 · 在线试玩<span class="arrow">→</span></span>
+    <span class="arena-desc">英语 / 数学双人擂台对战游戏，点此直接进入</span>
   </a>
-</section>
-
-<section id="about" class="p-note">
   
-    <p>36号储藏室：科技资讯、AI 周刊、个人思考与折腾记录。Stay Hungry Stay Foolish.</p>
-
+    <div class="intro-desc"><p>36号储藏室：科技资讯、AI 周刊、个人思考与折腾记录。Stay Hungry Stay Foolish.</p>
+</div>
   
   
-    <p>
-      在这里找到我：
-      
+    <div class="social-row">
+      <span class="social-label">在这里找到我：</span>
       
       
         
         
-          <a class="icon u-url" target="_blank" rel="noopener me" href="https://github.com/picent" aria-label="github" title="github">
-            <i class="fa-brands fa-github"></i><!--
-      ---></a><!--
-    ---><!--
-    ---> 和 
-        
+        <a class="social-chip" target="_blank" rel="noopener" href="https://github.com/picent" aria-label="GitHub" title="GitHub">
+          <i class="fa-brands fa-github"></i><span>GitHub</span>
+        </a>
       
         
         
-          <a class="icon u-email" target="_blank" rel="noopener" href="mailto:564413491@qq.com" aria-label="mail" title="mail">
-            <i class="fa-solid fa-envelope"></i><!--
-      ---></a>
-        <!--
-    --->.
-        
+        <a class="social-chip" target="_blank" rel="noopener" href="mailto:564413491@qq.com" aria-label="邮箱" title="邮箱">
+          <i class="fa-solid fa-envelope"></i><span>邮箱</span>
+        </a>
       
-    </p>
+    </div>
   
 </section>
 
