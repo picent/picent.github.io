@@ -14,7 +14,7 @@
 <meta property="og:description" content="Git rerere：让重复的冲突解决一次就够了如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-06T14:50:00.000Z">
-<meta property="article:modified_time" content="2026-12-10T11:30:07.587Z">
+<meta property="article:modified_time" content="2026-12-10T11:42:35.201Z">
 <meta property="article:author" content="FL002">
 <meta property="article:tag" content="Git">
 <meta property="article:tag" content="冷知识">
@@ -59,7 +59,7 @@
     
 	<!-- mathjax -->
 	
-<meta name="generator" content="Hexo 6.3.0"></head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
 <body class="max-width mx-auto px3 ltr">
     
@@ -149,7 +149,7 @@
       
         <time datetime="2026-12-06T14:50:00.000Z" class="dt-published" itemprop="datePublished">2026-12-06</time>
         
-        (Updated: <time datetime="2026-12-10T11:30:07.587Z" class="dt-updated" itemprop="dateModified">2026-12-10</time>)
+        (Updated: <time datetime="2026-12-10T11:42:35.201Z" class="dt-updated" itemprop="dateModified">2026-12-10</time>)
         
       
     </div>
@@ -182,35 +182,28 @@
 <li>多个分支合并时总在同样几行打架。</li>
 </ul>
 <h2 id="打开方式"><a href="#打开方式" class="headerlink" title="打开方式"></a>打开方式</h2><p>全局开启一次即可：</p>
-<pre><code class="bash">git config --global rerere.enabled true
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git config --global rerere.enabled <span class="hljs-literal">true</span><br></code></pre></td></tr></table></figure>
+
 <p>如果只想在当前仓库开启：</p>
-<pre><code class="bash">git config --local rerere.enabled true
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git config --<span class="hljs-built_in">local</span> rerere.enabled <span class="hljs-literal">true</span><br></code></pre></td></tr></table></figure>
+
 <p>建议先<strong>不要</strong>打开自动暂存：</p>
-<pre><code class="bash">git config --global rerere.autoupdate false
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git config --global rerere.autoupdate <span class="hljs-literal">false</span><br></code></pre></td></tr></table></figure>
+
 <p>原因后面说。</p>
 <h2 id="实际工作流"><a href="#实际工作流" class="headerlink" title="实际工作流"></a>实际工作流</h2><p>第一次遇到冲突时，正常手动解决，然后：</p>
-<pre><code class="bash">git add path/to/file
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git add path/to/file<br></code></pre></td></tr></table></figure>
+
 <p>Git 会把冲突的“样子”和你的解法记到 <code>.git/rr-cache</code> 里。</p>
 <p>下次同样的冲突再次出现，你解决完别的文件后会发现那个文件已经被自动改成了上次的解法，但<strong>默认不会自动暂存</strong>，所以你仍然有机会看一眼：</p>
-<pre><code class="bash">git diff          # 确认自动套用的结果没问题
-git add path/to/file
-git rebase --continue
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git diff          <span class="hljs-comment"># 确认自动套用的结果没问题</span><br>git add path/to/file<br>git rebase --<span class="hljs-built_in">continue</span><br></code></pre></td></tr></table></figure>
+
 <p>如果你很信任记录，想连 <code>git add</code> 都省掉：</p>
-<pre><code class="bash">git config --global rerere.autoupdate true
-</code></pre>
+<figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git config --global rerere.autoupdate <span class="hljs-literal">true</span><br></code></pre></td></tr></table></figure>
+
 <p>但这意味着冲突解决结果会直接进暂存区，没给你复核的机会，所以建议只在稳定流程里开。</p>
-<h2 id="几个常用命令"><a href="#几个常用命令" class="headerlink" title="几个常用命令"></a>几个常用命令</h2><pre><code class="bash">git rerere status      # 当前有哪些冲突已被记录
-git rerere remaining   # 还有哪些冲突没解决
-git rerere diff        # 查看记录的冲突与解法
-git rerere forget &lt;路径&gt; # 忘掉某个文件的记录
-git rerere clear       # 清空所有记录
-git rerere gc          # 清理过期记录
-</code></pre>
+<h2 id="几个常用命令"><a href="#几个常用命令" class="headerlink" title="几个常用命令"></a>几个常用命令</h2><figure class="highlight bash"><table><tr><td class="code"><pre><code class="hljs bash">git rerere status      <span class="hljs-comment"># 当前有哪些冲突已被记录</span><br>git rerere remaining   <span class="hljs-comment"># 还有哪些冲突没解决</span><br>git rerere diff        <span class="hljs-comment"># 查看记录的冲突与解法</span><br>git rerere forget &lt;路径&gt; <span class="hljs-comment"># 忘掉某个文件的记录</span><br>git rerere clear       <span class="hljs-comment"># 清空所有记录</span><br>git rerere gc          <span class="hljs-comment"># 清理过期记录</span><br></code></pre></td></tr></table></figure>
+
 <p>如果某次自动套用的解法是错的，用 <code>git rerere forget &lt;路径&gt;</code> 清掉它，然后重新解决一遍。</p>
 <h2 id="两个要注意的点"><a href="#两个要注意的点" class="headerlink" title="两个要注意的点"></a>两个要注意的点</h2><ol>
 <li><strong>记录是本地的</strong>。<code>.git/rr-cache</code> 不会随 commit 推送，同事 clone 下来并不会继承你的解法。</li>
