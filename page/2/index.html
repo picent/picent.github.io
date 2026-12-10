@@ -106,23 +106,23 @@
 .home-intro { margin: 0 0 1.8rem; }
 .home-intro .arena-card {
   display: block; position: relative; overflow: hidden;
-  padding: 14px 18px 14px 20px; margin-bottom: 14px;
-  border: 1px solid #ccd3dd; border-left: 3px solid #1e3e5f; border-radius: 6px;
-  background: linear-gradient(135deg, rgba(30, 78, 130, .07), rgba(58, 123, 181, .02));
-  color: inherit; text-decoration: none;
-  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  padding: 16px 20px; margin-bottom: 14px;
+  border: 1px solid #163659; border-radius: 6px;
+  background: linear-gradient(135deg, #1e3e5f, #2a5a86);
+  color: #fff; text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
 }
 .home-intro .arena-card:hover,
 .home-intro .arena-card:focus-visible {
-  transform: translateY(-2px); text-decoration: none;
-  box-shadow: 0 6px 18px rgba(30, 62, 95, .12);
-  border-left-color: #3a7bb5;
+  transform: translateY(-2px); text-decoration: none; color: #fff;
+  background: linear-gradient(135deg, #244a72, #31699c);
+  box-shadow: 0 6px 18px rgba(30, 62, 95, .25);
 }
-.arena-kicker { display: block; margin-bottom: 3px; font-size: 11px; letter-spacing: .08em; color: #3a7bb5; }
-.arena-title { display: block; font-size: 1.15rem; font-weight: 700; color: #1e3e5f; }
-.arena-title .arrow { float: right; transition: transform .18s ease; }
+.arena-kicker { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: .08em; color: #8fc0e8; }
+.arena-title { display: block; font-size: 1.15rem; font-weight: 700; color: #fff; }
+.arena-title .arrow { float: right; color: #cfe2f2; transition: transform .18s ease; }
 .arena-card:hover .arrow { transform: translateX(4px); }
-.arena-desc { display: block; margin-top: 4px; font-size: 13px; color: #5c6b7f; }
+.arena-desc { display: block; margin-top: 5px; font-size: 13px; color: #d3e2f0; }
 .home-intro .intro-desc { margin: 0 0 12px; color: #2b3440; }
 .home-intro .intro-desc p { margin: 0; }
 .social-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
