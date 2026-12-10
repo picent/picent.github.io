@@ -572,7 +572,7 @@ body {
   }
 }
 .max-width {
-  max-width: 88rem;
+  max-width: 120rem;
 }
 @media (max-width: 480px) {
   .px3 {
