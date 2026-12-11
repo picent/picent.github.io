@@ -1476,7 +1476,7 @@ body {
 }
 .game-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   margin-top: 0.25rem;
 }
@@ -1554,33 +1554,30 @@ body {
   color: var(--color-accent-1);
   font-size: 11px;
 }
-.game-grid-featured {
-  grid-template-columns: 1fr;
+.game-card-placeholder {
+  border-style: dashed;
+  background: transparent;
+  pointer-events: none;
 }
-.game-grid-featured .game-card {
-  display: grid;
-  grid-template-columns: 340px minmax(0, 1fr);
-  align-items: stretch;
+.game-card-placeholder:hover,
+.game-card-placeholder:focus-visible {
+  transform: none;
+  border-color: var(--color-border);
+  box-shadow: none;
 }
-.game-grid-featured .game-cover {
-  height: 100%;
-  min-height: 210px;
+.game-card-placeholder .game-cover {
+  background: linear-gradient(135deg, rgba(30,62,95,0.18), rgba(42,90,134,0.12));
+  color: var(--color-accent-1);
 }
-.game-grid-featured .game-cover-title {
-  font-size: 2rem;
+.game-card-placeholder .game-cover-title {
+  font-size: 1.25rem;
+  text-shadow: none;
 }
-.game-grid-featured .game-body {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 1.4rem 1.6rem;
+.game-card-placeholder .game-body h3 {
+  color: var(--color-accent-1);
 }
-.game-grid-featured .game-body h3 {
-  font-size: 1.35rem;
-}
-.game-grid-featured .game-body p {
-  max-width: 42rem;
-  font-size: 0.95rem;
+.game-card-placeholder .game-body p {
+  margin-bottom: 0;
 }
 .project-list {
   padding: 0;
@@ -1614,8 +1611,8 @@ body {
   .side-card:first-child {
     grid-column: 1/-1;
   }
-  .game-grid-featured .game-card {
-    grid-template-columns: 280px minmax(0, 1fr);
+  .game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media screen and (max-width: 720px) {
@@ -1628,11 +1625,8 @@ body {
   .side-card:first-child {
     grid-column: auto;
   }
-  .game-grid-featured .game-card {
+  .game-grid {
     grid-template-columns: 1fr;
-  }
-  .game-grid-featured .game-cover {
-    min-height: 160px;
   }
   .home-category .post-list .post-item {
     display: block;

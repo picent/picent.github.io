@@ -20,6 +20,24 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/2022/11/18/my-first-post/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2023/11/16/shake-ad-abuse/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/2022/11/22/papercraft-notes/</loc>
     
     <lastmod>2026-12-11</lastmod>
@@ -47,15 +65,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/games/index.html</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/about/index.html</loc>
     
     <lastmod>2026-12-11</lastmod>
@@ -65,16 +74,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2022/11/18/my-first-post/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2023/11/16/shake-ad-abuse/</loc>
+    <loc>https://picent.github.io/games/index.html</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -84,6 +84,15 @@
   
   <url>
     <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/11/22/gaze-head-control-displays/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -102,15 +111,6 @@
   
   <url>
     <loc>https://picent.github.io/2026/12/09/robotics-open-source-stack/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2024/11/22/gaze-head-control-displays/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -200,7 +200,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
+    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -209,7 +209,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
+    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -259,6 +259,13 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/tags/%E6%80%9D%E8%80%83/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/tags/%E6%9C%BA%E5%99%A8%E4%BA%BA/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -281,13 +288,6 @@
   
   <url>
     <loc>https://picent.github.io/tags/%E7%94%B5%E5%AD%90%E5%AD%A6%E4%B9%A0/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/tags/%E6%80%9D%E8%80%83/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
