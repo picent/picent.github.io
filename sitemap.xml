@@ -47,15 +47,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/about/index.html</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/games/index.html</loc>
     
     <lastmod>2026-12-11</lastmod>
@@ -65,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
+    <loc>https://picent.github.io/about/index.html</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -84,6 +75,15 @@
   
   <url>
     <loc>https://picent.github.io/2023/11/16/shake-ad-abuse/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -146,51 +146,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/02/08/weekly-07/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/01/12/weekly-02/</loc>
     
     <lastmod>2026-12-11</lastmod>
@@ -219,6 +174,51 @@
   
   <url>
     <loc>https://picent.github.io/2026/02/02/weekly-05/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/02/08/weekly-07/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2026/03/02/weekly-08/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
@@ -308,6 +308,13 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/tags/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/tags/apple/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -316,13 +323,6 @@
   
   <url>
     <loc>https://picent.github.io/tags/%E4%B8%93%E5%88%A9/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/tags/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
