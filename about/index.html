@@ -14,7 +14,7 @@
 <meta property="og:description" content="你好，我是「36 号储藏室」的主人。 这里是我个人的角落，用来存放每周见闻、产品观察、折腾记录和一些零散的想法。平时我关注 Apple 生态、智能硬件与交互设计，也喜欢拆修电子鼓、做纸模，偶尔写点小游戏。 如果你也对上面的某一样东西感兴趣，欢迎在首页找到我聊聊。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2024-11-21T16:02:53.000Z">
-<meta property="article:modified_time" content="2026-12-11T11:49:26.527Z">
+<meta property="article:modified_time" content="2026-12-11T12:03:10.276Z">
 <meta property="article:author" content="FL002">
 <meta property="article:tag" content="36号储藏室">
 <meta property="article:tag" content="AI">
@@ -49,11 +49,24 @@
     <!-- Umami Analytics -->
 
 
+    <!-- theme: 在样式加载前确定主题，避免初始白屏闪烁 -->
+    <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('hexo-theme'); } catch (e) {}
+      var theme = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
     <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css?v=20261211a">
+    <link rel="stylesheet" href="/css/style.css?v=20261211b">
     <!-- persian styles -->
     
     <!-- rss -->
+    
+      
     
     
       <link rel="alternate" href="/atom.xml" title="36号储藏室" type="application/atom+xml" />
@@ -100,7 +113,12 @@
      --><li><a href="/about/">关于</a></li><!--
    --><!--
      --><li><a href="/search/">搜索</a></li><!--
-   -->
+   --><!--
+     --><li class="theme-toggle-item"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
+  <i class="fa-solid fa-moon theme-icon-moon" aria-hidden="true"></i>
+  <i class="fa-solid fa-sun theme-icon-sun" aria-hidden="true" style="display:none"></i>
+</button>
+</li>
     </ul>
   </div>
 </header>
@@ -210,7 +228,7 @@
 
 <!-- clipboard -->
 
-<script src="/js/main.js?v=20261210c"></script>
+<script src="/js/main.js?v=20261211a"></script>
 <!-- search -->
 
 <!-- Baidu Analytics -->

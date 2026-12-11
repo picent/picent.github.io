@@ -14,7 +14,7 @@
 <meta property="og:description" content="如果你经常 rebase、cherry-pick 或者合并长期分支，一定遇到过这种场景：同一个文件、同一段冲突，解决完一次，过两天在另一个分支上又原封不动地出现一遍。 Git 其实自带一个专门对付这种情况的功能：rerere，全称 reuse recorded resolution——重复使用已记录的解决方案。它默认关闭，所以很多人用了多年 Git 都不知道。 它解决什么问题rerere 不会帮你">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-06T14:50:00.000Z">
-<meta property="article:modified_time" content="2026-12-11T11:49:26.524Z">
+<meta property="article:modified_time" content="2026-12-11T12:03:10.270Z">
 <meta property="article:author" content="FL002">
 <meta property="article:tag" content="Git">
 <meta property="article:tag" content="冷知识">
@@ -46,8 +46,19 @@
     <!-- Umami Analytics -->
 
 
+    <!-- theme: 在样式加载前确定主题，避免初始白屏闪烁 -->
+    <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('hexo-theme'); } catch (e) {}
+      var theme = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
     <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css?v=20261211a">
+    <link rel="stylesheet" href="/css/style.css?v=20261211b">
     <!-- persian styles -->
     
     <!-- rss -->
@@ -101,6 +112,11 @@
         
         <li><a class="icon" aria-label="返回顶部" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
         <li><a class="icon" aria-label="分享文章" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
+        <li><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
+  <i class="fa-solid fa-moon theme-icon-moon" aria-hidden="true"></i>
+  <i class="fa-solid fa-sun theme-icon-sun" aria-hidden="true" style="display:none"></i>
+</button>
+</li>
       </ul>
       <span id="i-prev" class="info" style="display:none;">上一篇</span>
       <span id="i-next" class="info" style="display:none;">下一篇</span>
@@ -154,7 +170,7 @@
       
         <time datetime="2026-12-06T14:50:00.000Z" class="dt-published" itemprop="datePublished">2026-12-06</time>
         
-        (Updated: <time datetime="2026-12-11T11:49:26.524Z" class="dt-updated" itemprop="dateModified">2026-12-11</time>)
+        (Updated: <time datetime="2026-12-11T12:03:10.270Z" class="dt-updated" itemprop="dateModified">2026-12-11</time>)
         
       
     </div>
@@ -285,6 +301,11 @@
         
         <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> 分享</a>
         <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> 返回顶部</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
+  <i class="fa-solid fa-moon theme-icon-moon" aria-hidden="true"></i>
+  <i class="fa-solid fa-sun theme-icon-sun" aria-hidden="true" style="display:none"></i>
+</button>
+
     </div>
 
   </div>
@@ -401,7 +422,7 @@
   })
   </script>
 
-<script src="/js/main.js?v=20261210c"></script>
+<script src="/js/main.js?v=20261211a"></script>
 <!-- search -->
 
 <!-- Baidu Analytics -->

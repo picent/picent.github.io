@@ -111,3 +111,59 @@ $(document).ready(function() {
     }
   }
 });
+
+/**
+ * 深色 / 浅色主题切换
+ * - 主题在 head 内联脚本里已确定，这里负责按钮交互与图标同步
+ * - 用户选择写入 localStorage，优先级高于系统偏好
+ */
+(function () {
+  var root = document.documentElement;
+  var KEY = 'hexo-theme';
+
+  function currentTheme() {
+    return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+
+  function syncIcons() {
+    var dark = currentTheme() === 'dark';
+    document.querySelectorAll('#theme-toggle').forEach(function (btn) {
+      var moon = btn.querySelector('.theme-icon-moon');
+      var sun = btn.querySelector('.theme-icon-sun');
+      if (moon) moon.style.display = dark ? 'none' : '';
+      if (sun) sun.style.display = dark ? '' : 'none';
+    });
+  }
+
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (persist) {
+      try { localStorage.setItem(KEY, theme); } catch (e) {}
+    }
+    syncIcons();
+  }
+
+  // 同步图标到当前主题（按钮可能有多份：普通页 / 文章页桌面 / 文章页移动）
+  syncIcons();
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('#theme-toggle');
+    if (!btn) return;
+    e.preventDefault();
+    applyTheme(currentTheme() === 'dark' ? 'light' : 'dark', true);
+  });
+
+  // 用户未手动选择过时，跟随系统主题变化
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    var onChange = function (ev) {
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (err) {}
+      if (saved !== 'light' && saved !== 'dark') {
+        applyTheme(ev.matches ? 'dark' : 'light', false);
+      }
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  }
+})();

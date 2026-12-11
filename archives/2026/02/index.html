@@ -47,8 +47,19 @@
     <!-- Umami Analytics -->
 
 
+    <!-- theme: 在样式加载前确定主题，避免初始白屏闪烁 -->
+    <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('hexo-theme'); } catch (e) {}
+      var theme = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
     <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css?v=20261211a">
+    <link rel="stylesheet" href="/css/style.css?v=20261211b">
     <!-- persian styles -->
     
     <!-- rss -->
@@ -98,7 +109,12 @@
      --><li><a href="/about/">关于</a></li><!--
    --><!--
      --><li><a href="/search/">搜索</a></li><!--
-   -->
+   --><!--
+     --><li class="theme-toggle-item"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
+  <i class="fa-solid fa-moon theme-icon-moon" aria-hidden="true"></i>
+  <i class="fa-solid fa-sun theme-icon-sun" aria-hidden="true" style="display:none"></i>
+</button>
+</li>
     </ul>
   </div>
 </header>
@@ -267,7 +283,7 @@
 
 <!-- clipboard -->
 
-<script src="/js/main.js?v=20261210c"></script>
+<script src="/js/main.js?v=20261211a"></script>
 <!-- search -->
 
 <!-- Baidu Analytics -->
