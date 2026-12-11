@@ -1128,7 +1128,11 @@ body {
   gap: 0.5rem;
 }
 .home-shell a {
-  background: none;
+  background-image: none;
+}
+.home-shell a:hover,
+.home-shell a:focus-visible {
+  background-image: none;
 }
 .home-shell .social-label {
   margin-right: 2px;
