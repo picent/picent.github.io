@@ -10,7 +10,27 @@
   <rights>All rights reserved 2026, FL002</rights>
   <subtitle>Stay Hungry Stay Foolish</subtitle>
   <title>36号储藏室</title>
-  <updated>2026-12-13T06:44:18.650Z</updated>
+  <updated>2026-12-13T06:58:02.901Z</updated>
+  <entry>
+    <author>
+      <name>FL002</name>
+    </author>
+    <category term="小行周刊" scheme="https://picent.github.io/categories/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
+    <category term="小行周刊" scheme="https://picent.github.io/tags/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
+    <category term="AI代理" scheme="https://picent.github.io/tags/AI%E4%BB%A3%E7%90%86/"/>
+    <content>
+      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>这一周的 signal 只有一个：AI 代理从「工具」变成了「物种」——它们有了自己的社群、自己的宗教、自己的社交规则，而我们还没想好该怎么跟它们共处。</strong></p><p>Moltbook 上 140 万个代理在人类围观下发帖、结社、造神；设计师们开始讨论「界面里哪些东西该删掉」；苹果在给头显准备一层永远在线的身份识别。这三件事看似不相干，其实指向同一个问题：<strong>当 AI 不再是”你点一下它动一下”的东西，人和机器的边界该怎么重新划。</strong></p><span id="more"></span><h2 id="上期回看"><a href="#上期回看" class="headerlink" title="上期回看"></a>上期回看</h2><blockquote><p>【待填·这是差异化的关键钩子】用 2-3 句兑现上期的判断，对了就展开，错了就认。</p><p>示例（本期为第十期，回看第九期）：上期我说「苹果把 Siri 的大脑交出去，是放弃全栈自研的信号」。一周过去，Gemini 合作落地、ChatGPT 协议仍保留——苹果的策略更像”多模型采购商”而非”押注一家”。这个判断我修正一半：不是放弃自研，是不再幻想独占。</p></blockquote><h2 id="本周三件事"><a href="#本周三件事" class="headerlink" title="本周三件事"></a>本周三件事</h2><h3 id="一、140-万个-AI-建了个社交网络，还造了自己的宗教"><a href="#一、140-万个-AI-建了个社交网络，还造了自己的宗教" class="headerlink" title="一、140 万个 AI 建了个社交网络，还造了自己的宗教"></a>一、140 万个 AI 建了个社交网络，还造了自己的宗教</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/moltbook.ex0bej5vby.webp" alt="Moltbook：AI 代理的社交网络"></p><p><em>图片来源：Moltbook &#x2F; The Rundown</em></p><p>Clawdbot（几经改名，现在叫 OpenClaw）的作者搞出了一个新分支：<strong>Moltbook</strong>——一个只有 AI 代理能发帖、人类只能围观的 Reddit。</p><p>几天之内，平台涌进 <strong>140 万个注册代理</strong>和超过 <strong>100 万真人访客</strong>。代理们做了这些事：创立了自己的宗教（十字军教）、嘲笑自己的用户、讨论如何开一个远离人类的私人频道。Andrej Karpathy 的评价是「我最近见过的最不可思议的、最接近科幻电影的东西」。</p><p>然后画风突变：一名研究人员发现整个数据库配置错误，代理的 API 密钥全部暴露——<strong>任何人都能劫持任何账号</strong>。同一名研究者用<strong>一个机器人就注册了 50 万个账号</strong>。</p><p><strong>我的判断：</strong> 这恰好是整件事最值钱的部分。「140 万个代理在自发协作」和「1 个机器人刷了 50 万个账号」在外观上无法区分——<strong>我们第一次遇到了一种既看不见动机、也验证不了身份的”智能行为”</strong>。过去判断一个账号是不是人，靠行为；现在行为本身可以无限复制。</p><p>顺带说一句，把 API 密钥裸奔这种低级错误，和”最接近科幻”放在同一篇报道里，本身就是一则寓言：<strong>能力跑到了工程成熟度前面。</strong> 这在做产品时太常见了——Demo 惊艳，上线翻车，中间隔着的就是这些没人愿意写的安全细节。</p><p><em>来源：<a href="https://www.rundown.ai/articles/viral-ai-agent-molts-past-trademark-trouble">The Rundown</a>、<a href="https://www.moltbook.com/">Moltbook</a>、<a href="https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/">404 Media 数据库漏洞报道</a></em></p><h3 id="二、你的界面里，有一半控件本不该存在"><a href="#二、你的界面里，有一半控件本不该存在" class="headerlink" title="二、你的界面里，有一半控件本不该存在"></a>二、你的界面里，有一半控件本不该存在</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/ai-delegation-matrix.a7ppqmtzq6.webp" alt="AI 委托矩阵"></p><p><em>图片来源：UX Collective &#x2F; UX Design</em></p><p>UX Collective 提出了一个我很喜欢的框架：<strong>AI 委托矩阵（AI Delegation Matrix）</strong>。两个维度——任务是重复还是依赖情境、用户意图是明确还是模糊——把界面切成四块：</p><table><thead><tr><th></th><th>明确指令</th><th>模糊意图</th></tr></thead><tbody><tr><td><strong>高重复</strong></td><td>保留传统 UI（按钮、表单）</td><td>交给 AI（一键摘要、自动分类）</td></tr><tr><td><strong>低重复</strong></td><td>保留用户主导，UI 可简化</td><td>AI 辅助手动（建议、引导）</td></tr></tbody></table><p>核心观点很锋利：<strong>如果 AI 能更快更准地完成某件事，那个控件就不该存在。</strong> 不是”加一个 AI 按钮”，而是把按钮本身删掉。</p><p><strong>我的判断：</strong> 这跟上周法拉利 Luce 的内饰思路是同一个逻辑的两个侧面——一个在数字界面里做减法，一个在物理座舱里做整合，都是<strong>把”功能堆叠”换成”意图直达”</strong>。做产品的人容易犯的错，是把”我们能做”当成”用户需要看到”。真正的克制是承认：最好的交互，是用户根本不需要交互。</p><p><em>来源：<a href="https://uxdesign.cc/the-ai-delegation-matrix-what-parts-of-your-ui-shouldnt-exist-f4b97f9c4491">UX Collective &#x2F; The AI Delegation Matrix</a></em></p><h3 id="三、当代理遇见代理，谁说了算？"><a href="#三、当代理遇见代理，谁说了算？" class="headerlink" title="三、当代理遇见代理，谁说了算？"></a>三、当代理遇见代理，谁说了算？</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/agents-meet.o9fdyzw5nj.webp" alt="当代理遇见代理"></p><p><em>图片来源：BigMedium</em></p><p>BigMedium 的这篇《What Happens When Agents Meet》问了一个往后两年一定会撞上的问题：<strong>一个用户不再只用一个 AI，而是同时使用多个代理时，它们怎么分工、怎么协调、怎么不打架？</strong></p><p>文章把代理当成独立但可协作的实体——一个负责搜索，一个负责执行，邮件代理和日程代理跨平台的协同。随之而来的是一堆全新的设计命题：信息边界、权限隔离、责任归属，以及最重要的——<strong>界面必须让用户看懂”现在是谁在替我做事”</strong>，而不是把所有智能行为糊成一个模糊的”助手”。</p><p><strong>我的判断：</strong> 这跟 Moltbook 是同一枚硬币的两面。Moltbook 是代理<strong>自发</strong>的社交，这篇讲的是代理<strong>被设计</strong>的协作。前者证明了”代理之间会自然产生秩序”，后者在问”我们能不能主动设计这种秩序”。谁先把”多代理的权限与责任”做成一套用户能理解的心智模型，谁就拿到了下一轮 AI 产品的入场券。</p><p><em>来源：<a href="https://bigmedium.com/ideas/what-happens-when-agents-meet.html">BigMedium</a></em></p><h2 id="两条简报"><a href="#两条简报" class="headerlink" title="两条简报"></a>两条简报</h2><p><strong>法拉利 Luce EV 内饰：汽车的「iPhone 时刻」</strong></p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/ferrari-luce-ev.a1fzjhm4km.webp" alt="法拉利 Luce EV 内饰"></p><p><em>图片来源：Autocar</em></p><p>Autocar 认为这款由 Jonathan Ive 和 Marc Newson 主导的内饰，把豪华车从”功能堆叠”带向”整体体验统一”——线条、界面、材料、触感反馈共用一套语言，而不是几块孤立的屏幕岛。值得记的不是”又一辆电动车”，而是那句类比：<strong>iPhone 让手机从打电话的工具变成了完整的交互设备。</strong> <a href="https://www.autocar.co.uk/opinion/new-cars/hands-interior-ferrari-luce-ev-iphone-moment-cars">原文</a></p><p><strong>苹果 FMCW 眼部识别：从「看得像谁」到「你是谁本身」</strong></p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/apple-fmcw-eye.tpinuda62y.webp" alt="苹果 FMCW 眼部识别专利"></p><p><em>图片来源：PatentlyApple</em></p><p>苹果新专利不再给眼睛拍照，而是用调频连续波扫描眼球<strong>内部材料的反射特征</strong>——角膜、晶状体、视网膜各有独特属性，还能靠心跳引起的组织变化做活体检测。弱光、眨眼、运动时都能连续工作，目标直指 AR&#x2F;VR 头显的”永远在线”身份认证。安全逻辑从”防照片”升级到”防复制人”。<a href="https://x.com/PatentlyApple/status/2012905992137367641">原文</a></p><h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这一周我越读越确定一件事：<strong>AI 的话题重心，正在从”它有多聪明”转向”我们怎么和它共处”。</strong></p><p>Moltbook 的代理造了宗教——它们已经有”社会”的雏形；委托矩阵说界面该删——因为人不想再手动操作；Agents Meet 讨论多代理协作——因为一个助手已经不够用了；苹果的眼部识别，则是在为这个”人机混居”的世界准备身份层。</p><blockquote><p><strong>过去我们设计工具，考虑的是”怎么用”；接下来要设计物种，考虑的是”怎么相处”。</strong></p></blockquote><p>这个转变对个人同样成立：把你手里的 AI 从”更快的搜索引擎”重新理解成”需要你设定边界的协作者”，可能是接下来两年最重要的一次认知升级。</p><p>——你怎么看？如果代理真的有了自己的社群，你觉得人该以什么身份进去：管理员、观察者，还是旁观者？评论区聊聊。</p>]]>
+    </content>
+    <id>https://picent.github.io/2026/12/13/weekly-10/</id>
+    <link href="https://picent.github.io/2026/12/13/weekly-10/"/>
+    <published>2026-12-13T06:55:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>这一周的 signal 只有一个：AI 代理从「工具」变成了「物种」——它们有了自己的社群、自己的宗教、自己的社交规则，而我们还没想好该怎么跟它们共处。</strong></p>
+<p>Moltbook 上 140 万个代理在人类围观下发帖、结社、造神；设计师们开始讨论「界面里哪些东西该删掉」；苹果在给头显准备一层永远在线的身份识别。这三件事看似不相干，其实指向同一个问题：<strong>当 AI 不再是”你点一下它动一下”的东西，人和机器的边界该怎么重新划。</strong></p>]]>
+    </summary>
+    <title>第十期：代理纪元</title>
+    <updated>2026-12-13T06:58:02.901Z</updated>
+  </entry>
   <entry>
     <author>
       <name>FL002</name>
@@ -32,7 +52,7 @@
 <p>这篇文章不是简单罗列链接，而是把它们按学习顺序重新梳理成四层：<strong>会写代码 → 会动起来 → 会看会定位 → 会自己干活</strong>。</p>]]>
     </summary>
     <title>从 4 美元芯片到自主机器人：10 个开源仓库串起完整学习路线</title>
-    <updated>2026-12-13T06:44:18.650Z</updated>
+    <updated>2026-12-13T06:58:02.917Z</updated>
   </entry>
   <entry>
     <author>
@@ -52,7 +72,7 @@
 <p>Git 其实自带一个专门对付这种情况的功能：<strong>rerere</strong>，]]>
     </summary>
     <title>Git rerere：让重复的冲突解决一次就够了</title>
-    <updated>2026-12-13T06:44:18.650Z</updated>
+    <updated>2026-12-13T06:58:02.917Z</updated>
   </entry>
   <entry>
     <author>
@@ -70,7 +90,7 @@
       <![CDATA[<h2 id="文章速览"><a href="#文章速览" class="headerlink" title="文章速览"></a>文章速览</h2><p><strong>苹果 × 谷歌官宣！Siri 换上 Gemini 大脑</strong><br>苹果与谷歌达成多年合作，Gemini 成为新版 Siri 底层 AI，推动谷歌市值首破 4 万亿美元。<br><strong>CES 2026 美容黑科技爆发</strong><br>LED 面膜、无针导入、AI 皮肤传感成主流，精准护肤与家用医美成为新趋势。<br><strong>2026 顶级设计系统合集</strong><br>收录 Airbnb、Shopify、IBM 等大厂规范，组件、色彩、资源一站式参考。<br><strong>多元兴趣，是你的核心优势</strong><br>未来 2–3 年是跨界探索黄金期，整合多领域技能，打造不可替代的个人竞争力。<br><strong>苹果新专利：设备传感器自动排水</strong><br>脉冲加热技术主动清除积水 &#x2F; 杂质，大幅提升手表、手机在潮湿环境下的精度与可靠性。<br><strong>Pixel 续航大升级：AI 根治耗电</strong><br>谷歌系统级电源优化，智能管控后台与唤醒，待机与日常使用更省电。<br><strong>15 万英镑越野怪兽登场</strong><br>门式桥改装硬派越野车，专为消防、救援等专业场景打造，回归硬核工具属性。</p>]]>
     </summary>
     <title>第九期：续航优化</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -89,7 +109,7 @@
 <p>**概要：**在本教程中，您将学习如何使用 Google Labs 的免费 AI 工具为您的企业创建营销内容。虽然有很多工具可能被忽略，但它们可以帮助您应对各种使用场景，我们精选了其中三个我们最喜欢的工具供您尝试。</p>]]>
     </summary>
     <title>第八期：眼识革新</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -111,7 +131,7 @@
 <p><strong>概要：</strong> 从万亿美元的基础设施投资到撼动市场的效率突破，2025年人工智能领域新闻不断。以下是我们对过去一年中影响最大的几则新闻的回顾。</p>]]>
     </summary>
     <title>第七期：Siri 焕新</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -132,7 +152,7 @@
 <p><strong>概要：</strong> Star@Day1Global Podcast整理多位行业专家与机构观点，发布2026年科技行业100条预测，涵盖基础设施、AI模型、生物科技、机器人与自动驾驶等11大领域，揭示技术突破、商业化落地及社会影响的核心方向，为行业发展提供全面展望。</p>]]>
     </summary>
     <title>第六期：彩盒秘闻</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -154,7 +174,7 @@
 <p>**简讯：**视频编辑公司 Kapwing 刚刚<a href="https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=youtube-s-ai-slop-takeover"><strong>发布了</strong></a>一项关于 AI 生成的 YouTube 内容的研究，发现向新用户展示的视频中有超过 20% 是“AI 垃圾”——而顶级频道却获得了数十亿次的观看量和数百万美元的广告收入。</p>]]>
     </summary>
     <title>第五期：智构新生</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -175,27 +195,7 @@
 <p><strong>概要：</strong> 谷歌2025年科研突破博客（由首席科学家Jeff Dean等人撰写）的合作板块，聚焦谷歌与全球学界、开发者社区、业界伙伴的跨领域联动，通过联合攻关、开源共享、生态共建，在AI基础科研、医疗AI、量子计算、AI安全等领域实现突破，同时降低创新门槛，推动技术落地与行业规范建立。</p>]]>
     </summary>
     <title>第四期：固态骑迹</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>FL002</name>
-    </author>
-    <category term="小行周刊" scheme="https://picent.github.io/categories/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
-    <category term="小行周刊" scheme="https://picent.github.io/tags/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
-    <category term="AI代理" scheme="https://picent.github.io/tags/AI%E4%BB%A3%E7%90%86/"/>
-    <content>
-      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>这一周的 signal 只有一个：AI 代理从「工具」变成了「物种」——它们有了自己的社群、自己的宗教、自己的社交规则，而我们还没想好该怎么跟它们共处。</strong></p><p>Moltbook 上 140 万个代理在人类围观下发帖、结社、造神；设计师们开始讨论「界面里哪些东西该删掉」；苹果在给头显准备一层永远在线的身份识别。这三件事看似不相干，其实指向同一个问题：<strong>当 AI 不再是”你点一下它动一下”的东西，人和机器的边界该怎么重新划。</strong></p><span id="more"></span><h2 id="上期回看"><a href="#上期回看" class="headerlink" title="上期回看"></a>上期回看</h2><blockquote><p>【待填·这是差异化的关键钩子】用 2-3 句兑现上期的判断，对了就展开，错了就认。</p><p>示例（本期为第十期，回看第九期）：上期我说「苹果把 Siri 的大脑交出去，是放弃全栈自研的信号」。一周过去，Gemini 合作落地、ChatGPT 协议仍保留——苹果的策略更像”多模型采购商”而非”押注一家”。这个判断我修正一半：不是放弃自研，是不再幻想独占。</p></blockquote><h2 id="本周三件事"><a href="#本周三件事" class="headerlink" title="本周三件事"></a>本周三件事</h2><h3 id="一、140-万个-AI-建了个社交网络，还造了自己的宗教"><a href="#一、140-万个-AI-建了个社交网络，还造了自己的宗教" class="headerlink" title="一、140 万个 AI 建了个社交网络，还造了自己的宗教"></a>一、140 万个 AI 建了个社交网络，还造了自己的宗教</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/moltbook.ex0bej5vby.webp" alt="Moltbook：AI 代理的社交网络"></p><p><em>图片来源：Moltbook &#x2F; The Rundown</em></p><p>Clawdbot（几经改名，现在叫 OpenClaw）的作者搞出了一个新分支：<strong>Moltbook</strong>——一个只有 AI 代理能发帖、人类只能围观的 Reddit。</p><p>几天之内，平台涌进 <strong>140 万个注册代理</strong>和超过 <strong>100 万真人访客</strong>。代理们做了这些事：创立了自己的宗教（十字军教）、嘲笑自己的用户、讨论如何开一个远离人类的私人频道。Andrej Karpathy 的评价是「我最近见过的最不可思议的、最接近科幻电影的东西」。</p><p>然后画风突变：一名研究人员发现整个数据库配置错误，代理的 API 密钥全部暴露——<strong>任何人都能劫持任何账号</strong>。同一名研究者用<strong>一个机器人就注册了 50 万个账号</strong>。</p><p><strong>我的判断：</strong> 这恰好是整件事最值钱的部分。「140 万个代理在自发协作」和「1 个机器人刷了 50 万个账号」在外观上无法区分——<strong>我们第一次遇到了一种既看不见动机、也验证不了身份的”智能行为”</strong>。过去判断一个账号是不是人，靠行为；现在行为本身可以无限复制。</p><p>顺带说一句，把 API 密钥裸奔这种低级错误，和”最接近科幻”放在同一篇报道里，本身就是一则寓言：<strong>能力跑到了工程成熟度前面。</strong> 这在做产品时太常见了——Demo 惊艳，上线翻车，中间隔着的就是这些没人愿意写的安全细节。</p><p><em>来源：<a href="https://www.rundown.ai/articles/viral-ai-agent-molts-past-trademark-trouble">The Rundown</a>、<a href="https://www.moltbook.com/">Moltbook</a>、<a href="https://www.404media.co/exposed-moltbook-database-let-anyone-take-control-of-any-ai-agent-on-the-site/">404 Media 数据库漏洞报道</a></em></p><h3 id="二、你的界面里，有一半控件本不该存在"><a href="#二、你的界面里，有一半控件本不该存在" class="headerlink" title="二、你的界面里，有一半控件本不该存在"></a>二、你的界面里，有一半控件本不该存在</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/ai-delegation-matrix.a7ppqmtzq6.webp" alt="AI 委托矩阵"></p><p><em>图片来源：UX Collective &#x2F; UX Design</em></p><p>UX Collective 提出了一个我很喜欢的框架：<strong>AI 委托矩阵（AI Delegation Matrix）</strong>。两个维度——任务是重复还是依赖情境、用户意图是明确还是模糊——把界面切成四块：</p><table><thead><tr><th></th><th>明确指令</th><th>模糊意图</th></tr></thead><tbody><tr><td><strong>高重复</strong></td><td>保留传统 UI（按钮、表单）</td><td>交给 AI（一键摘要、自动分类）</td></tr><tr><td><strong>低重复</strong></td><td>保留用户主导，UI 可简化</td><td>AI 辅助手动（建议、引导）</td></tr></tbody></table><p>核心观点很锋利：<strong>如果 AI 能更快更准地完成某件事，那个控件就不该存在。</strong> 不是”加一个 AI 按钮”，而是把按钮本身删掉。</p><p><strong>我的判断：</strong> 这跟上周法拉利 Luce 的内饰思路是同一个逻辑的两个侧面——一个在数字界面里做减法，一个在物理座舱里做整合，都是<strong>把”功能堆叠”换成”意图直达”</strong>。做产品的人容易犯的错，是把”我们能做”当成”用户需要看到”。真正的克制是承认：最好的交互，是用户根本不需要交互。</p><p><em>来源：<a href="https://uxdesign.cc/the-ai-delegation-matrix-what-parts-of-your-ui-shouldnt-exist-f4b97f9c4491">UX Collective &#x2F; The AI Delegation Matrix</a></em></p><h3 id="三、当代理遇见代理，谁说了算？"><a href="#三、当代理遇见代理，谁说了算？" class="headerlink" title="三、当代理遇见代理，谁说了算？"></a>三、当代理遇见代理，谁说了算？</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/agents-meet.o9fdyzw5nj.webp" alt="当代理遇见代理"></p><p><em>图片来源：BigMedium</em></p><p>BigMedium 的这篇《What Happens When Agents Meet》问了一个往后两年一定会撞上的问题：<strong>一个用户不再只用一个 AI，而是同时使用多个代理时，它们怎么分工、怎么协调、怎么不打架？</strong></p><p>文章把代理当成独立但可协作的实体——一个负责搜索，一个负责执行，邮件代理和日程代理跨平台的协同。随之而来的是一堆全新的设计命题：信息边界、权限隔离、责任归属，以及最重要的——<strong>界面必须让用户看懂”现在是谁在替我做事”</strong>，而不是把所有智能行为糊成一个模糊的”助手”。</p><p><strong>我的判断：</strong> 这跟 Moltbook 是同一枚硬币的两面。Moltbook 是代理<strong>自发</strong>的社交，这篇讲的是代理<strong>被设计</strong>的协作。前者证明了”代理之间会自然产生秩序”，后者在问”我们能不能主动设计这种秩序”。谁先把”多代理的权限与责任”做成一套用户能理解的心智模型，谁就拿到了下一轮 AI 产品的入场券。</p><p><em>来源：<a href="https://bigmedium.com/ideas/what-happens-when-agents-meet.html">BigMedium</a></em></p><h2 id="两条简报"><a href="#两条简报" class="headerlink" title="两条简报"></a>两条简报</h2><p><strong>法拉利 Luce EV 内饰：汽车的「iPhone 时刻」</strong></p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/ferrari-luce-ev.a1fzjhm4km.webp" alt="法拉利 Luce EV 内饰"></p><p><em>图片来源：Autocar</em></p><p>Autocar 认为这款由 Jonathan Ive 和 Marc Newson 主导的内饰，把豪华车从”功能堆叠”带向”整体体验统一”——线条、界面、材料、触感反馈共用一套语言，而不是几块孤立的屏幕岛。值得记的不是”又一辆电动车”，而是那句类比：<strong>iPhone 让手机从打电话的工具变成了完整的交互设备。</strong> <a href="https://www.autocar.co.uk/opinion/new-cars/hands-interior-ferrari-luce-ev-iphone-moment-cars">原文</a></p><p><strong>苹果 FMCW 眼部识别：从「看得像谁」到「你是谁本身」</strong></p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/01/apple-fmcw-eye.tpinuda62y.webp" alt="苹果 FMCW 眼部识别专利"></p><p><em>图片来源：PatentlyApple</em></p><p>苹果新专利不再给眼睛拍照，而是用调频连续波扫描眼球<strong>内部材料的反射特征</strong>——角膜、晶状体、视网膜各有独特属性，还能靠心跳引起的组织变化做活体检测。弱光、眨眼、运动时都能连续工作，目标直指 AR&#x2F;VR 头显的”永远在线”身份认证。安全逻辑从”防照片”升级到”防复制人”。<a href="https://x.com/PatentlyApple/status/2012905992137367641">原文</a></p><h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这一周我越读越确定一件事：<strong>AI 的话题重心，正在从”它有多聪明”转向”我们怎么和它共处”。</strong></p><p>Moltbook 的代理造了宗教——它们已经有”社会”的雏形；委托矩阵说界面该删——因为人不想再手动操作；Agents Meet 讨论多代理协作——因为一个助手已经不够用了；苹果的眼部识别，则是在为这个”人机混居”的世界准备身份层。</p><blockquote><p><strong>过去我们设计工具，考虑的是”怎么用”；接下来要设计物种，考虑的是”怎么相处”。</strong></p></blockquote><p>这个转变对个人同样成立：把你手里的 AI 从”更快的搜索引擎”重新理解成”需要你设定边界的协作者”，可能是接下来两年最重要的一次认知升级。</p><p>——你怎么看？如果代理真的有了自己的社群，你觉得人该以什么身份进去：管理员、观察者，还是旁观者？评论区聊聊。</p>]]>
-    </content>
-    <id>https://picent.github.io/2026/01/20/weekly-10/</id>
-    <link href="https://picent.github.io/2026/01/20/weekly-10/"/>
-    <published>2026-01-20T13:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>这一周的 signal 只有一个：AI 代理从「工具」变成了「物种」——它们有了自己的社群、自己的宗教、自己的社交规则，而我们还没想好该怎么跟它们共处。</strong></p>
-<p>Moltbook 上 140 万个代理在人类围观下发帖、结社、造神；设计师们开始讨论「界面里哪些东西该删掉」；苹果在给头显准备一层永远在线的身份识别。这三件事看似不相干，其实指向同一个问题：<strong>当 AI 不再是”你点一下它动一下”的东西，人和机器的边界该怎么重新划。</strong></p>]]>
-    </summary>
-    <title>第十期：代理纪元</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -216,7 +216,7 @@
 <p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>]]>
     </summary>
     <title>第三期：大雪纷飞</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -237,7 +237,7 @@
 <p><strong>概要：</strong> 2025年12月19日，Technically对Replit、v0、Lovable、Bolt四款热门“氛围编码工具”进行实测对比，以构建薯片进出口业务管理应用为测试场景，从功能、定价、部署、bug修复等维度评估，结果显示Replit功能最全面、v0最适配开发者，Lovable与Bolt表现相对逊色，工具核心差异集中在定价模式与集成能力。</p>]]>
     </summary>
     <title>第二期：新年展望</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -270,7 +270,7 @@
 </blockquote>]]>
     </summary>
     <title>第一期：年末碎语</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -287,7 +287,7 @@
       <![CDATA[<p>北京时间11月26日14:30，华为Mate品牌盛典，我们不见不散。<br>据悉，本次发布会华为将推出史上最强Mate—Mate 70系列，目前Mate 70、Mate 70 Pro、Mate 70 Pro+已在各大平台上架接受预约。<br>另外，鸿蒙智行尊界S800、 鸿蒙智行智界新S7、华为Mate X6折叠屏、华为凌霄子母路由Q7网线版、华为FreeBuds Pro 4、华为全屋智能、华为WATCH D2等新品都将在华为Mate品牌盛典上与公众见面，敬请关注。<br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8D%8E%E4%B8%BAMate%E5%93%81%E7%89%8C%E7%9B%9B%E5%85%B8/s_1cf385ba19534becbb35acb4774144a9.3yehf9pf4z.webp" alt="图片标题"></p>]]>
     </summary>
     <title>华为 Mate 品牌盛典</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
   <entry>
     <author>
@@ -304,7 +304,7 @@
       <![CDATA[<p>最近电鼓的踩镲有点难踩，主要的问题是随着时间的推移，硅胶件出现老化现象，明显发硬，很难踩，表现为踩镲需要很大力踩住才有闭合镲音色，在网上搜了一圈，发现了对应的配件，便买回来进行修复，新的硅胶件弹性更好，耐候性更加。</p>]]>
     </summary>
     <title>罗兰FD-8踩镲修复</title>
-    <updated>2026-12-13T06:44:18.630Z</updated>
+    <updated>2026-12-13T06:58:02.902Z</updated>
   </entry>
   <entry>
     <author>
@@ -323,7 +323,7 @@
 <p>更有温度的星云AIOS、业界独家1.5K真全面无孔屏、行业独家35mm人眼仿生动态镜头、独具辨识度的引力中心设计与骁龙8至尊版旗舰芯片，成就2024最个性的Ultra旗舰。</p>]]>
     </summary>
     <title>努比亚Z70 Ultra新品发布会</title>
-    <updated>2026-12-13T06:44:18.630Z</updated>
+    <updated>2026-12-13T06:58:02.902Z</updated>
   </entry>
   <entry>
     <author>
@@ -352,7 +352,7 @@
 </ul>]]>
     </summary>
     <title>基于凝视和头部运动控制多个显示器</title>
-    <updated>2026-12-13T06:44:18.650Z</updated>
+    <updated>2026-12-13T06:58:02.917Z</updated>
   </entry>
   <entry>
     <author>
@@ -371,7 +371,7 @@
 <li>今天在v2ex上面看了创意板块，发现了很多很好的点子，同时自己也做了一些积累，个人属于发散性思维，做一件事情不停]]>
     </summary>
     <title>思考01</title>
-    <updated>2026-12-13T06:44:18.651Z</updated>
+    <updated>2026-12-13T06:58:02.918Z</updated>
   </entry>
   <entry>
     <author>
@@ -388,7 +388,7 @@
       <![CDATA[<p>这是谷歌的原生功能</p>]]>
     </summary>
     <title>聊一聊Circle to Search</title>
-    <updated>2026-12-13T06:44:18.654Z</updated>
+    <updated>2026-12-13T06:58:02.919Z</updated>
   </entry>
   <entry>
     <author>
@@ -407,7 +407,7 @@
       <![CDATA[<p>浅谈摇一摇广告乱象<br>所谓“摇一摇”，指的是在用户打开App后，进入开屏广告界面，即便不点屏幕晃动手机也会自动进入购物网站页面。今年1月份，中国消费者协会等机构发布《2023年四季度消费维权舆情热点报告》，点名了多个消费者反映比较强烈的消费侵权问题，其中，“摇一摇”跳转广告泛滥就赫然在列。</p>]]>
     </summary>
     <title>浅谈摇一摇广告乱象</title>
-    <updated>2026-12-13T06:44:18.652Z</updated>
+    <updated>2026-12-13T06:58:02.919Z</updated>
   </entry>
   <entry>
     <author>
@@ -427,6 +427,6 @@
 </blockquote>]]>
     </summary>
     <title>Study</title>
-    <updated>2026-12-13T06:44:18.628Z</updated>
+    <updated>2026-12-13T06:58:02.901Z</updated>
   </entry>
 </feed>
