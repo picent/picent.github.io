@@ -2,6 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://picent.github.io/2022/11/22/papercraft-notes/</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/05/11/circle-to-search/</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/categories/index.html</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/about/index.html</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/games/index.html</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/search/index.html</loc>
     
     <lastmod>2026-12-13</lastmod>
@@ -38,52 +83,16 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2022/11/22/papercraft-notes/</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2024/05/11/circle-to-search/</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/about/index.html</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/games/index.html</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/categories/index.html</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2024/11/22/thinking-01/</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://picent.github.io/2024/11/22/gaze-head-control-displays/</loc>
     
     <lastmod>2026-12-13</lastmod>
     
@@ -110,7 +119,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2024/11/22/gaze-head-control-displays/</loc>
+    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
     
     <lastmod>2026-12-13</lastmod>
     
@@ -164,15 +173,6 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/01/26/weekly-04/</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://picent.github.io/2026/02/02/weekly-05/</loc>
     
     <lastmod>2026-12-13</lastmod>
@@ -182,7 +182,7 @@
   </url>
   
   <url>
-    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
+    <loc>https://picent.github.io/2026/01/26/weekly-04/</loc>
     
     <lastmod>2026-12-13</lastmod>
     
@@ -209,6 +209,15 @@
   </url>
   
   <url>
+    <loc>https://picent.github.io/2026/02/08/weekly-06/</loc>
+    
+    <lastmod>2026-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://picent.github.io/2026/03/02/weekly-09/</loc>
     
     <lastmod>2026-12-13</lastmod>
@@ -219,15 +228,6 @@
   
   <url>
     <loc>https://picent.github.io/2026/12/13/weekly-10/</loc>
-    
-    <lastmod>2026-12-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://picent.github.io/2024/11/26/huawei-mate70-series/</loc>
     
     <lastmod>2026-12-13</lastmod>
     
