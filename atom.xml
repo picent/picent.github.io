@@ -10,7 +10,25 @@
   <rights>All rights reserved 2026, FL002</rights>
   <subtitle>Stay Hungry Stay Foolish</subtitle>
   <title>36号储藏室</title>
-  <updated>2026-12-13T07:12:03.904Z</updated>
+  <updated>2026-12-14T13:50:57.999Z</updated>
+  <entry>
+    <author>
+      <name>FL002</name>
+    </author>
+    <category term="小行周刊" scheme="https://picent.github.io/categories/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
+    <category term="小行周刊" scheme="https://picent.github.io/tags/%E5%B0%8F%E8%A1%8C%E5%91%A8%E5%88%8A/"/>
+    <content>
+      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>本周的信号是：感知正在被”工程化”——机器在长出人的感官，品牌在设计人的感受。</strong></p><p>Apex Hand 用电子皮肤逼近人手触觉，Galaxy XR 用双 4K 重构视觉，苹果专利让网络学会”自我感知与回滚”；另一头，Walkers 用一次 Logo 重塑唤醒 80 年的集体记忆，Fortnum 用钢琴曲改写巧克力的味道。一边是机器获得感知，一边是商业操纵感知——这两件事第一次在同一周里同时发生。做产品的人该意识到：<strong>“体验”已经从主观感受变成可工程、可量化、可专利化的对象。</strong></p><h2 id="上期回看"><a href="#上期回看" class="headerlink" title="上期回看"></a>上期回看</h2><p>上期我判断「AI 代理从工具变成了物种，正在拥有自己的社会」。一周过去，代理社交网络的热度没退，但更值得注意的变化在硬件侧——Apex Hand 让”代理”第一次有了接近人手的物理执行能力。我修正一句：<strong>代理的下一步不是更会聊天，而是长出能落地的身体。</strong> 判断方向对，落点我押错了，从软件挪到硬件。</p><h2 id="本周三件事"><a href="#本周三件事" class="headerlink" title="本周三件事"></a>本周三件事</h2><h3 id="一、Apex-Hand：机器人第一次有了”手感”"><a href="#一、Apex-Hand：机器人第一次有了”手感”" class="headerlink" title="一、Apex Hand：机器人第一次有了”手感”"></a>一、Apex Hand：机器人第一次有了”手感”</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img04.02f1fwe10x.webp"></p><p><strong>简讯</strong>：中国深圳初创公司 Dexcel Robotics 发布首款产品 Apex Hand——一只 21 自由度的五指机械手，能单手操作手机、给人把脉，在 Kapandji 手指灵活性测试中拿了满分。来源：KrASIA &#x2F; Dexcel Robotics。</p><p><strong>详情</strong>：</p><ul><li><strong>像人手一样灵活</strong>：21 自由度覆盖人手大部分常用动作，定位精度约 0.1 mm、近零传动间隙，动态响应接近真人；单指力约 2.5 kg，整手可举约 30 kg。</li><li><strong>关键是”电子皮肤”</strong>：自研柔性电子皮肤带来高刷新率、高时空分辨率的触觉感知，通讯延迟低于毫秒级——这是”能抓”和”能拿捏分寸”的分界线。</li><li><strong>团队背景</strong>：核心成员来自腾讯 Robotics X 与新加坡国立大学，已完成 Fibonacci VC 领投的天使轮融资。</li></ul><p><strong>我的判断</strong>：灵巧手一直卡在”看得懂、抓不准”——机器视觉这几年进步很快，但手一直是短板。Apex Hand 的意义不在参数，而在于它把”触觉”做进了执行末端。做产品的人都懂：<strong>输入精度到某个阈值，交互范式就会变</strong>。当机器人能感知 0.1 mm 和毫秒级压力，它就能从”抓取物体”走向”操作工具”——后者才是通用机器人的门票。不过”评测满分”和”产线可靠”之间隔着十万次循环，商业化还得看量产良率。</p><h3 id="二、苹果专利：让网络”活”起来的-AI"><a href="#二、苹果专利：让网络”活”起来的-AI" class="headerlink" title="二、苹果专利：让网络”活”起来的 AI"></a>二、苹果专利：让网络”活”起来的 AI</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img05.m6knbyd6u3.webp"></p><p><strong>简讯</strong>：1 月 16 日，Patently Apple 披露苹果新专利——持续 AI 驱动的网络优化系统，能实时评估、OTA 更新、甚至自动回滚无线通信的 AI 模型。来源：Patently Apple。</p><p><strong>详情</strong>：</p><ul><li><strong>从静态到动态</strong>：传统机器学习模型部署后就”定死”了；新系统把模型当可全生命周期管理的对象——实时监控性能、识别过时模型、空中升级、性能下降时自动回滚。</li><li><strong>协同多个无线子系统</strong>：统一协调 Wi-Fi、5G、蓝牙、UWB 的模型更新，在机场、体育场等拥塞场景智能规避干扰。</li><li><strong>战略意图</strong>：与苹果自研 5G 调制解调器深度契合，构建跨 iPhone&#x2F;iPad&#x2F;Mac&#x2F;Watch&#x2F;Vision Pro 的统一 AI 层，为 6G 与空间计算铺路。</li></ul><p><strong>我的判断</strong>：这是苹果一贯的打法——<strong>把看不见的底层体验变成专利壁垒</strong>。用户永远看不见这个模型，但”信号稳一点、续航久一点”会被感知成”苹果就是好用”。真正的信号是”自动回滚”：让 AI 系统承认自己会出错、并留了退路，这是工程成熟度上的分水岭。做产品的人该学这一手：<strong>越是把决策交给 AI，越要设计好”认错和退出”的机制。</strong></p><h3 id="三、Fortnum-Mason：巧克力为什么要配钢琴曲"><a href="#三、Fortnum-Mason：巧克力为什么要配钢琴曲" class="headerlink" title="三、Fortnum &amp; Mason：巧克力为什么要配钢琴曲"></a>三、Fortnum &amp; Mason：巧克力为什么要配钢琴曲</h3><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img03.kmy0szwxgs.webp"></p><p><strong>简讯</strong>：英国高端食品品牌 Fortnum &amp; Mason 与设计机构 Otherway 合作，为 16 种口味巧克力各创作一首原创钢琴曲，包装正面印乐谱，打开后可听可奏，把”吃巧克力”变成多感官体验。来源：Creative Boom。</p><p><strong>详情</strong>：</p><ul><li><strong>基于神经美食学</strong>：声音如何影响味觉感知被搬进产品设计，”可听的巧克力”由此诞生。</li><li><strong>完整创作阵容</strong>：与 Mcasso 音乐制作公司合作，作曲家按风味谱曲；艺术家 Victoria Semykina 负责插画，把音乐与味觉的情感转成视觉。</li><li><strong>市场验证</strong>：系列推出后提升整体销量并带动新口味。</li></ul><p><strong>我的判断</strong>：这是”感知工程化”在商业侧最典型的样本——<strong>把主观的”好吃”拆成可设计的听觉变量</strong>。它证明了一件事：高端消费品的竞争早已不在产品本身，而在”围绕产品的体验密度”。16 首曲子的成本远低于一次配方升级，但带来的话题和溢价可能更高。这个方法论可以迁移到很多品类：<strong>当你无法再改产品，就去改产品周围的感知层。</strong></p><h2 id="两条简报"><a href="#两条简报" class="headerlink" title="两条简报"></a>两条简报</h2><p><strong>Walkers 80 年来最大 Logo 重塑</strong> — 保留红绿配色和中央圆形，精简纹理与阴影，让标识更适配数字媒介。这是品牌资产”减法进化”的教科书案例：不推翻历史，只优化当代适配。</p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img01.g6wr5zsmmk.webp"></p><p><strong>Samsung Galaxy XR 评测：令人信服的第一代</strong> — 双 4K micro-OLED + pancake 光学，显示与舒适度表现出色，但约 2 小时续航、偏利基的定位说明 XR 仍在”过渡阶段”。来源：SamMobile。</p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img06.4tej8ikfky.webp"></p><p><strong>彩蛋：F1 车手 vs 汽车记者，谁更能扛？</strong> — Autocar 让记者亲自上阵做体能测试，与 Alpine F1 车手对比。结论不出意料，但提供了一个直观框架：顶级竞技是对人体生理极限的工程化训练。来源：Autocar。</p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img07.le51cxc9gb.webp"></p><p><strong>顺手推荐：Sharge 3-in-1 可伸缩移动电源</strong> — 内置伸缩线 + 无线充电，把”带线”这个痛点直接消掉。适合追求一线式整合的出行场景，重度快充用户另说。来源：Android Authority。</p><p><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/2026/12/w11-img02.nb9rpqkddk.webp"></p><h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>过去我们说”体验”，指的是一种模糊的主观感受；这一周的信号是——<strong>体验正在被拆解成可工程、可量化、可申请专利的对象</strong>。机器在获得感知，品牌在设计感知，而苹果已经把”感知的可靠性”写进了专利。</p><blockquote><p>当体验变成工程，下一个竞争壁垒就不是”你做了什么”，而是”你让人感受到了什么”。</p></blockquote><p>这周你最”感受”到的是哪一件？是能拿捏分寸的机械手，还是那口配了钢琴曲的巧克力？评论区聊聊。</p><hr><p><em>图片来源：KrASIA &#x2F; Dexcel Robotics、Patently Apple、Creative Boom、Creative Bloq、SamMobile、Autocar、Android Authority</em></p>]]>
+    </content>
+    <id>https://picent.github.io/2026/12/14/weekly-11/</id>
+    <link href="https://picent.github.io/2026/12/14/weekly-11/"/>
+    <published>2026-12-14T13:50:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>本周的信号是：感知正在被”工程化”——机器在长出人的感官，品牌在设计人的感受。</strong></]]>
+    </summary>
+    <title>第十一期：感知边界</title>
+    <updated>2026-12-14T13:50:57.999Z</updated>
+  </entry>
   <entry>
     <author>
       <name>FL002</name>
@@ -28,7 +46,7 @@
       <![CDATA[<h2 id="本期一句话"><a href="#本期一句话" class="headerlink" title="本期一句话"></a>本期一句话</h2><p><strong>这一周的 signal 只有一个：AI 代理从「工具」变成了「物种」——它们有了自己的社群、自己的宗]]>
     </summary>
     <title>第十期：代理纪元</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -51,7 +69,7 @@
 <p>这篇文章不是简单罗列链接，而是把它们按学习顺序重新梳理成四层：<strong>会写代码 → 会动起来 → 会看会定位 → 会自己干活</strong>。</p>]]>
     </summary>
     <title>从 4 美元芯片到自主机器人：10 个开源仓库串起完整学习路线</title>
-    <updated>2026-12-13T07:12:03.923Z</updated>
+    <updated>2026-12-14T13:50:58.018Z</updated>
   </entry>
   <entry>
     <author>
@@ -71,7 +89,7 @@
 <p>Git 其实自带一个专门对付这种情况的功能：<strong>rerere</strong>，]]>
     </summary>
     <title>Git rerere：让重复的冲突解决一次就够了</title>
-    <updated>2026-12-13T07:12:03.923Z</updated>
+    <updated>2026-12-14T13:50:58.018Z</updated>
   </entry>
   <entry>
     <author>
@@ -89,7 +107,7 @@
       <![CDATA[<h2 id="文章速览"><a href="#文章速览" class="headerlink" title="文章速览"></a>文章速览</h2><p><strong>苹果 × 谷歌官宣！Siri 换上 Gemini 大脑</strong><br>苹果与谷歌达成多年合作，Gemini 成为新版 Siri 底层 AI，推动谷歌市值首破 4 万亿美元。<br><strong>CES 2026 美容黑科技爆发</strong><br>LED 面膜、无针导入、AI 皮肤传感成主流，精准护肤与家用医美成为新趋势。<br><strong>2026 顶级设计系统合集</strong><br>收录 Airbnb、Shopify、IBM 等大厂规范，组件、色彩、资源一站式参考。<br><strong>多元兴趣，是你的核心优势</strong><br>未来 2–3 年是跨界探索黄金期，整合多领域技能，打造不可替代的个人竞争力。<br><strong>苹果新专利：设备传感器自动排水</strong><br>脉冲加热技术主动清除积水 &#x2F; 杂质，大幅提升手表、手机在潮湿环境下的精度与可靠性。<br><strong>Pixel 续航大升级：AI 根治耗电</strong><br>谷歌系统级电源优化，智能管控后台与唤醒，待机与日常使用更省电。<br><strong>15 万英镑越野怪兽登场</strong><br>门式桥改装硬派越野车，专为消防、救援等专业场景打造，回归硬核工具属性。</p>]]>
     </summary>
     <title>第九期：续航优化</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -108,7 +126,7 @@
 <p>**概要：**在本教程中，您将学习如何使用 Google Labs 的免费 AI 工具为您的企业创建营销内容。虽然有很多工具可能被忽略，但它们可以帮助您应对各种使用场景，我们精选了其中三个我们最喜欢的工具供您尝试。</p>]]>
     </summary>
     <title>第八期：眼识革新</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -130,7 +148,7 @@
 <p><strong>概要：</strong> 从万亿美元的基础设施投资到撼动市场的效率突破，2025年人工智能领域新闻不断。以下是我们对过去一年中影响最大的几则新闻的回顾。</p>]]>
     </summary>
     <title>第七期：Siri 焕新</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -151,7 +169,7 @@
 <p><strong>概要：</strong> Star@Day1Global Podcast整理多位行业专家与机构观点，发布2026年科技行业100条预测，涵盖基础设施、AI模型、生物科技、机器人与自动驾驶等11大领域，揭示技术突破、商业化落地及社会影响的核心方向，为行业发展提供全面展望。</p>]]>
     </summary>
     <title>第六期：彩盒秘闻</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -173,7 +191,7 @@
 <p>**简讯：**视频编辑公司 Kapwing 刚刚<a href="https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/?utm_source=www.therundown.ai&utm_medium=referral&utm_campaign=youtube-s-ai-slop-takeover"><strong>发布了</strong></a>一项关于 AI 生成的 YouTube 内容的研究，发现向新用户展示的视频中有超过 20% 是“AI 垃圾”——而顶级频道却获得了数十亿次的观看量和数百万美元的广告收入。</p>]]>
     </summary>
     <title>第五期：智构新生</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -194,7 +212,7 @@
 <p><strong>概要：</strong> 谷歌2025年科研突破博客（由首席科学家Jeff Dean等人撰写）的合作板块，聚焦谷歌与全球学界、开发者社区、业界伙伴的跨领域联动，通过联合攻关、开源共享、生态共建，在AI基础科研、医疗AI、量子计算、AI安全等领域实现突破，同时降低创新门槛，推动技术落地与行业规范建立。</p>]]>
     </summary>
     <title>第四期：固态骑迹</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -215,7 +233,7 @@
 <p><strong>概要：</strong> 谷歌于2025年11月20日宣布，Gemini AI助手正式登陆Android Auto并逐步全球推送（支持45种语言），全面替代原Google Assistant，通过自然语言交互优化驾驶场景下的导航、通信、 productivity、娱乐及学习需求，同时依托多平台适配与系统级整合，成为Android生态跨终端智能核心，2026年3月Google Assistant将正式停用，标志着车载AI交互从“指令响应”进入“对话协作”新阶段。</p>]]>
     </summary>
     <title>第三期：大雪纷飞</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -236,7 +254,7 @@
 <p><strong>概要：</strong> 2025年12月19日，Technically对Replit、v0、Lovable、Bolt四款热门“氛围编码工具”进行实测对比，以构建薯片进出口业务管理应用为测试场景，从功能、定价、部署、bug修复等维度评估，结果显示Replit功能最全面、v0最适配开发者，Lovable与Bolt表现相对逊色，工具核心差异集中在定价模式与集成能力。</p>]]>
     </summary>
     <title>第二期：新年展望</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -269,7 +287,7 @@
 </blockquote>]]>
     </summary>
     <title>第一期：年末碎语</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -286,7 +304,7 @@
       <![CDATA[<p>北京时间11月26日14:30，华为Mate品牌盛典，我们不见不散。<br>据悉，本次发布会华为将推出史上最强Mate—Mate 70系列，目前Mate 70、Mate 70 Pro、Mate 70 Pro+已在各大平台上架接受预约。<br>另外，鸿蒙智行尊界S800、 鸿蒙智行智界新S7、华为Mate X6折叠屏、华为凌霄子母路由Q7网线版、华为FreeBuds Pro 4、华为全屋智能、华为WATCH D2等新品都将在华为Mate品牌盛典上与公众见面，敬请关注。<br><img src="https://github.com/BBKROM/picx-images-hosting/raw/master/%E5%8D%8E%E4%B8%BAMate%E5%93%81%E7%89%8C%E7%9B%9B%E5%85%B8/s_1cf385ba19534becbb35acb4774144a9.3yehf9pf4z.webp" alt="图片标题"></p>]]>
     </summary>
     <title>华为 Mate 品牌盛典</title>
-    <updated>2026-12-13T07:12:03.905Z</updated>
+    <updated>2026-12-14T13:50:57.999Z</updated>
   </entry>
   <entry>
     <author>
@@ -303,7 +321,7 @@
       <![CDATA[<p>最近电鼓的踩镲有点难踩，主要的问题是随着时间的推移，硅胶件出现老化现象，明显发硬，很难踩，表现为踩镲需要很大力踩住才有闭合镲音色，在网上搜了一圈，发现了对应的配件，便买回来进行修复，新的硅胶件弹性更好，耐候性更加。</p>]]>
     </summary>
     <title>罗兰FD-8踩镲修复</title>
-    <updated>2026-12-13T07:12:03.905Z</updated>
+    <updated>2026-12-14T13:50:58.001Z</updated>
   </entry>
   <entry>
     <author>
@@ -322,7 +340,7 @@
 <p>更有温度的星云AIOS、业界独家1.5K真全面无孔屏、行业独家35mm人眼仿生动态镜头、独具辨识度的引力中心设计与骁龙8至尊版旗舰芯片，成就2024最个性的Ultra旗舰。</p>]]>
     </summary>
     <title>努比亚Z70 Ultra新品发布会</title>
-    <updated>2026-12-13T07:12:03.905Z</updated>
+    <updated>2026-12-14T13:50:58.000Z</updated>
   </entry>
   <entry>
     <author>
@@ -351,7 +369,7 @@
 </ul>]]>
     </summary>
     <title>基于凝视和头部运动控制多个显示器</title>
-    <updated>2026-12-13T07:12:03.924Z</updated>
+    <updated>2026-12-14T13:50:58.018Z</updated>
   </entry>
   <entry>
     <author>
@@ -370,7 +388,7 @@
 <li>今天在v2ex上面看了创意板块，发现了很多很好的点子，同时自己也做了一些积累，个人属于发散性思维，做一件事情不停]]>
     </summary>
     <title>思考01</title>
-    <updated>2026-12-13T07:12:03.925Z</updated>
+    <updated>2026-12-14T13:50:58.020Z</updated>
   </entry>
   <entry>
     <author>
@@ -387,7 +405,7 @@
       <![CDATA[<p>这是谷歌的原生功能</p>]]>
     </summary>
     <title>聊一聊Circle to Search</title>
-    <updated>2026-12-13T07:12:03.927Z</updated>
+    <updated>2026-12-14T13:50:58.022Z</updated>
   </entry>
   <entry>
     <author>
@@ -406,26 +424,6 @@
       <![CDATA[<p>浅谈摇一摇广告乱象<br>所谓“摇一摇”，指的是在用户打开App后，进入开屏广告界面，即便不点屏幕晃动手机也会自动进入购物网站页面。今年1月份，中国消费者协会等机构发布《2023年四季度消费维权舆情热点报告》，点名了多个消费者反映比较强烈的消费侵权问题，其中，“摇一摇”跳转广告泛滥就赫然在列。</p>]]>
     </summary>
     <title>浅谈摇一摇广告乱象</title>
-    <updated>2026-12-13T07:12:03.926Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>FL002</name>
-    </author>
-    <category term="个人" scheme="https://picent.github.io/categories/%E4%B8%AA%E4%BA%BA/"/>
-    <content>
-      <![CDATA[<h2 id="苹果相关资料收集"><a href="#苹果相关资料收集" class="headerlink" title="苹果相关资料收集"></a>苹果相关资料收集</h2><h2 id="Designing-Notifications"><a href="#Designing-Notifications" class="headerlink" title="Designing Notifications"></a>Designing Notifications</h2><p><a href="https://developer.apple.com/videos/design">Designing Notifications</a></p><blockquote><p>Thoughtfully designed notifications are a powerful way to communicate timely information to people that they will find valuable and useful. Learn how you can design notifications people want to receive by making them beautiful, helpful, actionable, and respectful of their valuable time and attention.</p></blockquote><span id="more"></span><h2 id="Rich-Notifications"><a href="#Rich-Notifications" class="headerlink" title="Rich Notifications"></a>Rich Notifications</h2><p><a href="https://developer.apple.com/videos/play/wwdc2017/817/">Rich Notifications</a></p><blockquote><p>Discover the keys to creating informative, useful and beautiful rich notifications in iOS. Get practical and detailed guidance about how to design short looks, long looks, and quick actions that will make your app’s notifications something people look forward to receiving.</p></blockquote><h2 id="Build-Mail-app-extensions"><a href="#Build-Mail-app-extensions" class="headerlink" title="Build Mail app extensions"></a>Build Mail app extensions</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10168/">Build Mail app extensions</a></p><blockquote><p>Meet MailKit: the best way to build amazing experiences on top of Mail. MailKit enables apps to easily and securely interact with the Mail app for macOS. We’ll deep dive into the MailKit API, and show you how to create extensions for composing messages, message actions, secure email, and content blocking.</p></blockquote><h2 id="Apple’s-privacy-pillars-in-focus"><a href="#Apple’s-privacy-pillars-in-focus" class="headerlink" title="Apple’s privacy pillars in focus"></a>Apple’s privacy pillars in focus</h2><p><a href="https://developer.apple.com/videos/play/wwdc2021/10085/">Apple’s privacy pillars in focus</a></p><blockquote><p>At Apple, we believe that privacy is a fundamental human right. Learn about our four pillars of privacy, how we brought these principles together to design iCloud Private Relay, and how you can approach building privacy in your app in line with those fundamentals. Explore how you can build data minimization, on-device processing, transparency and control, and security protections right into your app.</p></blockquote><h2 id="Discover-Sign-in-with-Apple-at-Work-School"><a href="#Discover-Sign-in-with-Apple-at-Work-School" class="headerlink" title="Discover Sign in with Apple at Work &amp; School"></a>Discover Sign in with Apple at Work &amp; School</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10053/">Discover Sign in with Apple at Work &amp; School</a></p><blockquote><p>Learn how you can support Sign In with Apple for Managed Apple IDs in organizational settings. We’ll introduce you to Sign In with Apple at Work &amp; School and explore how education apps can harness the power of this REST API to streamline the import process for student and class information. We’ll also share how to configure Access Management controls for these features within Apple Business Manager and Apple School Manager. To get the most out of this session, we recommend having familiarity with Sign In with Apple and REST APIs.</p></blockquote><h2 id="Design-for-Collaboration-with-Messages"><a href="#Design-for-Collaboration-with-Messages" class="headerlink" title="Design for Collaboration with Messages"></a>Design for Collaboration with Messages</h2><p><a href="https://developer.apple.com/videos/play/wwdc2022/10015/">Design for Collaboration with Messages</a></p><blockquote><p>Discover how you can design great collaboration experiences using Apple platforms. We’ll show you how to combine the Share Sheet, live editing notifications, Messages, FaceTime, and your app’s existing collaboration features to help people connect and collaborate effortlessly. (Note: API will be available in an upcoming beta.)</p></blockquote>]]>
-    </content>
-    <id>https://picent.github.io/2022/11/29/apple-design-resources/</id>
-    <link href="https://picent.github.io/2022/11/29/apple-design-resources/"/>
-    <published>2022-11-29T15:11:02.000Z</published>
-    <summary>
-      <![CDATA[<h2 id="苹果相关资料收集"><a href="#苹果相关资料收集" class="headerlink" title="苹果相关资料收集"></a>苹果相关资料收集</h2><h2 id="Designing-Notifications"><a href="#Designing-Notifications" class="headerlink" title="Designing Notifications"></a>Designing Notifications</h2><p><a href="https://developer.apple.com/videos/design">Designing Notifications</a></p>
-<blockquote>
-<p>Thoughtfully designed notifications are a powerful way to communicate timely information to people that they will find valuable and useful. Learn how you can design notifications people want to receive by making them beautiful, helpful, actionable, and respectful of their valuable time and attention.</p>
-</blockquote>]]>
-    </summary>
-    <title>Study</title>
-    <updated>2026-12-13T07:12:03.904Z</updated>
+    <updated>2026-12-14T13:50:58.021Z</updated>
   </entry>
 </feed>
